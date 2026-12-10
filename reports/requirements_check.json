@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-10T20:21:54.048216+00:00",
+  "checked_utc": "2026-12-10T20:42:21.583497+00:00",
   "requirements_source": "/Users/iliaprokofiev/Downloads/project.pdf",
   "source_pages_read": [
     1,
@@ -20,8 +20,8 @@
     16
   ],
   "strict_submission_complete": true,
-  "remote_main_sha": "29f50cc4d70bc552514221574f6b1a524fba1f08",
-  "remote_report_empty": true,
+  "remote_main_sha": "53a79557fd7a53adcb3d37a7e1b93c1428a131ba",
+  "remote_report_empty": false,
   "items": [
     {
       "id": "1",
@@ -167,8 +167,8 @@
       "id": "21",
       "requirement": "Актуальный публичный репозиторий со всеми материалами",
       "pages": "15; сообщение преподавателя",
-      "status": "не завершено",
-      "evidence": "GitHub main = 29f50cc, старый снимок. reports/report.md на GitHub пуст. Новые данные, пересчёт, отчёт и презентация ещё не опубликованы."
+      "status": "выполнено",
+      "evidence": "Код, актуальные данные, отчёт PDF и презентация PPTX опубликованы в somepatt/sciaudit-llm. Проверены main, содержимое отчёта и SHA файлов; коммит 53a7955."
     },
     {
       "id": "22",

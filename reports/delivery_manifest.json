@@ -16,9 +16,9 @@
   "strict_submission_complete": true,
   "remaining_requirements": [
     "Manual contains 12 accepted AI-assisted rationales after model outputs; complete unaided pre-model baseline not established.",
-    "Publish latest materials, export presentation, submit in Moodle; team registration and attendance remain administrative checks."
+    "Submit repository link, report and presentation in Moodle; team registration and attendance remain administrative checks."
   ],
-  "published_to_github_this_step": false,
+  "published_to_github_this_step": true,
   "files": {
     "reports/report.md": {
       "bytes": 40722,
@@ -109,8 +109,8 @@
       "sha256": "b0350b1908117f574dd155bc98c009b340347e1dbbfb6e155bbc317fc31b82f5"
     },
     "reports/requirements_check.json": {
-      "bytes": 11658,
-      "sha256": "402f9ab73e6ba66ce0a8c4ee221de798d4bd7e6aca50caad084719e11594a69d"
+      "bytes": 11688,
+      "sha256": "8fea86c2030e84a2b89ed3f14537618a462db6ca44e4a1e22f56c58fd81e396f"
     },
     "data/robustness/README.md": {
       "bytes": 13386,
@@ -121,8 +121,8 @@
       "sha256": "9ee8da3f2176382848d30a2d621bad5d454a8094856e82126c1a2e577e452625"
     },
     "reports/requirements_check.md": {
-      "bytes": 11438,
-      "sha256": "65316b348353cb657d407bec137834acbca14e8b564f318533308654cdeb8ada"
+      "bytes": 11338,
+      "sha256": "4db50bb98b2dcf3996caec1a84d0038af89198ae4dd33869d2350a8577d17a6c"
     },
     "data/submission/annotation_provenance.json": {
       "bytes": 836,
@@ -147,7 +147,7 @@
   },
   "presentation_revised_utc": "2026-12-10T20:13:54.074826+00:00",
   "presentation_revision": "Slide 3: native editable bullet lists in both columns, uniform text size and paragraph spacing. Content, rose palette and SF Pro preserved; other slides unchanged.",
-  "updated_utc": "2026-12-10T20:29:17.029940+00:00",
+  "updated_utc": "2026-12-10T20:42:21.583497+00:00",
   "dataset_version": "p25_p50v2_c04_table1_20261210",
   "evidence_reference": "reports/user_evidence_reference.md",
   "evidence_revision": "C04 paper 25: Table 1 replaces Figure 2 after source verification. One reference replaced, 24 total. Main evidence metrics recomputed, no new generation; robustness numbers unchanged.",
@@ -188,5 +188,15 @@
     "visual_review": "All 7 current slides inspected; latest participant edits preserved."
   },
   "publication_prepared_utc": "2026-12-10T20:39:36.784192+00:00",
-  "publication_scope": "Current source, canonical annotations and results, frozen experiment records, report and latest presentation. Private conversation receipts, screenshots, local logs and working backups are excluded."
+  "publication_scope": "Current source, canonical annotations and results, frozen experiment records, report and latest presentation. Private conversation receipts, screenshots, local logs and working backups are excluded.",
+  "github_publication": {
+    "repository": "https://github.com/somepatt/sciaudit-llm",
+    "branch": "main",
+    "code_commit": "53a79557fd7a53adcb3d37a7e1b93c1428a131ba",
+    "validated_files": 65,
+    "offline_tests": 44,
+    "ruff": "passed",
+    "clean_checkout_validation": "passed",
+    "private_backups_and_screenshots_published": false
+  }
 }
