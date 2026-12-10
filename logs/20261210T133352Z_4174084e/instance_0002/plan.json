@@ -1,0 +1,18 @@
+{
+  "queries": [
+    "ARC-Challenge 12 prompts 100 prompts ranking consistency variability",
+    "prompt sensitivity ranking consistency ARC-Challenge large number of prompts",
+    "prompt paraphrases ranking variability benchmark evaluation",
+    "limitations number of prompts representativeness analysis"
+  ],
+  "checks": [
+    "Verify the claim is about ARC-Challenge specifically, not another benchmark",
+    "Check the exact number of prompts compared: 12 vs more than 100",
+    "Confirm the metrics are ranking consistency and variability",
+    "Verify the claim that results with 12 prompts are close to those with >100 prompts",
+    "Check whether authors interpret this as evidence of representativeness",
+    "Confirm source location is Limitations section, PDF page 6",
+    "Check scope: whether closeness holds across models/metrics or only some",
+    "Check for stated caveats limiting the representativeness conclusion"
+  ]
+}

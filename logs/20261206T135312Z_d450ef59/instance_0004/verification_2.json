@@ -1,0 +1,17 @@
+{
+  "prediction": {
+    "instance_id": "PYATKIN2025_C04",
+    "verdict": "warranted",
+    "confidence": 0.72,
+    "predicted_eids": [
+      "b0050",
+      "b0041",
+      "b0053"
+    ],
+    "issue_tags": [
+      "unsupported_generalization"
+    ],
+    "rationale_short": "b0050 прямо утверждает, что обучение на комбинации ограничений улучшает in-domain и out-of-domain результаты; Table 1 (b0041) показывает рост IFEval и IFBench при 2-6 ограничениях против 1. Однако данные ограничены одной политикой (qwen2.5) и конкретными наборами; Figure 2/3 не оцифрованы, поэтому обобщение на все бенчмарки/модели шире, чем доказано."
+  },
+  "validation_error": null
+}

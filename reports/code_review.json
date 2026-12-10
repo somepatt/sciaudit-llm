@@ -1,0 +1,82 @@
+{
+  "checked_utc": "2026-12-10T14:27:25.275815+00:00",
+  "scope": "Code review and preparation for publication; scientific submission is still incomplete.",
+  "workflow": "TDD: reproduce each issue with a failing regression test, apply minimal fix, rerun; then format and review.",
+  "tdd_reference": "https://github.com/mattpocock/skills/blob/main/skills/engineering/tdd/SKILL.md",
+  "fixed_issues": [
+    {
+      "issue": "Malformed predicted_eids could raise TypeError before agent self-check.",
+      "test": "test_agent_self_check_can_repair_malformed_evidence",
+      "before": "TypeError: unhashable type: dict",
+      "after": "Separate self-check can return a schema-valid repaired prediction."
+    },
+    {
+      "issue": "Scoring accepted matching but incomplete gold/predictions relative to the specified inputs.",
+      "test": "test_score_rejects_matching_but_incomplete_gold_and_predictions",
+      "before": "CLI exited successfully on a subset.",
+      "after": "CLI rejects coverage mismatch."
+    },
+    {
+      "issue": "Robustness provenance depended on machine-local logs and absolute paths.",
+      "test": "test_robustness_check_works_without_original_machine_logs",
+      "before": "Clean checkout could not resolve original run provenance.",
+      "after": "Relative index and SHA256-checked archived inputs/raw outputs/logs work in a separate checkout."
+    },
+    {
+      "issue": "Maintenance would otherwise change the pipeline used for perturbed examples.",
+      "test": "test_variant_generation_executes_the_frozen_pipeline",
+      "before": "Variant generation invoked the maintained root run.py.",
+      "after": "It executes the archived original runtime with the same inputs/settings; gold is not copied to the model workspace."
+    }
+  ],
+  "checks": {
+    "unit_and_regression_tests": {
+      "passed": 41,
+      "failed": 0,
+      "python": "3.12.14",
+      "fresh_virtual_environment": true,
+      "dependencies": "requirements.lock + requirements-dev.txt"
+    },
+    "ruff": {
+      "version": "0.17.6",
+      "lint": "passed",
+      "format": "passed",
+      "config": "pyproject.toml"
+    },
+    "research_inputs": {
+      "claims": 12,
+      "llm_raw": 12,
+      "agent_raw": 12,
+      "schema_and_evidence": "passed"
+    },
+    "example_submission": "complete and valid (synthetic only)",
+    "paper_rebuild": "Both corpora byte-identical after script formatting.",
+    "secret_audit": "Staged files and existing Git history checked: actual key absent; no credential files/venvs/caches staged.",
+    "github_actions": "Configured for Python 3.10 and 3.12; remote run not yet observed."
+  },
+  "research_preservation": {
+    "raw_outputs_unchanged": true,
+    "human_decisions_unchanged": true,
+    "frozen_runtime": "experiments/frozen-v1",
+    "new_paid_model_calls": 0
+  },
+  "known_submission_limits": [
+    "Manual annotations, independent reviews and final annotations are still missing in the local submission.",
+    "Confirmed AI-assisted corrections honestly retain human_minutes=null because the user did not measure time. The course numeric-only annotation schema rejects that field.",
+    "Robustness equivalence approvals and actual variant generations are pending."
+  ],
+  "code_sha256": {
+    "run.py": "d832ab771223397339d657a1e21c2421c1fc62197dba9138dce09b6c68d1f8af",
+    "scripts/robustness.py": "67cc732aee6f7469bcc3f15e153515dc9acd27f8bd038c435fae44346ba9ebc1",
+    "scripts/score.py": "92cf6267b9ac3d5f3ba9fbc745ad2ca96c2c1ed22a6e3bd78da5a0b4a764a127",
+    "src/__init__.py": "4a16358e0df30040cf78b824cbc9683f4d320429d05a206a74727de0ac591389",
+    "src/agent.py": "1506524bec6c66f633654d811d76e36027dfee27ad7c23bf398c8af1f7537033",
+    "src/baseline.py": "0feccbf0f5e70cf4c85d778fc0375c5d11474d553a011828220fcb5cc7b224d3",
+    "src/llm.py": "9992d61b640bce165fb81893fea35ad9e957a422e37b3c02146c343edcc73bad",
+    "src/metrics.py": "93e9a91f26d58bfaba1d6a9ec55dc06d1482b6caffb51b597fb05de196ae9202",
+    "src/paper_loader.py": "864e29dcbffdaadab34845073c5b04661acde3913b501e9e223834b9f58c7aa1",
+    "src/prompts.py": "404924d32fa58bdd560b1d08cf56940e162bdbc6e869d296683ee46cec453074",
+    "src/retrieval.py": "2549e8ef110bfd34ea06c165791529b6884a39570575f335ca6536f4d67fb17d",
+    "src/validation.py": "d20343b685a64116a1365229c23f35f467863aaab9c7767467cb089186cba2da"
+  }
+}

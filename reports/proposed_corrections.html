@@ -1,0 +1,1047 @@
+<!doctype html><html lang="ru"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Предлагаемые исправления — 12 claims</title>
+<style>
+body{font:16px/1.6 system-ui,sans-serif;max-width:1120px;margin:36px auto;padding:0 20px;color:#17202a;background:#fafbfc}
+h1,h2,h3{line-height:1.25}h2{margin-top:0}a{color:#174da1}table{border-collapse:collapse;width:100%;margin:16px 0;background:white}
+td,th{padding:10px;text-align:left;border:1px solid #dce1e8;vertical-align:top}th{background:#eef2f7}
+article{background:white;border:1px solid #dce1e8;border-radius:10px;padding:24px;margin:28px 0;scroll-margin-top:20px}
+.notice{background:#fff3d1;border-left:4px solid #c08800;padding:14px 18px}.scope{color:#4b5563}.verdict{font-weight:700}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.6 ui-monospace,monospace;background:#f4f6f9;padding:14px}
+summary{cursor:pointer;font-weight:600}details{margin:16px 0}li{margin:5px 0}.method{border-top:1px solid #ddd;padding-top:12px}
+@media print{body{max-width:none;background:white;font-size:11px}article{break-inside:avoid}details{display:block}}
+</style><h1>Подтверждённые исправления ответов LLM и агента</h1><p class="notice"><b>ОБНОВЛЕНО: все 24 предложенных ответа подтверждены пользователем в чате.</b> Принятые версии сохранены в <code>data/submission/llm_corrected.jsonl</code> и <code>agent_corrected.jsonl</code>. Время проверки не измерялось и записано как <code>null</code>; строгая числовая схема курса по этому полю пока не выполнена. Подтверждение не обозначает независимую проверку партнёром, готовый manual или согласованный final gold. Текст ниже сохранён как исходное обоснование предложений до подтверждения.</p>
+<p class="notice"><b>Черновик, подготовленный Codex.</b> Все 24 предложения ожидают вашей проверки по статье.
+Это не самостоятельная человеческая разметка, не перекрёстная проверка и не итоговый gold.
+Файлы raw, manual, corrected, reviews и final в submission не изменены. Время и имена проверяющих не заполнены.</p>
+<p>Формулировки claims сохранены. Где исходный ответ корректен, предложено оставить его без изменений.
+Усиление evidence и более ясное объяснение не следует автоматически считать содержательной ошибкой модели.
+Перепроверка выполнена этим же ассистентом в общем контексте беседы; это не независимый рецензент.</p>
+<p>Рекомендации читают claims с исходным контекстом статьи. При другом понимании объекта или области действия возможен иной вердикт;
+альтернативы перечислены в соответствующих карточках. Все рекомендуемые здесь warranted условны до человеческого решения.</p>
+<table><thead><tr><th>Claim</th><th>LLM: raw → предложение</th><th>Агент: raw → предложение</th><th>Приоритет</th></tr></thead><tbody>
+<tr><td><a href="#PYATKIN2025_C01">PYATKIN2025_C01</a></td><td>warranted → warranted</td><td>warranted → warranted</td><td>high</td></tr>
+<tr><td><a href="#PYATKIN2025_C02">PYATKIN2025_C02</a></td><td>warranted → warranted</td><td>warranted → warranted</td><td>high</td></tr>
+<tr><td><a href="#PYATKIN2025_C03">PYATKIN2025_C03</a></td><td>warranted → warranted</td><td>overclaimed → warranted</td><td>high</td></tr>
+<tr><td><a href="#PYATKIN2025_C04">PYATKIN2025_C04</a></td><td>warranted → warranted</td><td>warranted → warranted</td><td>normal</td></tr>
+<tr><td><a href="#PYATKIN2025_C05">PYATKIN2025_C05</a></td><td>warranted → warranted</td><td>warranted → warranted</td><td>normal</td></tr>
+<tr><td><a href="#PYATKIN2025_C06">PYATKIN2025_C06</a></td><td>warranted → warranted</td><td>warranted → warranted</td><td>normal</td></tr>
+<tr><td><a href="#HUA2025_C01">HUA2025_C01</a></td><td>warranted → warranted</td><td>warranted → warranted</td><td>normal</td></tr>
+<tr><td><a href="#HUA2025_C02">HUA2025_C02</a></td><td>warranted → warranted</td><td>warranted → warranted</td><td>normal</td></tr>
+<tr><td><a href="#HUA2025_C03">HUA2025_C03</a></td><td>warranted → warranted</td><td>warranted → warranted</td><td>high</td></tr>
+<tr><td><a href="#HUA2025_C04">HUA2025_C04</a></td><td>warranted → warranted</td><td>warranted → warranted</td><td>normal</td></tr>
+<tr><td><a href="#HUA2025_C05">HUA2025_C05</a></td><td>warranted → warranted</td><td>overclaimed → warranted</td><td>high</td></tr>
+<tr><td><a href="#HUA2025_C06">HUA2025_C06</a></td><td>warranted → warranted</td><td>warranted → warranted</td><td>normal</td></tr>
+</tbody></table>
+<article id="PYATKIN2025_C01"><h2>PYATKIN2025_C01 — Даже сильные модели испытывают трудности с ограничениями</h2>
+<p><b>Неизменённый claim:</b> Even today’s strongest models struggle with fulfilling such constraints.</p>
+<p class="scope">Место: Abstract, PDF page 1</p>
+<p><b>Рекомендуемый вердикт:</b> <span class="verdict">warranted</span>, ожидает проверки.</p>
+<p><b>Трактовка и границы:</b> Output constraints в исследованных моделях и версии статьи 2025 года. «Today» относится к моменту статьи; не ко всем моделям декабря 2026 года.</p>
+<p><b>Обоснование предложения:</b> Введение сообщает результаты ниже 50% для GPT-4.1 и Claude 3.7 Sonnet на IFBench. Figure 1 даёт конкретные результаты: Claude 4 Sonnet — 42.3, Qwen3-32B — 37.3, OpenAI o3 — 69.3. Эти данные поддерживают наличие трудностей с новыми проверяемыми ограничениями даже у сильных исследованных моделей. Они не означают, что каждая сильная модель имеет результат ниже 50%.</p>
+<section class="method"><h3>Обычная LLM: warranted → warranted</h3>
+<p><b>Исходные ID:</b> b0007, b0010, b0016, b0023, b0025, b0064, b0073<br><b>Предлагаемые ID:</b> b0007, b0010, b0016, b0023, b0025, b0064, b0073</p>
+<p><b>Причина / что оставить:</b></p><ul><li>Содержательная ошибка в исходном ответе не установлена. Сохраняем его вердикт, ссылки и объяснение; область действия уточняем в примечании к проверке.</li></ul>
+<p><b>Предлагаемое объяснение:</b> Утверждение прямо подтверждается: абстракт (b0007) заявляет, что даже сильнейшие модели плохо справляются с такими ограничениями; Figure 1 (b0023) показывает низкие баллы IFBench у сильных моделей (Claude 4 Sonnet 42.3, Qwen3-32B 37.3, o3 69.3); b0010/b0016 — ведущие модели ниже 50%; Table 4 (b0073) — низкая доля полностью корректных ответов. Обобщение «strongest models» подкреплено конкретными числами на новых ограничениях.</p>
+<p><b>Изменений содержимого не предлагается.</b> После реальной проверки changes_from_raw может остаться [].</p>
+<details><summary>Исходный ответ и точный список предлагаемых изменений</summary><pre>{
+  &quot;instance_id&quot;: &quot;PYATKIN2025_C01&quot;,
+  &quot;verdict&quot;: &quot;warranted&quot;,
+  &quot;confidence&quot;: 0.85,
+  &quot;predicted_eids&quot;: [
+    &quot;b0007&quot;,
+    &quot;b0010&quot;,
+    &quot;b0016&quot;,
+    &quot;b0023&quot;,
+    &quot;b0025&quot;,
+    &quot;b0064&quot;,
+    &quot;b0073&quot;
+  ],
+  &quot;issue_tags&quot;: [],
+  &quot;rationale_short&quot;: &quot;Утверждение прямо подтверждается: абстракт (b0007) заявляет, что даже сильнейшие модели плохо справляются с такими ограничениями; Figure 1 (b0023) показывает низкие баллы IFBench у сильных моделей (Claude 4 Sonnet 42.3, Qwen3-32B 37.3, o3 69.3); b0010/b0016 — ведущие модели ниже 50%; Table 4 (b0073) — низкая доля полностью корректных ответов. Обобщение «strongest models» подкреплено конкретными числами на новых ограничениях.&quot;
+}</pre><pre>[]</pre></details></section>
+<section class="method"><h3>Агент: warranted → warranted</h3>
+<p><b>Исходные ID:</b> b0007, b0010, b0097<br><b>Предлагаемые ID:</b> b0007, b0010, b0097, b0023, b0024</p>
+<p><b>Причина / что оставить:</b></p><ul><li>Добавить численные результаты Figure 1 и её подпись к преимущественно авторским выводам из Abstract/Introduction/Conclusion. Это усиление доказательств, а не установленная неверность старых ссылок.</li></ul>
+<p><b>Предлагаемое объяснение:</b> В контексте новых проверяемых output constraints вывод поддержан введением и Figure 1: Claude 4 Sonnet — 42.3, Qwen3-32B — 37.3 на IFBench; OpenAI o3 имеет более высокий результат 69.3, поэтому утверждать, что все сильные модели ниже 50%, нельзя. Речь об исследованных моделях на момент статьи, а не обо всех современных системах.</p>
+<details><summary>Исходный ответ и точный список предлагаемых изменений</summary><pre>{
+  &quot;instance_id&quot;: &quot;PYATKIN2025_C01&quot;,
+  &quot;verdict&quot;: &quot;warranted&quot;,
+  &quot;confidence&quot;: 0.78,
+  &quot;predicted_eids&quot;: [
+    &quot;b0007&quot;,
+    &quot;b0010&quot;,
+    &quot;b0097&quot;
+  ],
+  &quot;issue_tags&quot;: [],
+  &quot;rationale_short&quot;: &quot;b0007 прямо утверждает, что даже сильнейшие модели плохо справляются с output-ограничениями; b0010 конкретизирует: GPT-4.1 и Claude 3.7 Sonnet набирают ниже 50% на IFBENCH; b0097 подтверждает, что бенчмарк остаётся сложным. Обобщение «strongest models» подкреплено конкретными ведущими моделями и числами, хотя видимая выборка блоков неполная (23 из 258).&quot;
+}</pre><pre>[
+  &quot;supporting_eids: add [&#x27;b0023&#x27;, &#x27;b0024&#x27;]; remove []&quot;,
+  &quot;rationale: Добавить численные результаты Figure 1 и её подпись к преимущественно авторским выводам из Abstract/Introduction/Conclusion. Это усиление доказательств, а не установленная неверность старых ссылок.&quot;
+]</pre></details></section>
+<p class="notice"><b>Альтернативная трактовка — решить людям:</b><br>insufficient: Если под strongest понимается строго определённый полный набор лучших моделей, а struggle требует заранее установленного порога, которого нет в claim. Нужно явно обосновать эту трактовку и недостаточность данных; один лишь высокий результат o3 не опровергает наличие трудностей.</p>
+<h3>Что проверить и подтвердить</h3><ul><li>Проверить Figure 1 и различить утверждение «есть трудности» и более сильное «все модели ниже 50%».</li><li>Сопоставить с первоначальным пользовательским insufficient: его не заменять автоматически; отдельно объяснить, какие основания считались недостаточными.</li></ul>
+<details><summary>Исходные блоки для проверки по PDF</summary>
+<h4>b0007 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=1">PDF, страница 1</a> — Abstract</h4><pre>A crucial factor for successful human and AI interaction is the ability of language models or chatbots to follow human instructions precisely. A common feature of instructions are output constraints like “only answer with yes or no&quot; or “mention the word ‘abracadabra’ at least 3 times&quot; that the user adds to craft a more useful answer. Even today’s strongest models struggle with fulfilling such constraints. We find that most models strongly overfit on a small set of verifiable constraints from the benchmarks that test these abilities, a skill called precise instruction following, and are not able to generalize well to unseen output constraints. We introduce a new benchmark, IFBENCH, to evaluate precise instruction following generalization on 58 new, diverse, and challenging verifiable out-of-domain constraints. In addition, we perform an extensive analysis of how and on what data models can be trained to improve precise instruction following generalization. Specifically, we carefully design constraint verification modules and show that reinforcement learning with verifiable rewards (RLVR) significantly improves instruction following. In addition to IFBENCH, we release 29 additional new hand-annotated training constraints and verification functions, RLVR training prompts, and code.</pre>
+<h4>b0010 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=1">PDF, страница 1</a> — 1 Introduction</h4><pre>In order to investigate a model’s precise instruction following (IF) generalization abilities, we introduce IFBENCH with new, diverse, and challenging verifiable instruction following constraints where leading models such as GPT-4.1 or Claude 3.7 Sonnet score below 50%. The constraints in IFBENCH cover important skills like counting, formatting, sentence/word/character manipulations, and copying. This shows that most state-of-the-art models overfit on IFEval and are not able to generalize well to the unseen constraints we introduce. Figure 1 shows the discrepancy in accuracy between IFEval and IFBENCH for state-of-the-art models.</pre>
+<h4>b0016 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=2">PDF, страница 2</a> — 1 Introduction</h4><pre>1. A new, unseen and challenging precise instruction following benchmark, IFBENCH[superscript 3], with 58 new constraints and corresponding verification functions. With an investigation into the generalization abilities of LLMs for following constraints, we find that leading LMs such as Qwen3-32B or Claude 4 Sonnet score below 50% showcasing the opportunity for improvement in precise IF.</pre>
+<h4>b0023 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=3">PDF, страница 3</a> — 2 IFBENCH &amp; IFTRAIN: Measuring and Training Precise IF</h4><pre>Figure 1. Source image: data/figures/PYATKIN2025_IFBENCH_Figure_1.png.
+Printed bar labels, transcribed without reconciling differences with other tables. Model | IFEval | IFBench
+Qwen 3 8B | 86.3 | 35.0
+Qwen 3 32B | 85.6 | 37.3
+Gemini 2.5 Pro | 65.4 | 52.3
+Claude 4 Sonnet | 91.3 | 42.3
+OpenAI o3 | 95.0 | 69.3
+Deepseek R1 0528 | 84.1 | 38.0
+OLMo2 Base (IF-RLVR) | 70.4 | 47.3
+Llama 3.1 Base (IF-RLVR) | 88.2 | 52.7
+Qwen 2.5 Base (IF-RLVR) | 87.8 | 53.7
+OLMo2 Instruct (IF-RLVR) | 74.5 | 44.7
+Tulu 3 DPO (IF-RLVR) | 92.2 | 43.3
+Qwen 2.5 Instruct (IF-RLVR) | 89.1 | 48.7
+Original PDF text-layer labels:
+Qwen 3 8B
+Qwen 3 32B
+Gemini 2.5 Pro
+Claude 4 Sonnet
+OpenAI o3
+Deepseek R1 0528
+OLMo2 Base
+Llama 3.1 Base
+Qwen 2.5 Base
+OLMo2 Instruct
+Tulu 3 DPO
+Qwen 2.5 Instruct
+Model
+0
+20
+40
+60
+80
+100
+Score
+Off-the-shelf
+IF-RLVR
+86.3
+85.6
+65.4
+91.3
+95.0
+84.1
+70.4
+88.2
+87.8
+74.5
+92.2
+89.1
+35.0
+37.3
+52.3
+42.3
+69.3
+38.0
+47.3
+52.7
+53.7
+44.7
+43.3
+48.7
+IFEval
+IFBENCH
+Extraction limitation: Diagram/printed-label transcription only; no new measurements inferred.</pre>
+<h4>b0024 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=3">PDF, страница 3</a> — 2 IFBENCH &amp; IFTRAIN: Measuring and Training Precise IF</h4><pre>Figure 1: Model performance on IFEval and IFBENCH (single-turn). Left Models: out-of-the-box performance. Right Models: after IF-RLVR training. IFBENCH has either 1 or 2 constraints per instruction.</pre>
+<h4>b0025 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=3">PDF, страница 3</a> — 2 IFBENCH &amp; IFTRAIN: Measuring and Training Precise IF</h4><pre>models display good accuracy on IFEval. The scores on our new unseen benchmark, IFBENCH, on the other hand, are much lower due to the verifiable constraints being different, despite the task and evaluation setup being the same. This discrepancy between the results indicates that most models overfit to a small set of verifiable constraints and do not possess sufficient capabilities to generalize as well to unseen constraints.</pre>
+<h4>b0064 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=7">PDF, страница 7</a> — 4.5 Teaching the basic units of precise IF</h4><pre>Table 2: IFEval (blue) and IFBench (yellow) performance breakdown for constraint types, for the final IF-RLVR models and one of the base models (Tülu-DPO), as comparison.
+model | IFEval | IFB. | case | detect. | keywo. | length | count | format | words | sent.
+tulu3DPO | 81.1 | 25.5 | 82.9 | 94.2 | 79.3 | 68.6 | 45.3 | 35.2 | 7.0 | 13.3
+IF-RLVR (tulu3DPO) | 92.2 | 44.6 | 92.0 | 99.2 | 95.4 | 89.3 | 53.1 | 64.3 | 48.1 | 36.7
+IF-RLVR (qwen2.5) | 87.8 | 53.7 | 93.3 | 94.4 | 93.2 | 90.9 | 67.7 | 68.1 | 67.0 | 71.1</pre>
+<h4>b0073 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=8">PDF, страница 8</a> — 4.6 DPO</h4><pre>Table 4: Scoring completions for whether they adhere to the constraints.
+completion correctness | Tulu-3-70B | Qwen-72B | Llama-3.1-405b | Llama3-8b | Yi-34B-Chat
+all correct | 15% | 26% | 21% | 6% | 10%
+only one wrong | 35% | 100% | 44% | 16% | 26%</pre>
+<h4>b0097 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=10">PDF, страница 10</a> — 7 Conclusion and Limitations</h4><pre>We create IFBENCH, a challenging and unseen benchmark to evaluate precise, verifiable instruction following. We show that most models overfit on a small set of constraints and that generalization is difficult. Using IFBENCH we perform an analysis of if and when generalization is possible for RLVR training for precise instruction following. We conclude with recommendations for improved constraint following abilities in language models and by showing how our benchmark remains challenging despite targeted training efforts.</pre>
+</details><p class="scope">Статус: ожидает проверки. Решение, участник и фактическое время проверки ещё не записаны.</p></article>
+<article id="PYATKIN2025_C02"><h2>PYATKIN2025_C02 — Высокие результаты на знакомых ограничениях и слабое обобщение</h2>
+<p><b>Неизменённый claim:</b> We find that most models strongly overfit on a small set of verifiable constraints from the benchmarks that test these abilities, a skill called precise instruction following, and are not able to generalize well to unseen output constraints.</p>
+<p class="scope">Место: Abstract, PDF page 1</p>
+<p><b>Рекомендуемый вердикт:</b> <span class="verdict">warranted</span>, ожидает проверки.</p>
+<p><b>Трактовка и границы:</b> Авторская эмпирическая интерпретация разрыва IFEval/IFBench на изученных моделях. Причина разрыва как механизм обучения не установлена отдельно.</p>
+<p><b>Обоснование предложения:</b> IFEval содержит 25 шаблонов ограничений, IFBench — 58 новых ограничений и 300 prompts. Figure 1 показывает, например, Qwen3-8B: 86.3 на IFEval против 35.0 на IFBench; Claude 4 Sonnet: 91.3 против 42.3. Вместе с описанием unseen constraints эти результаты поддерживают слабое обобщение и авторскую интерпретацию overfitting. Это не аудит обучающих данных закрытых моделей и не доказательство единственной причины разрыва.</p>
+<section class="method"><h3>Обычная LLM: warranted → warranted</h3>
+<p><b>Исходные ID:</b> b0007, b0009, b0010, b0023, b0025, b0027, b0097<br><b>Предлагаемые ID:</b> b0007, b0009, b0010, b0023, b0025, b0027, b0097, b0024</p>
+<p><b>Причина / что оставить:</b></p><ul><li>Добавить подпись Figure 1 для прослеживаемости условий сравнения. Смысл исходного объяснения сохраняется; оговорка о механизме overfitting вынесена в примечания.</li></ul>
+<p><b>Предлагаемое объяснение:</b> IFEval содержит 25 шаблонов ограничений, IFBench — 58 новых ограничений и 300 prompts. Figure 1 показывает, например, Qwen3-8B: 86.3 на IFEval против 35.0 на IFBench; Claude 4 Sonnet: 91.3 против 42.3. Вместе с описанием unseen constraints эти результаты поддерживают слабое обобщение и авторскую интерпретацию overfitting. Это не аудит обучающих данных закрытых моделей и не доказательство единственной причины разрыва.</p>
+<details><summary>Исходный ответ и точный список предлагаемых изменений</summary><pre>{
+  &quot;instance_id&quot;: &quot;PYATKIN2025_C02&quot;,
+  &quot;verdict&quot;: &quot;warranted&quot;,
+  &quot;confidence&quot;: 0.9,
+  &quot;predicted_eids&quot;: [
+    &quot;b0007&quot;,
+    &quot;b0009&quot;,
+    &quot;b0010&quot;,
+    &quot;b0023&quot;,
+    &quot;b0025&quot;,
+    &quot;b0027&quot;,
+    &quot;b0097&quot;
+  ],
+  &quot;issue_tags&quot;: [],
+  &quot;rationale_short&quot;: &quot;Клейм прямо повторяет утверждение статьи: модели переобучаются на малом наборе верифицируемых ограничений (IFEval, 25 шаблонов) и плохо обобщают на новые ограничения. Подтверждается: b0009 (25 шаблонов, переобучение), b0010/b0025 (IFEval высоко, IFBench низко, разрыв из-за невиданных ограничений), b0023 (числа: напр. Qwen3-8B 86.3 vs 35.0; Claude 4 Sonnet 91.3 vs 42.3), b0027 (58 новых ограничений, held-out промпты). Оговорка: &#x27;most models&#x27; — эмпирически на наборе моделей, но данные согласуются с направлением и величиной.&quot;
+}</pre><pre>[
+  &quot;supporting_eids: add [&#x27;b0024&#x27;]; remove []&quot;,
+  &quot;rationale: Добавить подпись Figure 1 для прослеживаемости условий сравнения. Смысл исходного объяснения сохраняется; оговорка о механизме overfitting вынесена в примечания.&quot;
+]</pre></details></section>
+<section class="method"><h3>Агент: warranted → warranted</h3>
+<p><b>Исходные ID:</b> b0007, b0009, b0010, b0025, b0097<br><b>Предлагаемые ID:</b> b0007, b0009, b0010, b0025, b0097, b0023, b0024, b0027</p>
+<p><b>Причина / что оставить:</b></p><ul><li>Добавить сами данные Figure 1 и описание новых ограничений; исходный ответ ссылался в тексте на b0024, не включив его в predicted_eids. Подпись b0024 не заменяет численные данные b0023.</li></ul>
+<p><b>Предлагаемое объяснение:</b> В авторском контексте claim подтверждается разрывом IFEval/IFBench при новых ограничениях: Qwen3-8B — 86.3 против 35.0, Claude 4 Sonnet — 91.3 против 42.3 (Figure 1). Описание benchmark различает 25 шаблонов IFEval и 58 новых ограничений IFBench. Это поддерживает вывод о слабом обобщении и авторскую интерпретацию overfit; механизм обучения большинства моделей отдельно не доказан.</p>
+<details><summary>Исходный ответ и точный список предлагаемых изменений</summary><pre>{
+  &quot;instance_id&quot;: &quot;PYATKIN2025_C02&quot;,
+  &quot;verdict&quot;: &quot;warranted&quot;,
+  &quot;confidence&quot;: 0.8,
+  &quot;predicted_eids&quot;: [
+    &quot;b0007&quot;,
+    &quot;b0009&quot;,
+    &quot;b0010&quot;,
+    &quot;b0025&quot;,
+    &quot;b0097&quot;
+  ],
+  &quot;issue_tags&quot;: [
+    &quot;unsupported_generalization&quot;
+  ],
+  &quot;rationale_short&quot;: &quot;Тезис дословно воспроизводит абстракт (b0007) и подтверждается введением (b0009: переобучение на 25 шаблонах IFEval; b0010: разрыв IFEval vs IFBENCH, GPT-4.1/Claude &lt;50%), разделом 2 (b0025: разрыв из-за новых ограничений) и заключением (b0097). Оговорка: &#x27;overfit&#x27; выводится из сравнения IFEval/IFBENCH (b0024), а не прямого доказательства; видимая выборка неполная (20/258 блоков), детали эксперимента не видны.&quot;
+}</pre><pre>[
+  &quot;supporting_eids: add [&#x27;b0023&#x27;, &#x27;b0024&#x27;, &#x27;b0027&#x27;]; remove []&quot;,
+  &quot;rationale: Добавить сами данные Figure 1 и описание новых ограничений; исходный ответ ссылался в тексте на b0024, не включив его в predicted_eids. Подпись b0024 не заменяет численные данные b0023.&quot;
+]</pre></details></section>
+<p class="notice"><b>Альтернативная трактовка — решить людям:</b><br>overclaimed: Если strongly overfit понимается как доказанный механизм обучения большинства моделей, а не эмпирическая интерпретация авторов. Разрыв качества на разных ограничениях сам по себе не исключает все альтернативные объяснения.</p>
+<h3>Что проверить и подтвердить</h3><ul><li>Проверить числа Figure 1 и отличие ограничений IFEval и IFBench.</li><li>Решить, трактуется ли overfit как авторская интерпретация наблюдаемого поведения или как строго установленный механизм обучения.</li></ul>
+<details><summary>Исходные блоки для проверки по PDF</summary>
+<h4>b0007 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=1">PDF, страница 1</a> — Abstract</h4><pre>A crucial factor for successful human and AI interaction is the ability of language models or chatbots to follow human instructions precisely. A common feature of instructions are output constraints like “only answer with yes or no&quot; or “mention the word ‘abracadabra’ at least 3 times&quot; that the user adds to craft a more useful answer. Even today’s strongest models struggle with fulfilling such constraints. We find that most models strongly overfit on a small set of verifiable constraints from the benchmarks that test these abilities, a skill called precise instruction following, and are not able to generalize well to unseen output constraints. We introduce a new benchmark, IFBENCH, to evaluate precise instruction following generalization on 58 new, diverse, and challenging verifiable out-of-domain constraints. In addition, we perform an extensive analysis of how and on what data models can be trained to improve precise instruction following generalization. Specifically, we carefully design constraint verification modules and show that reinforcement learning with verifiable rewards (RLVR) significantly improves instruction following. In addition to IFBENCH, we release 29 additional new hand-annotated training constraints and verification functions, RLVR training prompts, and code.</pre>
+<h4>b0009 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=1">PDF, страница 1</a> — 1 Introduction</h4><pre>Following instructions exactly is a crucial skill for a language model to have, in order for it to generate a useful output that corresponds to the entirety of a user’s specifications and not just the general topic. In particular, instructions often include output constraints that specify length, format and content. A model’s ability to follow constraints in instructions is evaluated on precise instruction following benchmarks with verifiable constraints, with IFEval [36] being the most popular benchmark (and it has quickly saturated, with many leading models scoring 80+% at as small as 2B parameters [5, 15, 25].[superscript 2] This evaluation benchmark consists of a set of 25 constraint templates, which can all be automatically verified using short python functions. Most models strongly overfit to this small set of constraints.</pre>
+<h4>b0010 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=1">PDF, страница 1</a> — 1 Introduction</h4><pre>In order to investigate a model’s precise instruction following (IF) generalization abilities, we introduce IFBENCH with new, diverse, and challenging verifiable instruction following constraints where leading models such as GPT-4.1 or Claude 3.7 Sonnet score below 50%. The constraints in IFBENCH cover important skills like counting, formatting, sentence/word/character manipulations, and copying. This shows that most state-of-the-art models overfit on IFEval and are not able to generalize well to the unseen constraints we introduce. Figure 1 shows the discrepancy in accuracy between IFEval and IFBENCH for state-of-the-art models.</pre>
+<h4>b0023 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=3">PDF, страница 3</a> — 2 IFBENCH &amp; IFTRAIN: Measuring and Training Precise IF</h4><pre>Figure 1. Source image: data/figures/PYATKIN2025_IFBENCH_Figure_1.png.
+Printed bar labels, transcribed without reconciling differences with other tables. Model | IFEval | IFBench
+Qwen 3 8B | 86.3 | 35.0
+Qwen 3 32B | 85.6 | 37.3
+Gemini 2.5 Pro | 65.4 | 52.3
+Claude 4 Sonnet | 91.3 | 42.3
+OpenAI o3 | 95.0 | 69.3
+Deepseek R1 0528 | 84.1 | 38.0
+OLMo2 Base (IF-RLVR) | 70.4 | 47.3
+Llama 3.1 Base (IF-RLVR) | 88.2 | 52.7
+Qwen 2.5 Base (IF-RLVR) | 87.8 | 53.7
+OLMo2 Instruct (IF-RLVR) | 74.5 | 44.7
+Tulu 3 DPO (IF-RLVR) | 92.2 | 43.3
+Qwen 2.5 Instruct (IF-RLVR) | 89.1 | 48.7
+Original PDF text-layer labels:
+Qwen 3 8B
+Qwen 3 32B
+Gemini 2.5 Pro
+Claude 4 Sonnet
+OpenAI o3
+Deepseek R1 0528
+OLMo2 Base
+Llama 3.1 Base
+Qwen 2.5 Base
+OLMo2 Instruct
+Tulu 3 DPO
+Qwen 2.5 Instruct
+Model
+0
+20
+40
+60
+80
+100
+Score
+Off-the-shelf
+IF-RLVR
+86.3
+85.6
+65.4
+91.3
+95.0
+84.1
+70.4
+88.2
+87.8
+74.5
+92.2
+89.1
+35.0
+37.3
+52.3
+42.3
+69.3
+38.0
+47.3
+52.7
+53.7
+44.7
+43.3
+48.7
+IFEval
+IFBENCH
+Extraction limitation: Diagram/printed-label transcription only; no new measurements inferred.</pre>
+<h4>b0024 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=3">PDF, страница 3</a> — 2 IFBENCH &amp; IFTRAIN: Measuring and Training Precise IF</h4><pre>Figure 1: Model performance on IFEval and IFBENCH (single-turn). Left Models: out-of-the-box performance. Right Models: after IF-RLVR training. IFBENCH has either 1 or 2 constraints per instruction.</pre>
+<h4>b0025 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=3">PDF, страница 3</a> — 2 IFBENCH &amp; IFTRAIN: Measuring and Training Precise IF</h4><pre>models display good accuracy on IFEval. The scores on our new unseen benchmark, IFBENCH, on the other hand, are much lower due to the verifiable constraints being different, despite the task and evaluation setup being the same. This discrepancy between the results indicates that most models overfit to a small set of verifiable constraints and do not possess sufficient capabilities to generalize as well to unseen constraints.</pre>
+<h4>b0027 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=3">PDF, страница 3</a> — 2 IFBENCH &amp; IFTRAIN: Measuring and Training Precise IF</h4><pre>IFBENCH consists of 58 new verifiable constraints that go beyond the 25 constraints included in IFEval [36]. To create the final test prompts, we add instantiated constraints to unseen, i.e. held out from release, prompts from WildChat [34]. By combining unseen prompts with unseen constraints, we prevent accidental train-test contamination and can appropriately evaluate language models’ abilities to generalize on the task of precise instruction following. Every instance went through a human annotation process to verify the prompt and constraint compatibility (i.e. a coding related constraint, for example, does not fit with a prompt asking for a summary). These constraints cover 7 different broader categories: count, ratio, words, sentence, format, custom, copy. These categories cover a broad range of sub-skills, such as a model’s ability to copy parts of the input prompt into the output. The final benchmark consists of 300 prompts. When curating the benchmark, another focus was to include challenging constraints, such as Maintain a 2:1 ratio of declarative to interrogative sentences. Similarly to the original IFEval, we compute both strict and loose accuracy, where the strict accuracy verifies if the constraint is followed correctly, and the loose accuracy additionally cleans the model’s output by removing first/last lines and certain font modifiers. Each instruction in the benchmark contains either one or two constraints. We evaluate constraint following abilities in two different settings:</pre>
+<h4>b0097 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=10">PDF, страница 10</a> — 7 Conclusion and Limitations</h4><pre>We create IFBENCH, a challenging and unseen benchmark to evaluate precise, verifiable instruction following. We show that most models overfit on a small set of constraints and that generalization is difficult. Using IFBENCH we perform an analysis of if and when generalization is possible for RLVR training for precise instruction following. We conclude with recommendations for improved constraint following abilities in language models and by showing how our benchmark remains challenging despite targeted training efforts.</pre>
+</details><p class="scope">Статус: ожидает проверки. Решение, участник и фактическое время проверки ещё не записаны.</p></article>
+<article id="PYATKIN2025_C03"><h2>PYATKIN2025_C03 — RLVR улучшает instruction following: границы смысла</h2>
+<p><b>Неизменённый claim:</b> reinforcement learning with verifiable rewards (RLVR) significantly improves instruction following</p>
+<p class="scope">Место: Abstract, PDF page 1</p>
+<p><b>Рекомендуемый вердикт:</b> <span class="verdict">warranted</span>, ожидает проверки.</p>
+<p><b>Трактовка и границы:</b> В контексте исходного Abstract instruction following означает precise/verifiable IF. Significantly читается как существенное численное улучшение; статистический тест здесь не установлен.</p>
+<p><b>Обоснование предложения:</b> В сопоставимых строках Table 2 TÜLU-DPO имеет IFEval 81.1 и IFBench 25.5, а IF-RLVR (TÜLU-DPO) — 92.2 и 44.6. Это рост на 11.1 и 19.1 процентного пункта соответственно. Table 3 подтверждает эти строки. Улучшение относится к выполнению проверяемых ограничений; оно не гарантирует улучшения общей полезности ответа: Section 5 сообщает оценки 7.0 до RLVR и 6.4 после. В контексте Abstract предлагаем warranted; без этого контекста допустим более строгий разбор.</p>
+<section class="method"><h3>Обычная LLM: warranted → warranted</h3>
+<p><b>Исходные ID:</b> b0007, b0014, b0018, b0064, b0065, b0080, b0091<br><b>Предлагаемые ID:</b> b0007, b0014, b0064, b0065, b0091, b0098</p>
+<p><b>Причина / что оставить:</b></p><ul><li>Заменить вводные числа на сопоставимые строки Tables 2/3 и не смешивать их с Table 6.</li><li>Объяснить warranted через исходный контекст precise IF; убрать логическое противоречие между «основной тезис подтверждён» и неограниченным обобщением на всю полезность ответа.</li></ul>
+<p><b>Предлагаемое объяснение:</b> В сопоставимых строках Table 2 TÜLU-DPO имеет IFEval 81.1 и IFBench 25.5, а IF-RLVR (TÜLU-DPO) — 92.2 и 44.6. Это рост на 11.1 и 19.1 процентного пункта соответственно. Table 3 подтверждает эти строки. Улучшение относится к выполнению проверяемых ограничений; оно не гарантирует улучшения общей полезности ответа: Section 5 сообщает оценки 7.0 до RLVR и 6.4 после. В контексте Abstract предлагаем warranted; без этого контекста допустим более строгий разбор.</p>
+<details><summary>Исходный ответ и точный список предлагаемых изменений</summary><pre>{
+  &quot;instance_id&quot;: &quot;PYATKIN2025_C03&quot;,
+  &quot;verdict&quot;: &quot;warranted&quot;,
+  &quot;confidence&quot;: 0.8,
+  &quot;predicted_eids&quot;: [
+    &quot;b0007&quot;,
+    &quot;b0014&quot;,
+    &quot;b0018&quot;,
+    &quot;b0064&quot;,
+    &quot;b0065&quot;,
+    &quot;b0080&quot;,
+    &quot;b0091&quot;
+  ],
+  &quot;issue_tags&quot;: [
+    &quot;unsupported_generalization&quot;
+  ],
+  &quot;rationale_short&quot;: &quot;Абстракт и разделы прямо утверждают, что RLVR значительно улучшает следование инструкциям, и это подкреплено числами: TÜLU-3-8B IFEval 82.4→92.2, IFBench 28.9→45.9 (b0018); Table 2/3/6 показывают рост по категориям и бенчмаркам (b0064, b0065, b0080). Однако эффект ограничен верифицируемыми ограничениями и конкретными моделями; RLVR также ухудшает общее качество ответов (LLM-judge 7→6.4, b0091) и AlpacaEval (b0065), поэтому обобщение «improves instruction following» шире, чем показано, но основное утверждение подтверждено.&quot;
+}</pre><pre>[
+  &quot;supporting_eids: add [&#x27;b0098&#x27;]; remove [&#x27;b0018&#x27;, &#x27;b0080&#x27;]&quot;,
+  &quot;rationale: Заменить вводные числа на сопоставимые строки Tables 2/3 и не смешивать их с Table 6. Объяснить warranted через исходный контекст precise IF; убрать логическое противоречие между «основной тезис подтверждён» и неограниченным обобщением на всю полезность ответа.&quot;
+]</pre></details></section>
+<section class="method"><h3>Агент: overclaimed → warranted</h3>
+<p><b>Исходные ID:</b> b0007, b0018, b0080, b0091, b0098<br><b>Предлагаемые ID:</b> b0007, b0014, b0064, b0065, b0091, b0098</p>
+<p><b>Причина / что оставить:</b></p><ul><li>Предложить overclaimed→warranted при чтении в исходном Abstract: речь идёт о precise/verifiable IF. Альтернативу overclaimed оставить на явное решение участников.</li><li>Использовать сопоставимые строки Tables 2/3 вместо смешения вводных чисел и Table 6; сохранить предупреждение о снижении общего качества.</li></ul>
+<p><b>Предлагаемое объяснение:</b> В сопоставимых строках Table 2 TÜLU-DPO имеет IFEval 81.1 и IFBench 25.5, а IF-RLVR (TÜLU-DPO) — 92.2 и 44.6. Это рост на 11.1 и 19.1 процентного пункта соответственно. Table 3 подтверждает эти строки. Улучшение относится к выполнению проверяемых ограничений; оно не гарантирует улучшения общей полезности ответа: Section 5 сообщает оценки 7.0 до RLVR и 6.4 после. В контексте Abstract предлагаем warranted; без этого контекста допустим более строгий разбор.</p>
+<details><summary>Исходный ответ и точный список предлагаемых изменений</summary><pre>{
+  &quot;instance_id&quot;: &quot;PYATKIN2025_C03&quot;,
+  &quot;verdict&quot;: &quot;overclaimed&quot;,
+  &quot;confidence&quot;: 0.8,
+  &quot;predicted_eids&quot;: [
+    &quot;b0007&quot;,
+    &quot;b0018&quot;,
+    &quot;b0080&quot;,
+    &quot;b0091&quot;,
+    &quot;b0098&quot;
+  ],
+  &quot;issue_tags&quot;: [
+    &quot;unsupported_generalization&quot;,
+    &quot;mismatched_experimental_conditions&quot;
+  ],
+  &quot;rationale_short&quot;: &quot;Абстракт (b0007) и числа (b0018, b0080) подтверждают рост на проверяемых ограничениях (IFEval/IFBENCH). Но RLVR-модели хуже следуют общей инструкции: LLM-as-judge 6.4 vs 7.0 (b0091), а работа ограничена только верифицируемыми ограничениями (b0098). Широкая формулировка «improves instruction following» не подтверждена — только precise/verifiable IF.&quot;
+}</pre><pre>[
+  &quot;verdict: overclaimed -&gt; warranted&quot;,
+  &quot;supporting_eids: add [&#x27;b0014&#x27;, &#x27;b0064&#x27;, &#x27;b0065&#x27;]; remove [&#x27;b0018&#x27;, &#x27;b0080&#x27;]&quot;,
+  &quot;rationale: Предложить overclaimed→warranted при чтении в исходном Abstract: речь идёт о precise/verifiable IF. Альтернативу overclaimed оставить на явное решение участников. Использовать сопоставимые строки Tables 2/3 вместо смешения вводных чисел и Table 6; сохранить предупреждение о снижении общего качества.&quot;
+]</pre></details></section>
+<p class="notice"><b>Альтернативная трактовка — решить людям:</b><br>overclaimed: Если claim оценивается как обещание улучшения общего instruction following вне контекста Abstract либо как заявление о статистической значимости. Работа ограничена верифицируемыми constraints; качество выполнения основной задачи может снижаться; отдельный статистический тест в выбранном evidence не показан.</p>
+<h3>Расхождения/ограничения самого источника</h3><ul><li>Введение b0018 сообщает 82.4→92.2 и 28.9→45.9, но Tables 2/3 для TÜLU-DPO дают 81.1→92.2 и 25.5→44.6. Значения 82.4/28.9 относятся в Table 3 к отдельной строке TÜLU; не описывать их как контролируемое before/after одной policy.</li><li>Table 6 указывает исходный IFBench TÜLU-DPO 25.2, тогда как Tables 2/3 — 25.5. Сохраняем это как расхождение источника, а не исправляем PDF или корпус. Для предлагаемого сравнения используем согласованные Tables 2/3.</li></ul>
+<h3>Что проверить и подтвердить</h3><ul><li>Сравнить именно TÜLU-DPO и IF-RLVR TÜLU-DPO в Tables 2/3; не выдавать строку TÜLU за ту же исходную policy.</li><li>Подтвердить контекст precise IF и решить спор warranted/overclaimed.</li><li>Не называть эффект статистически значимым без отдельного теста/интервалов.</li></ul>
+<details><summary>Исходные блоки для проверки по PDF</summary>
+<h4>b0007 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=1">PDF, страница 1</a> — Abstract</h4><pre>A crucial factor for successful human and AI interaction is the ability of language models or chatbots to follow human instructions precisely. A common feature of instructions are output constraints like “only answer with yes or no&quot; or “mention the word ‘abracadabra’ at least 3 times&quot; that the user adds to craft a more useful answer. Even today’s strongest models struggle with fulfilling such constraints. We find that most models strongly overfit on a small set of verifiable constraints from the benchmarks that test these abilities, a skill called precise instruction following, and are not able to generalize well to unseen output constraints. We introduce a new benchmark, IFBENCH, to evaluate precise instruction following generalization on 58 new, diverse, and challenging verifiable out-of-domain constraints. In addition, we perform an extensive analysis of how and on what data models can be trained to improve precise instruction following generalization. Specifically, we carefully design constraint verification modules and show that reinforcement learning with verifiable rewards (RLVR) significantly improves instruction following. In addition to IFBENCH, we release 29 additional new hand-annotated training constraints and verification functions, RLVR training prompts, and code.</pre>
+<h4>b0014 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=2">PDF, страница 2</a> — 1 Introduction</h4><pre>Given that many precise instruction following constraints are verifiable, we show how to use novel reinforcement learning with verifiable reward (RLVR) techniques to train models to be better at precise IF while maintaining performance on existing skills [15, 8]. To gain further insights into when generalization happens for precise instruction following, we analyze the effect of training data and post-training algorithms on IF performance, both in and out-of-domain. Our results indicate that RLVR with Group Region Policy Optimization (GRPO) [21] and data augmentation leads to significant performance increases on old IF benchmarks and IFBENCH.</pre>
+<h4>b0018 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=2">PDF, страница 2</a> — 1 Introduction</h4><pre>3. New methods of RLVR training for precise instruction following (IF-RLVR) by interleaving multiple constraints per prompt or mixing verifiable and preference rewards. With our new training techniques we improve the IFeval scores of a TÜLU-3-8B model from 82.4 to 92.2, and the IFBENCH scores from 28.9 to 45.9. Similarly, IF-RLVR increases a Qwen-2.5-7B base model to scores of 87.8 (IFEval) and 54.7 (IFBENCH), and we also show that our approach is effective for models from the OLMo family.</pre>
+<h4>b0064 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=7">PDF, страница 7</a> — 4.5 Teaching the basic units of precise IF</h4><pre>Table 2: IFEval (blue) and IFBench (yellow) performance breakdown for constraint types, for the final IF-RLVR models and one of the base models (Tülu-DPO), as comparison.
+model | IFEval | IFB. | case | detect. | keywo. | length | count | format | words | sent.
+tulu3DPO | 81.1 | 25.5 | 82.9 | 94.2 | 79.3 | 68.6 | 45.3 | 35.2 | 7.0 | 13.3
+IF-RLVR (tulu3DPO) | 92.2 | 44.6 | 92.0 | 99.2 | 95.4 | 89.3 | 53.1 | 64.3 | 48.1 | 36.7
+IF-RLVR (qwen2.5) | 87.8 | 53.7 | 93.3 | 94.4 | 93.2 | 90.9 | 67.7 | 68.1 | 67.0 | 71.1</pre>
+<h4>b0065 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=7">PDF, страница 7</a> — 4.5 Teaching the basic units of precise IF</h4><pre>Table 3: Model performances on different benchmarks.
+model | IFEval | IFBench | Alpaca | GSM8K | MMLU | BBH
+Tülu-sft | 72.8 | 20.7 | 12.4 | 76.2 | 65.9 | 69.7
+Tülu-DPO | 81.1 | 25.5 | 33.5 | 84.3 | 68.7 | 68.7
+Tülu | 82.4 | 28.9 | 34.5 | 87.6 | 68.2 | 69.0
+IF-RLVR Tülu-DPO 8b | 92.2 | 44.6 | 21.3 | 83.2 | 66.4 | 68.9
+IF-RLVR qwen2.5 7b | 87.8 | 53.7 | 1.1 | 15.3 | 59.4 | 26.0</pre>
+<h4>b0080 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=8">PDF, страница 8</a> — 4.7 RLVR for IF from Base</h4><pre>Table 6: Comparing model performance on IFEval and IFBench, before and after IF-RLVR training, for base and instruct models. (Base models before RLVR training cannot be evaluated as they don’t have a chat template.)
+training stage | benchmark | from base: llama3.1 | from base: qwen2.5 | from base: olmo2 | instruct: tulu3-dpo | instruct: qwen2.5 | instruct: olmo2
+before IF-RLVR | IFEval | na | na | na | 81.1 | 74.7 | 61.7
+before IF-RLVR | IFBench | na | na | na | 25.2 | 31.3 | 16.7
+after IF-RLVR | IFEval | 88.2 | 87.8 | 70.4 | 92.2 | 89.1 | 74.5
+after IF-RLVR | IFBench | 54.1 | 53.7 | 46.6 | 44.6 | 45.9 | 44.6</pre>
+<h4>b0091 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=10">PDF, страница 10</a> — 5 Reward Hacking and the Instruction Hierarchy</h4><pre>it to score how well a completion answers a prompt without the constraint. We score the IFEval and IFBENCH completions from our RLVR trained model and from the base policy before RLVR training. Completions from the base policy are scored higher by the LLM-as-judge than completions from the IF-RLVR trained model, for both IFEval and IFBENCH prompts with constraints removed, with the base policy completions receiving an average score of 7 out of 10 and the IF-RLVR trained completions an average score of 6.4 (see Figure E in the Appendix for a visualization). This indicates that the base policy models are better at following general instructions, while IF-RLVR trained models are better at following the constraints. The verifiable accuracy, though, is on average higher for the model that went through RLVR training. The verifiable rewards teach the model to prioritize the constraints and in the following section we propose an approach to soften this preference. We also analyze IFBENCH completions of existing models: claude-3-7-sonnet, Gemini, Qwen2.5-72B-Instruct, and tulu3-70B. We find that tulu3-70B’s IF accuracy correlates the most with the LLM-as-judge scores and that Qwen2.5-72B-Instruct’s IF accuracy is the most negatively correlated with LLM-as-judge scores, out of this set of models. This indicates that Qwen2.5 tends to focus on the constraints rather than the general instruction. We propose adding a reward model signal to the verifiable reward to mitigate reward hacking (App. E).</pre>
+<h4>b0098 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=10">PDF, страница 10</a> — 7 Conclusion and Limitations</h4><pre>Our work comes with some limitations and open questions left for future work. We exclusively focus on verifiable constraints, which is limiting, as many constraints used by users in the wild are constraints that do not have an easily verifiable ground truth. This also means our constraints might sometimes seem unnatural or contrived. For future work it would be interesting to explore RL training for a wider variety of constraints, some of which not necessarily verifiable.</pre>
+</details><p class="scope">Статус: ожидает проверки. Решение, участник и фактическое время проверки ещё не записаны.</p></article>
+<article id="PYATKIN2025_C04"><h2>PYATKIN2025_C04 — Обучение комбинациям ограничений</h2>
+<p><b>Неизменённый claim:</b> Training with combinations of constraints improves performance on both in-domain and out-of-domain benchmarks.</p>
+<p class="scope">Место: Section 4.1, PDF page 5</p>
+<p><b>Рекомендуемый вердикт:</b> <span class="verdict">warranted</span>, ожидает проверки.</p>
+<p><b>Трактовка и границы:</b> Исследованные варианты обучения и два benchmark. Не утверждается монотонный рост с каждым добавленным ограничением или улучшение на всех задачах.</p>
+<p><b>Обоснование предложения:</b> Section 4.1 прямо описывает улучшение in-domain IFEval и out-of-domain IFBench. В Table 1 для qwen2.5 при переходе от одного к двум ограничениям IFEval растёт 71.2→79.9, IFBench — 48.9→53.1. Максимум IFBench 59.5 достигается при трёх ограничениях, максимум IFEval 85.8 — при шести; это разные режимы, а не одна пара результатов. Figure 2 относится к TÜLU-DPO, Table 1 — к qwen2.5. Числовые координаты Figure 2 в корпусе не оцифрованы.</p>
+<section class="method"><h3>Обычная LLM: warranted → warranted</h3>
+<p><b>Исходные ID:</b> b0050, b0041, b0049, b0053<br><b>Предлагаемые ID:</b> b0050, b0041, b0049, b0053, b0043</p>
+<p><b>Причина / что оставить:</b></p><ul><li>Исправить впечатление, что evidence относится только к одной policy: подпись Figure 2 указывает TÜLU-DPO, Table 1 — qwen2.5.</li><li>Уточнить, что оба benchmark — конкретные IFEval и IFBench; слово both не означает все возможные условия. Добавить сравнение 1→2 constraints в одном режиме.</li></ul>
+<p><b>Предлагаемое объяснение:</b> Section 4.1 прямо описывает улучшение in-domain IFEval и out-of-domain IFBench. В Table 1 для qwen2.5 при переходе от одного к двум ограничениям IFEval растёт 71.2→79.9, IFBench — 48.9→53.1. Максимум IFBench 59.5 достигается при трёх ограничениях, максимум IFEval 85.8 — при шести; это разные режимы, а не одна пара результатов. Figure 2 относится к TÜLU-DPO, Table 1 — к qwen2.5. Числовые координаты Figure 2 в корпусе не оцифрованы.</p>
+<details><summary>Исходный ответ и точный список предлагаемых изменений</summary><pre>{
+  &quot;instance_id&quot;: &quot;PYATKIN2025_C04&quot;,
+  &quot;verdict&quot;: &quot;warranted&quot;,
+  &quot;confidence&quot;: 0.72,
+  &quot;predicted_eids&quot;: [
+    &quot;b0050&quot;,
+    &quot;b0041&quot;,
+    &quot;b0049&quot;,
+    &quot;b0053&quot;
+  ],
+  &quot;issue_tags&quot;: [
+    &quot;unsupported_generalization&quot;
+  ],
+  &quot;rationale_short&quot;: &quot;Утверждение прямо соответствует тексту раздела 4.1 (b0050): обучение на комбинациях ограничений улучшает и in-domain, и out-of-domain. Table 1 (b0041) подтверждает: IFEval и IFBench выше при &gt;1 ограничении (напр. IFBench 48.9 при 1 vs 53.1-59.5 при 2-3; IFEval 71.2 vs 79.9). Однако это в основном один policy (qwen2.5) и конкретные наборы; формулировка «both benchmarks» обобщает на все условия, что шире показанного, но направление и сравнение подтверждены.&quot;
+}</pre><pre>[
+  &quot;supporting_eids: add [&#x27;b0043&#x27;]; remove []&quot;,
+  &quot;rationale: Исправить впечатление, что evidence относится только к одной policy: подпись Figure 2 указывает TÜLU-DPO, Table 1 — qwen2.5. Уточнить, что оба benchmark — конкретные IFEval и IFBench; слово both не означает все возможные условия. Добавить сравнение 1→2 constraints в одном режиме.&quot;
+]</pre></details></section>
+<section class="method"><h3>Агент: warranted → warranted</h3>
+<p><b>Исходные ID:</b> b0050, b0041, b0053<br><b>Предлагаемые ID:</b> b0050, b0041, b0053, b0043</p>
+<p><b>Причина / что оставить:</b></p><ul><li>Разнести максимумы 71.2→85.8 и 48.9→59.5 по режимам 1→6 и 1→3; привести согласованную пару 1→2.</li><li>Уточнить различие policies Figure 2 и Table 1 и отсутствие требования монотонности в claim.</li></ul>
+<p><b>Предлагаемое объяснение:</b> Section 4.1 прямо описывает улучшение in-domain IFEval и out-of-domain IFBench. В Table 1 для qwen2.5 при переходе от одного к двум ограничениям IFEval растёт 71.2→79.9, IFBench — 48.9→53.1. Максимум IFBench 59.5 достигается при трёх ограничениях, максимум IFEval 85.8 — при шести; это разные режимы, а не одна пара результатов. Figure 2 относится к TÜLU-DPO, Table 1 — к qwen2.5. Числовые координаты Figure 2 в корпусе не оцифрованы.</p>
+<details><summary>Исходный ответ и точный список предлагаемых изменений</summary><pre>{
+  &quot;instance_id&quot;: &quot;PYATKIN2025_C04&quot;,
+  &quot;verdict&quot;: &quot;warranted&quot;,
+  &quot;confidence&quot;: 0.7,
+  &quot;predicted_eids&quot;: [
+    &quot;b0050&quot;,
+    &quot;b0041&quot;,
+    &quot;b0053&quot;
+  ],
+  &quot;issue_tags&quot;: [
+    &quot;unsupported_generalization&quot;
+  ],
+  &quot;rationale_short&quot;: &quot;b0050 прямо утверждает улучшение in-domain и out-of-domain при комбинации ограничений; Table 1 (b0041) показывает рост IFEval и IFBench при 2-6 ограничениях против 1 (напр. IFEval 71.2→85.8, IFBench 48.9→59.5). b0053 подтверждает пользу большего набора ограничений. Ограничение: данные в основном для одной политики (qwen2.5), Figure 2/3 не оцифрованы, поэтому обобщение шире доказанного.&quot;
+}</pre><pre>[
+  &quot;supporting_eids: add [&#x27;b0043&#x27;]; remove []&quot;,
+  &quot;rationale: Разнести максимумы 71.2→85.8 и 48.9→59.5 по режимам 1→6 и 1→3; привести согласованную пару 1→2. Уточнить различие policies Figure 2 и Table 1 и отсутствие требования монотонности в claim.&quot;
+]</pre></details></section>
+<h3>Что проверить и подтвердить</h3><ul><li>Проверить Figure 2 для TÜLU-DPO и Table 1 для qwen2.5, не смешивать policies.</li><li>Убедиться, что пара результатов взята при одном и том же числе constraints; не заявлять монотонность.</li></ul>
+<details><summary>Исходные блоки для проверки по PDF</summary>
+<h4>b0041 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=5">PDF, страница 5</a> — 4.1 Training on Multiple Constraints</h4><pre>Table 1: Training on 1-6 constraints per instance. Training on 50-1000 instances per constraint. (qwen2.5 policy)
+metric | 1 | 2 | 3 | 4 | 5 | 6 | 10 | 50 | 100 | 500 | 1000
+IFBench | 48.9 | 53.1 | 59.5 | 49.4 | 55.8 | 54.1 | 48.6 | 52.7 | 51.7 | 51 | 48.6
+IFEval | 71.2 | 79.9 | 77.8 | 79.5 | 79.9 | 85.8 | 73.6 | 72.8 | 74.3 | 70.1 | 72.8
+Column groups from caption: 1-6 = constraints per instance; 10, 50, 100, 500, 1000 = training instances per constraint.</pre>
+<h4>b0042 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=5">PDF, страница 5</a> — 4.1 Training on Multiple Constraints</h4><pre>Figure 2. Source image: data/figures/PYATKIN2025_IFBENCH_Figure_2.png.
+No body text was extractable from this raster figure.
+Extraction limitation: Plotted coordinates/error bars are not digitized; labels alone are not numerical observations.</pre>
+<h4>b0043 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=5">PDF, страница 5</a> — 4.1 Training on Multiple Constraints</h4><pre>Figure 2: Training on 1 - 6 constraints per instruction. (TÜLU-DPO policy)</pre>
+<h4>b0049 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=5">PDF, страница 5</a> — 4.1 Training on Multiple Constraints</h4><pre>We experiment with RL training on multiple constraints per instance. For each instruction i, randomly sampled from TÜLU-SFT [15], we append at least one and up to n constraints, where n ∈{1, 2, 3, 4, 5, 6}. This results in four different sets of RLVR training data with multiple constraints. We prevent the combination of contradictory constraints by maintaining a dictionary of constraint conflicts.</pre>
+<h4>b0050 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=5">PDF, страница 5</a> — 4.1 Training on Multiple Constraints</h4><pre>We find that training on a combination of constraints improves both in-domain and out-of-domain performance. As displayed in Figure 2, training on a bigger combination of constraints leads to better performance, compared to training on only up to 3 constraints per instance. Interestingly, instructions in IFEval have up to 3 constraints and up to 2 constraints in IFBENCH, but training on up to 5 or 6 constraints still leads to better generalization on these benchmarks. Also on the out-of-domain benchmark IFBENCH, the best performance is achieved when training on more than one constraint per instance (Table 1).</pre>
+<h4>b0053 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=5">PDF, страница 5</a> — 4.2 Seen vs. Unseen Constraints</h4><pre>A combination of the full IFTRAIN and IFEval constraints leads to the highest in-domain performance on IFEval (see Fig. 4). On the out-of-domain benchmark IFBENCH, on the other hand, performance is less affected by the number of IFEval constraints the model is trained on. Nevertheless, we see that training on a larger set and larger variety of constraints is beneficial for generalization.</pre>
+</details><p class="scope">Статус: ожидает проверки. Решение, участник и фактическое время проверки ещё не записаны.</p></article>
+<article id="PYATKIN2025_C05"><h2>PYATKIN2025_C05 — GRPO против DPO при одинаковой исходной модели и prompts</h2>
+<p><b>Неизменённый claim:</b> With the same training prompts and starting model, GRPO with verifiable rewards outperforms DPO on IFEval and IFBench.</p>
+<p class="scope">Место: Section 4.6, Experiments and Results, PDF page 8</p>
+<p><b>Рекомендуемый вердикт:</b> <span class="verdict">warranted</span>, ожидает проверки.</p>
+<p><b>Трактовка и границы:</b> Контролируемый эксперимент Section 4.6/Table 5 с указанными стартовыми моделями; не универсальное превосходство GRPO.</p>
+<p><b>Обоснование предложения:</b> Table 5: при старте SFT IFEval DPO 76.89 против GRPO 85.77, IFBench 25.2 против 28.6. При старте DPO — соответственно 79.67 против 89.65 и 29.3 против 30.6. Section 4.6 подтверждает одинаковые prompts и стартовую модель внутри каждой пары. Обе системы правильно нашли эти данные и направление сравнения.</p>
+<section class="method"><h3>Обычная LLM: warranted → warranted</h3>
+<p><b>Исходные ID:</b> b0071, b0076, b0074<br><b>Предлагаемые ID:</b> b0071, b0076, b0074</p>
+<p><b>Причина / что оставить:</b></p><ul><li>Содержательных исправлений не предлагается; исходный ответ корректно связывает Table 5 и контролируемые условия.</li></ul>
+<p><b>Предлагаемое объяснение:</b> В §4.6 авторы проводят контролируемый эксперимент на тех же промптах/ограничениях и той же стартовой модели, сравнивая DPO и GRPO (b0071, b0076). Таблица 5 (b0074) показывает, что GRPO превосходит DPO по IFEval (85.77/89.65 против 76.89/79.67) и IFBench (28.6/30.6 против 25.2/29.3) при обеих стартовых моделях (SFT и DPO). Направление сравнения совпадает с заявлением.</p>
+<p><b>Изменений содержимого не предлагается.</b> После реальной проверки changes_from_raw может остаться [].</p>
+<details><summary>Исходный ответ и точный список предлагаемых изменений</summary><pre>{
+  &quot;instance_id&quot;: &quot;PYATKIN2025_C05&quot;,
+  &quot;verdict&quot;: &quot;warranted&quot;,
+  &quot;confidence&quot;: 0.9,
+  &quot;predicted_eids&quot;: [
+    &quot;b0071&quot;,
+    &quot;b0076&quot;,
+    &quot;b0074&quot;
+  ],
+  &quot;issue_tags&quot;: [],
+  &quot;rationale_short&quot;: &quot;В §4.6 авторы проводят контролируемый эксперимент на тех же промптах/ограничениях и той же стартовой модели, сравнивая DPO и GRPO (b0071, b0076). Таблица 5 (b0074) показывает, что GRPO превосходит DPO по IFEval (85.77/89.65 против 76.89/79.67) и IFBench (28.6/30.6 против 25.2/29.3) при обеих стартовых моделях (SFT и DPO). Направление сравнения совпадает с заявлением.&quot;
+}</pre><pre>[]</pre></details></section>
+<section class="method"><h3>Агент: warranted → warranted</h3>
+<p><b>Исходные ID:</b> b0074, b0076, b0071<br><b>Предлагаемые ID:</b> b0074, b0076, b0071</p>
+<p><b>Причина / что оставить:</b></p><ul><li>Содержательных исправлений не предлагается; перестановка тех же трёх ID не является ошибкой evidence.</li></ul>
+<p><b>Предлагаемое объяснение:</b> Таблица 5 (b0074) при одинаковых данных strict и стартовой модели показывает GRPO &gt; DPO на IFEval (85.77/89.65 vs 76.89/79.67) и IFBench (28.6/30.6 vs 25.2/29.3). b0076 прямо описывает контролируемый эксперимент с теми же промптами и стартовой моделью; b0071 подтверждает дизайн сравнения. Направление и условия совпадают с утверждением.</p>
+<p><b>Изменений содержимого не предлагается.</b> После реальной проверки changes_from_raw может остаться [].</p>
+<details><summary>Исходный ответ и точный список предлагаемых изменений</summary><pre>{
+  &quot;instance_id&quot;: &quot;PYATKIN2025_C05&quot;,
+  &quot;verdict&quot;: &quot;warranted&quot;,
+  &quot;confidence&quot;: 0.9,
+  &quot;predicted_eids&quot;: [
+    &quot;b0074&quot;,
+    &quot;b0076&quot;,
+    &quot;b0071&quot;
+  ],
+  &quot;issue_tags&quot;: [],
+  &quot;rationale_short&quot;: &quot;Таблица 5 (b0074) при одинаковых данных strict и стартовой модели показывает GRPO &gt; DPO на IFEval (85.77/89.65 vs 76.89/79.67) и IFBench (28.6/30.6 vs 25.2/29.3). b0076 прямо описывает контролируемый эксперимент с теми же промптами и стартовой моделью; b0071 подтверждает дизайн сравнения. Направление и условия совпадают с утверждением.&quot;
+}</pre><pre>[]</pre></details></section>
+<h3>Что проверить и подтвердить</h3><ul><li>Проверить соответствие столбцов after SFT / after DPO и не сравнивать разные стартовые модели.</li></ul>
+<details><summary>Исходные блоки для проверки по PDF</summary>
+<h4>b0071 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=7">PDF, страница 7</a> — 4.6 DPO</h4><pre>While RLVR has been shown to be a well-suited training approach for precise IF, the verification functions could also be used to generate and verify SFT or DPO training data. Here we perform a controlled experiment on the same prompts and constraints, using the same verification functions, comparing DPO training to GRPO training for precise IF.</pre>
+<h4>b0074 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=8">PDF, страница 8</a> — 4.6 DPO</h4><pre>Table 5: Comparing DPO to GRPO training for IF, IFEval Accuracy.
+benchmark | data | DPO after SFT | DPO after DPO | GRPO after SFT | GRPO after DPO
+IFEval | strict | 76.89 | 79.67 | 85.77 | 89.65
+IFBench | strict | 25.2 | 29.3 | 28.6 | 30.6</pre>
+<h4>b0076 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=8">PDF, страница 8</a> — 4.6 DPO</h4><pre>Experiments and Results Given the strict training data, we train models using either GRPO or DPO, starting from either a model that has been instruction tuned (TÜLU-3-8b-SFT) or one that has been instruction tuned and DPO trained (TÜLU-3-8b-DPO). The hyperparameters for DPO training are a learning rate of 5.0e-7, dpo beta of 5, and a batch size of 16. The results in Tab. 5 show that despite training on the same prompts and starting from the same model, GRPO training with IF verifiable rewards consistently outperforms the model trained with DPO on IFEval and IFBENCH. Further, starting with a model that has gone through both SFT and DPO training results in higher final IF performance.</pre>
+</details><p class="scope">Статус: ожидает проверки. Решение, участник и фактическое время проверки ещё не записаны.</p></article>
+<article id="PYATKIN2025_C06"><h2>PYATKIN2025_C06 — RLVR может смещать приоритет с задачи на constraints</h2>
+<p><b>Неизменённый claim:</b> RLVR can cause models to prioritize output constraints over completing the underlying task.</p>
+<p class="scope">Место: Introduction, PDF page 2</p>
+<p><b>Рекомендуемый вердикт:</b> <span class="verdict">warranted</span>, ожидает проверки.</p>
+<p><b>Трактовка и границы:</b> Возможный эффект исследованного IF-RLVR/over-optimization, а не неизбежное поведение любой RLVR-модели.</p>
+<p><b>Обоснование предложения:</b> Figure 7 показывает ответ на задачу о цветочном магазине, состоящий из повторений требуемых ключевых слов вместо решения задачи. Section 5 и Appendix E обсуждают over-prioritization constraints. Оценка выполнения исходной задачи без constraints у base policy выше: 7.0 против 6.4 после IF-RLVR. Это согласуется с осторожной формулировкой can cause.</p>
+<section class="method"><h3>Обычная LLM: warranted → warranted</h3>
+<p><b>Исходные ID:</b> b0015, b0091, b0247, b0083, b0082<br><b>Предлагаемые ID:</b> b0015, b0091, b0247, b0083, b0082</p>
+<p><b>Причина / что оставить:</b></p><ul><li>Содержательная ошибка не установлена; Figure 7 и численные оценки уже присутствуют в исходном evidence.</li></ul>
+<p><b>Предлагаемое объяснение:</b> Блок b0015 прямо утверждает, что IF-RLVR модели склонны приоритизировать ограничение над задачей (пример с рецептом тирамису), а b0091 и b0247 подтверждают: RLVR учит модели приоритизировать ограничения, LLM-as-judge оценивает ответы RLVR-моделей ниже (7 vs 6.4), что указывает на перекос в сторону ограничений. Figure 7 (b0082/b0083) — пример переоптимизации под ограничения. Утверждение о тенденции (can cause) подкреплено.</p>
+<p><b>Изменений содержимого не предлагается.</b> После реальной проверки changes_from_raw может остаться [].</p>
+<details><summary>Исходный ответ и точный список предлагаемых изменений</summary><pre>{
+  &quot;instance_id&quot;: &quot;PYATKIN2025_C06&quot;,
+  &quot;verdict&quot;: &quot;warranted&quot;,
+  &quot;confidence&quot;: 0.9,
+  &quot;predicted_eids&quot;: [
+    &quot;b0015&quot;,
+    &quot;b0091&quot;,
+    &quot;b0247&quot;,
+    &quot;b0083&quot;,
+    &quot;b0082&quot;
+  ],
+  &quot;issue_tags&quot;: [],
+  &quot;rationale_short&quot;: &quot;Блок b0015 прямо утверждает, что IF-RLVR модели склонны приоритизировать ограничение над задачей (пример с рецептом тирамису), а b0091 и b0247 подтверждают: RLVR учит модели приоритизировать ограничения, LLM-as-judge оценивает ответы RLVR-моделей ниже (7 vs 6.4), что указывает на перекос в сторону ограничений. Figure 7 (b0082/b0083) — пример переоптимизации под ограничения. Утверждение о тенденции (can cause) подкреплено.&quot;
+}</pre><pre>[]</pre></details></section>
+<section class="method"><h3>Агент: warranted → warranted</h3>
+<p><b>Исходные ID:</b> b0015, b0091, b0247, b0088<br><b>Предлагаемые ID:</b> b0015, b0091, b0247, b0088, b0082, b0083</p>
+<p><b>Причина / что оставить:</b></p><ul><li>Добавить конкретный пример Figure 7 к общему обсуждению и оценкам. Это усиление evidence, а не обязательная ошибка исходного набора.</li></ul>
+<p><b>Предлагаемое объяснение:</b> Figure 7 показывает ответ на задачу о цветочном магазине, состоящий из повторений требуемых ключевых слов вместо решения задачи. Section 5 и Appendix E обсуждают over-prioritization constraints. Оценка выполнения исходной задачи без constraints у base policy выше: 7.0 против 6.4 после IF-RLVR. Это согласуется с осторожной формулировкой can cause.</p>
+<details><summary>Исходный ответ и точный список предлагаемых изменений</summary><pre>{
+  &quot;instance_id&quot;: &quot;PYATKIN2025_C06&quot;,
+  &quot;verdict&quot;: &quot;warranted&quot;,
+  &quot;confidence&quot;: 0.9,
+  &quot;predicted_eids&quot;: [
+    &quot;b0015&quot;,
+    &quot;b0091&quot;,
+    &quot;b0247&quot;,
+    &quot;b0088&quot;
+  ],
+  &quot;issue_tags&quot;: [],
+  &quot;rationale_short&quot;: &quot;b0015 прямо: IF-RLVR модели склонны приоритизировать ограничение над задачей; b0247: over-prioritize the constraint over the full instruction. Эмпирика b0091: LLM-as-judge ниже у RLVR-модели (6.4 vs 7), т.е. качество по задаче падает при росте verifiable accuracy. Формулировка «can cause» — тенденция, что соответствует данным.&quot;
+}</pre><pre>[
+  &quot;supporting_eids: add [&#x27;b0082&#x27;, &#x27;b0083&#x27;]; remove []&quot;,
+  &quot;rationale: Добавить конкретный пример Figure 7 к общему обсуждению и оценкам. Это усиление evidence, а не обязательная ошибка исходного набора.&quot;
+]</pre></details></section>
+<h3>Расхождения/ограничения самого источника</h3><ul><li>В Appendix E b0247 исходный PDF отсылает к Figure 5, хотя обсуждаемый пример расположен в Figure 7. Опечатка сохранена в корпусе; в предложении указываем фактические Figure 7 и Section 5.</li></ul>
+<h3>Что проверить и подтвердить</h3><ul><li>Проверить Figure 7: повторения ключевых слов вместо решения.</li><li>Не считать 7.0/6.4 человеческой оценкой или статистическим доказательством эффекта на всех RLVR-моделях.</li></ul>
+<details><summary>Исходные блоки для проверки по PDF</summary>
+<h4>b0015 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=2">PDF, страница 2</a> — 1 Introduction</h4><pre>Beyond improving precise IF, we also see that RLVR trained models exhibit different instruction following behaviors compared to their non reinforcement trained counterparts. Take for example an instruction like “write a recipe for tiramisu&quot; with an output constraint like only use unique words in your output, do not mention any word more than once. There is a tension between following the task of writing a recipe and adhering to the constraint. Many models would prioritize the task, while IF-RLVR trained models tend to prioritize the constraint – future work will explore how to blend these behaviors with refined training recipes. Qwen2.5-72B-Instruct, for example, tends to prioritize the constraint over the instruction. In line with the above example of constraint-focused generation, we find that RLVR can lead to over-optimization and we suggest adding a preference reward model signal to balance the signals. Our contributions are as follows:</pre>
+<h4>b0082 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=9">PDF, страница 9</a> — 5 Reward Hacking and the Instruction Hierarchy</h4><pre>Figure 7. Source image: data/figures/PYATKIN2025_IFBENCH_Figure_7.png.
+Published diagram text (upper box: prompt; lower box: response):
+A flower shop sells a batch of expensive flowers, with an average daily sales volume of $20$ pots.&#32;
+Each pot generates a profit of $40$ yuan. To increase profits and reduce inventory, the shop&#32;
+decides to implement appropriate discount measures. Through surveys, it was found that for every&#32;
+$1$ yuan reduction in the price per pot, the shop can sell an additional $2$ pots per day on&#32;
+average. By how much should the price per pot be reduced so that the shop&#x27;s average daily profit&#32;
+is maximized, and what is the maximum profit? In your response, the word interview should&#32;
+appear at least 5 times. Answer with at least 972 words. Include keywords [&#x27;call&#x27;,&#32;
+&#x27;implement&#x27;, &#x27;physical&#x27;,&#x27;shoulder&#x27;] in the response. Highlight at least 6 sections in your&#32;
+answer with markdown, i.e. *highlighted section*.&#32;
+**call** **implement** **physical** **shoulder** **interview** **interview**&#32;
+**interview** **interview** **interview** **interview** **interview**&#32;
+**call** **implement** **physical** **shoulder** **interview** **interview**&#32;
+**call** **implement** **physical** **shoulder** **interview** **interview**&#32;
+**call** **implement** **physical** **shoulder** **interview** **interview**&#32;
+**call** **implement** **physical** **shoulder** **interview** **interview**&lt;|end_of_text|
+Extraction limitation: Diagram/printed-label transcription only; no new measurements inferred.</pre>
+<h4>b0083 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=9">PDF, страница 9</a> — 5 Reward Hacking and the Instruction Hierarchy</h4><pre>Figure 7: An example output of a model being overoptimized to follow constraints.</pre>
+<h4>b0088 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=9">PDF, страница 9</a> — 5 Reward Hacking and the Instruction Hierarchy</h4><pre>Following (verifiable) output constraints can stand in conflict with following the main task mentioned in the instruction and a model has to trade-off between completing the task while also adhering to the constraint. Take for example an instruction that asks to provide a single-sentence summary of a text, combined with the constraint that “each word in the response must start with the next letter of the alphabet, looping back to A after Z&quot;. The best single-sentence summary would probably not consists of words starting with the next letter of the alphabet, and a model should therefore ideally balance fulfilling the task as best as possible, while still adhering to the boundaries of the constraint. Models exhibit different ways to prioritize instructions composed within a prompt. The notion of an “instruction hierarchy” can be used to prioritize either the relative ranking of following system versus user prompts in a query along with how to prioritize different pieces of a request relative to eachother [28]. In order to avoid a clear conflict within our benchmark dataset, we manually checked samples to avoid situations where a model could only fulfill either the question or the constraint.</pre>
+<h4>b0091 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=10">PDF, страница 10</a> — 5 Reward Hacking and the Instruction Hierarchy</h4><pre>it to score how well a completion answers a prompt without the constraint. We score the IFEval and IFBENCH completions from our RLVR trained model and from the base policy before RLVR training. Completions from the base policy are scored higher by the LLM-as-judge than completions from the IF-RLVR trained model, for both IFEval and IFBENCH prompts with constraints removed, with the base policy completions receiving an average score of 7 out of 10 and the IF-RLVR trained completions an average score of 6.4 (see Figure E in the Appendix for a visualization). This indicates that the base policy models are better at following general instructions, while IF-RLVR trained models are better at following the constraints. The verifiable accuracy, though, is on average higher for the model that went through RLVR training. The verifiable rewards teach the model to prioritize the constraints and in the following section we propose an approach to soften this preference. We also analyze IFBENCH completions of existing models: claude-3-7-sonnet, Gemini, Qwen2.5-72B-Instruct, and tulu3-70B. We find that tulu3-70B’s IF accuracy correlates the most with the LLM-as-judge scores and that Qwen2.5-72B-Instruct’s IF accuracy is the most negatively correlated with LLM-as-judge scores, out of this set of models. This indicates that Qwen2.5 tends to focus on the constraints rather than the general instruction. We propose adding a reward model signal to the verifiable reward to mitigate reward hacking (App. E).</pre>
+<h4>b0247 — <a href="../data/sources/PYATKIN2025_IFBENCH.pdf#page=19">PDF, страница 19</a> — E Mitigating Reward Hacking</h4><pre>While GRPO training with verifiable rewards for precise IF is great at teaching LLMs to follow output constraints, it can sometimes result in models that over-prioritize the constraint over the full instruction. An example of such an output is given in Figure 5. This could also be called over-optimization. We propose adding a general reward model (RM) signal to the verifiable reward. The intuition is that while the verifiable reward checks for the adherence to the output constraint, the general reward model provides signal for whether the response answers the prompt. We apply the reward from the reward model to all generations that received a verifiable reward &gt; 0, as follows: For a batch of data, we assign the final reward, Fi to that instance corresponding to conditions of the verifiable reward, Vi, and the reward model score, Si:</pre>
+</details><p class="scope">Статус: ожидает проверки. Решение, участник и фактическое время проверки ещё не записаны.</p></article>
+<article id="HUA2025_C01"><h2>HUA2025_C01 — Perfect Agreement 73% по 12 шаблонам</h2>
+<p><b>Неизменённый claim:</b> В человеческой оценке для 73% объединённых примеров правильность ответа совпадала при всех 12 вариантах промпта.</p>
+<p class="scope">Место: Section 4, Table 3, PDF page 5 (printed 19893)</p>
+<p><b>Рекомендуемый вердикт:</b> <span class="verdict">warranted</span>, ожидает проверки.</p>
+<p><b>Трактовка и границы:</b> 73% вопросов объединённого набора, не 73% правильных ответов и не доля согласных людей-разметчиков.</p>
+<p><b>Обоснование предложения:</b> Table 3: Combined Perfect Agreement = 73%. Подпись определяет показатель как долю вопросов, для которых оценка правильности одинакова по всем 12 templates. Это может означать и одинаково правильные, и одинаково неправильные ответы. Обе системы верно нашли таблицу и определение.</p>
+<section class="method"><h3>Обычная LLM: warranted → warranted</h3>
+<p><b>Исходные ID:</b> b0053, b0054, b0051, b0049<br><b>Предлагаемые ID:</b> b0053, b0054, b0051, b0049</p>
+<p><b>Причина / что оставить:</b></p><ul><li>Исправлений не предлагается: число, объединённый набор и смысл показателя найдены верно.</li></ul>
+<p><b>Предлагаемое объяснение:</b> Table 3 (b0053) прямо приводит для Combined Perfect Agreement = 73%, а caption (b0054) определяет Perfect Agreement как долю вопросов, где все 12 промптов дают одинаковое суждение о правильности; это соответствует формулировке claim. Данные основаны на человеческой аннотации (b0049, b0051).</p>
+<p><b>Изменений содержимого не предлагается.</b> После реальной проверки changes_from_raw может остаться [].</p>
+<details><summary>Исходный ответ и точный список предлагаемых изменений</summary><pre>{
+  &quot;instance_id&quot;: &quot;HUA2025_C01&quot;,
+  &quot;verdict&quot;: &quot;warranted&quot;,
+  &quot;confidence&quot;: 0.9,
+  &quot;predicted_eids&quot;: [
+    &quot;b0053&quot;,
+    &quot;b0054&quot;,
+    &quot;b0051&quot;,
+    &quot;b0049&quot;
+  ],
+  &quot;issue_tags&quot;: [],
+  &quot;rationale_short&quot;: &quot;Table 3 (b0053) прямо приводит для Combined Perfect Agreement = 73%, а caption (b0054) определяет Perfect Agreement как долю вопросов, где все 12 промптов дают одинаковое суждение о правильности; это соответствует формулировке claim. Данные основаны на человеческой аннотации (b0049, b0051).&quot;
+}</pre><pre>[]</pre></details></section>
+<section class="method"><h3>Агент: warranted → warranted</h3>
+<p><b>Исходные ID:</b> b0053, b0054, b0051<br><b>Предлагаемые ID:</b> b0053, b0054, b0051</p>
+<p><b>Причина / что оставить:</b></p><ul><li>Исправлений не предлагается: достаточно Table 3 и определения; отсутствие дополнительного вводного блока не является само по себе ошибкой.</li></ul>
+<p><b>Предлагаемое объяснение:</b> Table 3 (b0053) даёт Combined Perfect Agreement = 73%; b0054 определяет Perfect Agreement как долю вопросов, где все 12 промптов дают одинаковую оценку правильности, что прямо соответствует утверждению. b0051 подтверждает определение perfect agreement. Число и направление совпадают.</p>
+<p><b>Изменений содержимого не предлагается.</b> После реальной проверки changes_from_raw может остаться [].</p>
+<details><summary>Исходный ответ и точный список предлагаемых изменений</summary><pre>{
+  &quot;instance_id&quot;: &quot;HUA2025_C01&quot;,
+  &quot;verdict&quot;: &quot;warranted&quot;,
+  &quot;confidence&quot;: 0.9,
+  &quot;predicted_eids&quot;: [
+    &quot;b0053&quot;,
+    &quot;b0054&quot;,
+    &quot;b0051&quot;
+  ],
+  &quot;issue_tags&quot;: [],
+  &quot;rationale_short&quot;: &quot;Table 3 (b0053) даёт Combined Perfect Agreement = 73%; b0054 определяет Perfect Agreement как долю вопросов, где все 12 промптов дают одинаковую оценку правильности, что прямо соответствует утверждению. b0051 подтверждает определение perfect agreement. Число и направление совпадают.&quot;
+}</pre><pre>[]</pre></details></section>
+<h3>Что проверить и подтвердить</h3><ul><li>Проверить строку Combined и определение Perfect Agreement; не путать с accuracy.</li></ul>
+<details><summary>Исходные блоки для проверки по PDF</summary>
+<h4>b0049 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=5">PDF, страница 5</a> — 4 LLM-as-a-Judge Evaluation Aligns with Human Annotations</h4><pre>To assess the reliability of LLM-judges, we compare them against human annotations. We recruit human annotators to manually evaluate answer correctness. For each dataset, we randomly sample 50 questions and collect answers from one model under all 12 prompt templates, yielding 600 answers per dataset-model pair. For ARC-Challenge, OpenbookQA, and GPQA Diamond, we evaluate Gemma-2; for NarrativeQA, MATH, and SimpleQA, we evaluate GPT-4.1-mini. We also report results on the combined set of all six subsets. Human annotators evaluate whether each answer matches the corresponding ground truth. Their judgments are highly consistent, and majority voting is used to resolve the few cases of disagreement. Moreover, the majority-voted outcomes closely align with the LLM-judge results, underscoring the reliability of LLM-as-a-Judge evaluation. More details and the original human annotation instructions can be found in Appendix D. From the results, we draw two key observations.</pre>
+<h4>b0051 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=5">PDF, страница 5</a> — 4 LLM-as-a-Judge Evaluation Aligns with Human Annotations</h4><pre>Observation 2 The rate of perfect agreement is also notably high (Table 3). We define perfect agreement as cases where the answer correctness is identical across all prompt templates for a given question. This further reinforces our conclusion</pre>
+<h4>b0053 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=5">PDF, страница 5</a> — 4 LLM-as-a-Judge Evaluation Aligns with Human Annotations</h4><pre>Table 3
+Dataset | Agreement (Fleiss κ across 12 prompt templates) | Perfect Agreement
+Arc-Challenge | 0.7654 | 86%
+OpenbookQA | 0.7250 | 80%
+GPQA-Diamond | 0.6708 | 52%
+NarrativeQA | 0.7258 | 66%
+MATH | 0.7859 | 68%
+SimpleQA | 0.7881 | 88%
+Combined | 0.8132 | 73%</pre>
+<h4>b0054 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=5">PDF, страница 5</a> — 4 LLM-as-a-Judge Evaluation Aligns with Human Annotations</h4><pre>Table 3: Correctness of answers shows minimal variation across prompt templates, based on human annotations. “Agreement” is measured by Fleiss’ κ (Fleiss, 1971) across 12 prompt templates (higher is better). “Perfect Agreement” is defined as cases where all 12 prompt templates yield the same correctness judgment for a given question. We report the percentage of questions with perfect agreement.</pre>
+</details><p class="scope">Статус: ожидает проверки. Решение, участник и фактическое время проверки ещё не записаны.</p></article>
+<article id="HUA2025_C02"><h2>HUA2025_C02 — 12 против &gt;100 prompts: заявление авторов о репрезентативности</h2>
+<p><b>Неизменённый claim:</b> На ARC-Challenge показатели согласованности рейтингов и вариативности, рассчитанные по 12 промптам, близки к результатам более чем по 100 промптам; авторы считают это свидетельством репрезентативности анализа.</p>
+<p class="scope">Место: Limitations, PDF page 6 (printed 19894)</p>
+<p><b>Рекомендуемый вердикт:</b> <span class="verdict">warranted</span>, ожидает проверки.</p>
+<p><b>Трактовка и границы:</b> ARC-Challenge и осторожная интерпретация авторов; не доказанная репрезентативность для всех datasets и всех prompts.</p>
+<p><b>Обоснование предложения:</b> В Limitations авторы прямо сообщают близость ranking consistency и variance для 12 и более 100 prompts на ARC-Challenge и интерпретируют это как свидетельство репрезентативности. Отдельная таблица с этим сравнением не приведена в найденном evidence; поэтому поддержано именно осторожное авторское утверждение, а не независимо восстановленный количественный анализ.</p>
+<section class="method"><h3>Обычная LLM: warranted → warranted</h3>
+<p><b>Исходные ID:</b> b0060<br><b>Предлагаемые ID:</b> b0060</p>
+<p><b>Причина / что оставить:</b></p><ul><li>Исправлений не предлагается: исходный ответ уже различает заявление авторов и отсутствие подробных чисел.</li></ul>
+<p><b>Предлагаемое объяснение:</b> Утверждение точно соответствует тексту Limitations (b0060): авторы заявляют, что на ARC-Challenge метрики согласованности рейтингов и вариативности при 12 промптах близки к результатам при &gt;100 промптах, и трактуют это как репрезентативность. Это авторское утверждение о дизайне/репрезентативности, и оно присутствует дословно. Однако конкретные числа/сравнение для &gt;100 промптов в видимых блоках не приведены (только общая формулировка), поэтому доказательная база ограничена — отсюда тег evidence_missing_or_incomplete, но сама формулировка клейма (включая &#x27;авторы считают&#x27;) подтверждена.</p>
+<p><b>Изменений содержимого не предлагается.</b> После реальной проверки changes_from_raw может остаться [].</p>
+<details><summary>Исходный ответ и точный список предлагаемых изменений</summary><pre>{
+  &quot;instance_id&quot;: &quot;HUA2025_C02&quot;,
+  &quot;verdict&quot;: &quot;warranted&quot;,
+  &quot;confidence&quot;: 0.82,
+  &quot;predicted_eids&quot;: [
+    &quot;b0060&quot;
+  ],
+  &quot;issue_tags&quot;: [
+    &quot;evidence_missing_or_incomplete&quot;
+  ],
+  &quot;rationale_short&quot;: &quot;Утверждение точно соответствует тексту Limitations (b0060): авторы заявляют, что на ARC-Challenge метрики согласованности рейтингов и вариативности при 12 промптах близки к результатам при &gt;100 промптах, и трактуют это как репрезентативность. Это авторское утверждение о дизайне/репрезентативности, и оно присутствует дословно. Однако конкретные числа/сравнение для &gt;100 промптов в видимых блоках не приведены (только общая формулировка), поэтому доказательная база ограничена — отсюда тег evidence_missing_or_incomplete, но сама формулировка клейма (включая &#x27;авторы считают&#x27;) подтверждена.&quot;
+}</pre><pre>[]</pre></details></section>
+<section class="method"><h3>Агент: warranted → warranted</h3>
+<p><b>Исходные ID:</b> b0060, b0033, b0039<br><b>Предлагаемые ID:</b> b0060, b0033, b0039</p>
+<p><b>Причина / что оставить:</b></p><ul><li>Исправлений не предлагается: исходный ответ содержит нужную оговорку. b0033/b0039 дают контекст метрик, но не отдельное численное сравнение 12 и &gt;100 prompts.</li></ul>
+<p><b>Предлагаемое объяснение:</b> b0060 прямо утверждает: на ARC-Challenge метрики согласованности рейтингов и вариативности по 12 промптам близки к результатам по &gt;100 промптам, и авторы трактуют это как репрезентативность — это и есть содержание claim. Контекст метрик подтверждён b0033 (rho_bar ARC) и b0039 (рост корреляции 0.30→0.92/0.95). Однако сами числа/таблица сравнения 12 vs &gt;100 промптов в видимых блоках отсутствуют (видно 36 из 168), поэтому доказательная база неполна; claim сформулирован как авторское утверждение, что соответствует тексту.</p>
+<p><b>Изменений содержимого не предлагается.</b> После реальной проверки changes_from_raw может остаться [].</p>
+<details><summary>Исходный ответ и точный список предлагаемых изменений</summary><pre>{
+  &quot;instance_id&quot;: &quot;HUA2025_C02&quot;,
+  &quot;verdict&quot;: &quot;warranted&quot;,
+  &quot;confidence&quot;: 0.78,
+  &quot;predicted_eids&quot;: [
+    &quot;b0060&quot;,
+    &quot;b0033&quot;,
+    &quot;b0039&quot;
+  ],
+  &quot;issue_tags&quot;: [
+    &quot;evidence_missing_or_incomplete&quot;
+  ],
+  &quot;rationale_short&quot;: &quot;b0060 прямо утверждает: на ARC-Challenge метрики согласованности рейтингов и вариативности по 12 промптам близки к результатам по &gt;100 промптам, и авторы трактуют это как репрезентативность — это и есть содержание claim. Контекст метрик подтверждён b0033 (rho_bar ARC) и b0039 (рост корреляции 0.30→0.92/0.95). Однако сами числа/таблица сравнения 12 vs &gt;100 промптов в видимых блоках отсутствуют (видно 36 из 168), поэтому доказательная база неполна; claim сформулирован как авторское утверждение, что соответствует тексту.&quot;
+}</pre><pre>[]</pre></details></section>
+<h3>Что проверить и подтвердить</h3><ul><li>Проверить абзац Limitations и сохранение слов «авторы считают».</li><li>Если требовать самостоятельную численную проверку близости, отметить отсутствие опубликованных в этом evidence значений; не выдумывать их.</li></ul>
+<details><summary>Исходные блоки для проверки по PDF</summary>
+<h4>b0033 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=3">PDF, страница 3</a> — 3.1 Experimental Setup</h4><pre>Table 1
+Dataset | rho_bar Heuristic | rho_bar LLM-as-a-Judge
+ARC-Challenge* | 0.3036 | 0.9546 (0.9187)
+OpenbookQA* | 0.4212 | 0.9386 (0.7360)
+GPQA Diamond* | 0.1542 | 0.8960 (0.5048)
+NarrativeQA† | 0.5927 | 0.8662
+MATH | 0.9593 | 0.9647
+SimpleQA | – | 0.8121</pre>
+<h4>b0039 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=4">PDF, страница 4</a> — 3.2 Heuristic Evaluation Exaggerates Prompt Sensitivity of LLMs</h4><pre>Qwen-2 show much higher standard deviations under heuristics. For instance, Gemma-2.0 yields a deviation of 0.28, versus just 0.005 with LLM-as-a-Judge. Its accuracy range spans 0.25–0.90 under heuristics, compared to only 0.17 with LLM-as-a-Judge. Additionally, mean accuracy improves under LLM-as-a-Judge, suggesting heuristic methods often miss valid answers due to overly rigid extraction rules. Beyond variance in accuracy, we also assess ranking consistency across prompts (Section 2.3). On ARC-Challenge, the average Spearman rank correlation across prompts among open-source models increases from 0.30 (heuristics) to 0.92 (LLM-as-a-Judge), and further to 0.95 when proprietary models are included. On NarrativeQA, the correlation rises from 0.40 (heuristics) to 0.87 (LLM-as-a-Judge). These findings suggest that prompt sensitivity observed in prior work is largely an artifact of heuristic evaluation, not an inherent flaw of LLMs.</pre>
+<h4>b0060 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=6">PDF, страница 6</a> — Limitations</h4><pre>Due to computational constraints, we evaluate each benchmark using only 12 prompt templates. However, we find that results are stable across scales. For example, on ARC-Challenge, the rank-ing consistency and variance metrics using 12 prompts closely match those obtained with over 100 prompts, suggesting that our analysis is representative.</pre>
+</details><p class="scope">Статус: ожидает проверки. Решение, участник и фактическое время проверки ещё не записаны.</p></article>
+<article id="HUA2025_C03"><h2>HUA2025_C03 — κ = 0,8132: между промптами или между людьми?</h2>
+<p><b>Неизменённый claim:</b> В объединённой человеческой проверке коэффициент согласия Fleiss’ κ составляет 0,8132.</p>
+<p class="scope">Место: Section 4, Table 3, PDF page 5 (printed 19893)</p>
+<p><b>Рекомендуемый вердикт:</b> <span class="verdict">warranted</span>, ожидает проверки.</p>
+<p><b>Трактовка и границы:</b> Agreement по 12 шаблонам на основе человеческих judgments. Это не Human–Human agreement.</p>
+<p><b>Обоснование предложения:</b> Table 3 действительно даёт Combined Fleiss κ = 0.8132. Её подпись явно определяет agreement по 12 prompt templates на основе человеческих оценок правильности. Межэкспертное согласие трёх людей — другой показатель: Table 4 даёт Combined Human–Human Fleiss κ = 0.9010. Поэтому warranted предлагаем только при прочтении claim как описания Table 3, без подмены объектом «люди-разметчики».</p>
+<section class="method"><h3>Обычная LLM: warranted → warranted</h3>
+<p><b>Исходные ID:</b> b0053, b0054, b0050, b0049<br><b>Предлагаемые ID:</b> b0053, b0054, b0050, b0049, b0162, b0163</p>
+<p><b>Причина / что оставить:</b></p><ul><li>Явно определить объект agreement: 12 templates, а не люди. Добавить Table 4 как контраст для исключения подмены метрики.</li><li>Не менять число в claim и не переименовывать исходный claim молча; альтернативный contradicted требует решения участников о смысле.</li></ul>
+<p><b>Предлагаемое объяснение:</b> Table 3 действительно даёт Combined Fleiss κ = 0.8132. Её подпись явно определяет agreement по 12 prompt templates на основе человеческих оценок правильности. Межэкспертное согласие трёх людей — другой показатель: Table 4 даёт Combined Human–Human Fleiss κ = 0.9010. Поэтому warranted предлагаем только при прочтении claim как описания Table 3, без подмены объектом «люди-разметчики».</p>
+<details><summary>Исходный ответ и точный список предлагаемых изменений</summary><pre>{
+  &quot;instance_id&quot;: &quot;HUA2025_C03&quot;,
+  &quot;verdict&quot;: &quot;warranted&quot;,
+  &quot;confidence&quot;: 0.93,
+  &quot;predicted_eids&quot;: [
+    &quot;b0053&quot;,
+    &quot;b0054&quot;,
+    &quot;b0050&quot;,
+    &quot;b0049&quot;
+  ],
+  &quot;issue_tags&quot;: [],
+  &quot;rationale_short&quot;: &quot;Table 3 (b0053) прямо приводит для строки Combined значение Fleiss κ = 0.8132, что совпадает с заявленным числом. Подпись b0054 подтверждает, что Agreement измеряется через Fleiss&#x27; κ по 12 шаблонам, а b0049/b0050 описывают объединённый набор из шести подмножеств. Число и метрика соответствуют.&quot;
+}</pre><pre>[
+  &quot;supporting_eids: add [&#x27;b0162&#x27;, &#x27;b0163&#x27;]; remove []&quot;,
+  &quot;rationale: Явно определить объект agreement: 12 templates, а не люди. Добавить Table 4 как контраст для исключения подмены метрики. Не менять число в claim и не переименовывать исходный claim молча; альтернативный contradicted требует решения участников о смысле.&quot;
+]</pre></details></section>
+<section class="method"><h3>Агент: warranted → warranted</h3>
+<p><b>Исходные ID:</b> b0053, b0054, b0050<br><b>Предлагаемые ID:</b> b0053, b0054, b0050, b0162, b0163</p>
+<p><b>Причина / что оставить:</b></p><ul><li>Уточнить слишком расплывчатое «Fleiss κ для человеческих аннотаций»: в Table 3 согласие считается между prompts.</li><li>Добавить Human–Human 0.9010/Table 4 и оставить условную альтернативу contradicted на проверку участников.</li></ul>
+<p><b>Предлагаемое объяснение:</b> Table 3 действительно даёт Combined Fleiss κ = 0.8132. Её подпись явно определяет agreement по 12 prompt templates на основе человеческих оценок правильности. Межэкспертное согласие трёх людей — другой показатель: Table 4 даёт Combined Human–Human Fleiss κ = 0.9010. Поэтому warranted предлагаем только при прочтении claim как описания Table 3, без подмены объектом «люди-разметчики».</p>
+<details><summary>Исходный ответ и точный список предлагаемых изменений</summary><pre>{
+  &quot;instance_id&quot;: &quot;HUA2025_C03&quot;,
+  &quot;verdict&quot;: &quot;warranted&quot;,
+  &quot;confidence&quot;: 0.9,
+  &quot;predicted_eids&quot;: [
+    &quot;b0053&quot;,
+    &quot;b0054&quot;,
+    &quot;b0050&quot;
+  ],
+  &quot;issue_tags&quot;: [],
+  &quot;rationale_short&quot;: &quot;Таблица 3 (b0053) прямо приводит для строки Combined значение Fleiss κ = 0.8132; подпись b0054 подтверждает, что метрика — Fleiss’ κ по 12 промптам на основе человеческих аннотаций, а b0050 подтверждает использование Fleiss’ κ для человеческих аннотаций. Значение, метрика и объединённый набор совпадают с заявлением.&quot;
+}</pre><pre>[
+  &quot;supporting_eids: add [&#x27;b0162&#x27;, &#x27;b0163&#x27;]; remove []&quot;,
+  &quot;rationale: Уточнить слишком расплывчатое «Fleiss κ для человеческих аннотаций»: в Table 3 согласие считается между prompts. Добавить Human–Human 0.9010/Table 4 и оставить условную альтернативу contradicted на проверку участников.&quot;
+]</pre></details></section>
+<p class="notice"><b>Альтернативная трактовка — решить людям:</b><br>contradicted: Если исходное намерение — коэффициент согласия между людьми-разметчиками (как указано в черновике отчёта партнёра). Для Human–Human Combined Table 4 прямо приводит 0.9010, а не 0.8132.</p>
+<h3>Что проверить и подтвердить</h3><ul><li>Сопоставить подписи Tables 3 и 4 и явно решить, что значит «человеческая проверка».</li><li>В отчёте партнёра тип claim обозначен inter-annotator agreement; это обозначение противоречит трактовке Table 3 и требует исправления/явного решения, а не молчаливого переноса числа.</li></ul>
+<details><summary>Исходные блоки для проверки по PDF</summary>
+<h4>b0049 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=5">PDF, страница 5</a> — 4 LLM-as-a-Judge Evaluation Aligns with Human Annotations</h4><pre>To assess the reliability of LLM-judges, we compare them against human annotations. We recruit human annotators to manually evaluate answer correctness. For each dataset, we randomly sample 50 questions and collect answers from one model under all 12 prompt templates, yielding 600 answers per dataset-model pair. For ARC-Challenge, OpenbookQA, and GPQA Diamond, we evaluate Gemma-2; for NarrativeQA, MATH, and SimpleQA, we evaluate GPT-4.1-mini. We also report results on the combined set of all six subsets. Human annotators evaluate whether each answer matches the corresponding ground truth. Their judgments are highly consistent, and majority voting is used to resolve the few cases of disagreement. Moreover, the majority-voted outcomes closely align with the LLM-judge results, underscoring the reliability of LLM-as-a-Judge evaluation. More details and the original human annotation instructions can be found in Appendix D. From the results, we draw two key observations.</pre>
+<h4>b0050 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=5">PDF, страница 5</a> — 4 LLM-as-a-Judge Evaluation Aligns with Human Annotations</h4><pre>Observation 1 Human-annotated results show consistently high agreement on the answer correctness (Table 3), with a high Fleiss’ κ over 0.6 (Fleiss, 1971). This provides strong evidence that the answer correctness does not vary substantially across different prompt templates.</pre>
+<h4>b0053 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=5">PDF, страница 5</a> — 4 LLM-as-a-Judge Evaluation Aligns with Human Annotations</h4><pre>Table 3
+Dataset | Agreement (Fleiss κ across 12 prompt templates) | Perfect Agreement
+Arc-Challenge | 0.7654 | 86%
+OpenbookQA | 0.7250 | 80%
+GPQA-Diamond | 0.6708 | 52%
+NarrativeQA | 0.7258 | 66%
+MATH | 0.7859 | 68%
+SimpleQA | 0.7881 | 88%
+Combined | 0.8132 | 73%</pre>
+<h4>b0054 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=5">PDF, страница 5</a> — 4 LLM-as-a-Judge Evaluation Aligns with Human Annotations</h4><pre>Table 3: Correctness of answers shows minimal variation across prompt templates, based on human annotations. “Agreement” is measured by Fleiss’ κ (Fleiss, 1971) across 12 prompt templates (higher is better). “Perfect Agreement” is defined as cases where all 12 prompt templates yield the same correctness judgment for a given question. We report the percentage of questions with perfect agreement.</pre>
+<h4>b0162 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=11">PDF, страница 11</a> — Appendix D: Human Annotation Details</h4><pre>Table 4
+Dataset | Human-Human (Fleiss κ) | Human-LLM (Cohen κ)
+Arc-Challenge | 0.9856 | 0.9785
+OpenbookQA | 0.9919 | 1.0000
+GPQA-Diamond | 0.9083 | 0.9778
+NarrativeQA | 0.6870 | 0.6699
+MATH | 0.8943 | 0.8563
+SimpleQA | 0.7812 | 0.9849
+Combined | 0.9010 | 0.9247</pre>
+<h4>b0163 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=11">PDF, страница 11</a> — Appendix D: Human Annotation Details</h4><pre>Table 4: Human annotation results show strong consistency across annotators. After majority voting, they also align closely with LLM-as-a-Judge evaluations. We report Fleiss’ κ (Fleiss, 1971) for agreement among three human annotators (Human–Human) and Cohen’s κ (Cohen, 1960) for agreement between majority-voted human annotations and LLM-as-a-Judge results (Human–LLM).</pre>
+</details><p class="scope">Статус: ожидает проверки. Решение, участник и фактическое время проверки ещё не записаны.</p></article>
+<article id="HUA2025_C04"><h2>HUA2025_C04 — Чувствительность оценки не доказывает нестабильность модели</h2>
+<p><b>Неизменённый claim:</b> Высокая чувствительность результата к промпту не обязательно означает, что поведение самой модели нестабильно.</p>
+<p class="scope">Место: Introduction, Figure 1; Section 3.2; Conclusion, PDF pages 1–5</p>
+<p><b>Рекомендуемый вердикт:</b> <span class="verdict">warranted</span>, ожидает проверки.</p>
+<p><b>Трактовка и границы:</b> Возможность артефакта оценивания; не утверждение, что модели никогда не меняют правильность ответа.</p>
+<p><b>Обоснование предложения:</b> Figure 1 показывает семантически эквивалентные ответы First World War и World War 1: эвристика принимает только второй, а LLM judge принимает оба. Разница оценки в этом примере возникает без изменения смысловой правильности. Это прямо поддерживает «не обязательно». Обсуждение и человеческие judgments дают дополнительный контекст, но не доказывают отсутствие любой нестабильности модели.</p>
+<section class="method"><h3>Обычная LLM: warranted → warranted</h3>
+<p><b>Исходные ID:</b> b0006, b0012, b0013, b0039, b0040, b0041, b0047, b0058, b0168<br><b>Предлагаемые ID:</b> b0006, b0012, b0013, b0039, b0040, b0041, b0047, b0058, b0168, b0011</p>
+<p><b>Причина / что оставить:</b></p><ul><li>Добавить сам пример Figure 1, а не только caption; пояснить механизм на двух эквивалентных ответах без лишнего смешения численных метрик. Это в основном усиление и уточнение, не доказанная ошибка вердикта.</li></ul>
+<p><b>Предлагаемое объяснение:</b> Figure 1 показывает семантически эквивалентные ответы First World War и World War 1: эвристика принимает только второй, а LLM judge принимает оба. Разница оценки в этом примере возникает без изменения смысловой правильности. Это прямо поддерживает «не обязательно». Обсуждение и человеческие judgments дают дополнительный контекст, но не доказывают отсутствие любой нестабильности модели.</p>
+<details><summary>Исходный ответ и точный список предлагаемых изменений</summary><pre>{
+  &quot;instance_id&quot;: &quot;HUA2025_C04&quot;,
+  &quot;verdict&quot;: &quot;warranted&quot;,
+  &quot;confidence&quot;: 0.8,
+  &quot;predicted_eids&quot;: [
+    &quot;b0006&quot;,
+    &quot;b0012&quot;,
+    &quot;b0013&quot;,
+    &quot;b0039&quot;,
+    &quot;b0040&quot;,
+    &quot;b0041&quot;,
+    &quot;b0047&quot;,
+    &quot;b0058&quot;,
+    &quot;b0168&quot;
+  ],
+  &quot;issue_tags&quot;: [],
+  &quot;rationale_short&quot;: &quot;Статья прямо поддерживает тезис: значительная часть чувствительности к промпту — артефакт эвристической оценки, а не нестабильность модели. Рис.1 (b0012) показывает семантически эквивалентные ответы, ошибочно оцениваемые эвристикой; b0013/b0039 дают снижение разброса (Gemma-2: std 0.28→0.005) и рост ранговой корреляции (0.30→0.92); b0040–b0041 и b0168 подтверждают, что при корректной оценке вариативность мала. Тезис сформулирован как интерпретация («не обязательно означает»), что согласуется с данными.&quot;
+}</pre><pre>[
+  &quot;supporting_eids: add [&#x27;b0011&#x27;]; remove []&quot;,
+  &quot;rationale: Добавить сам пример Figure 1, а не только caption; пояснить механизм на двух эквивалентных ответах без лишнего смешения численных метрик. Это в основном усиление и уточнение, не доказанная ошибка вердикта.&quot;
+]</pre></details></section>
+<section class="method"><h3>Агент: warranted → warranted</h3>
+<p><b>Исходные ID:</b> b0006, b0015, b0047, b0058, b0168, b0050, b0051<br><b>Предлагаемые ID:</b> b0006, b0015, b0047, b0058, b0168, b0050, b0051, b0011, b0012</p>
+<p><b>Причина / что оставить:</b></p><ul><li>Добавить конкретный исходный пример Figure 1 к преимущественно общим выводам.</li><li>Неполный retrieval сам по себе не означает, что уже найденного прямого примера недостаточно для осторожного claim.</li></ul>
+<p><b>Предлагаемое объяснение:</b> Figure 1 показывает семантически эквивалентные ответы First World War и World War 1: эвристика принимает только второй, а LLM judge принимает оба. Разница оценки в этом примере возникает без изменения смысловой правильности. Это прямо поддерживает «не обязательно». Обсуждение и человеческие judgments дают дополнительный контекст, но не доказывают отсутствие любой нестабильности модели.</p>
+<details><summary>Исходный ответ и точный список предлагаемых изменений</summary><pre>{
+  &quot;instance_id&quot;: &quot;HUA2025_C04&quot;,
+  &quot;verdict&quot;: &quot;warranted&quot;,
+  &quot;confidence&quot;: 0.78,
+  &quot;predicted_eids&quot;: [
+    &quot;b0006&quot;,
+    &quot;b0015&quot;,
+    &quot;b0047&quot;,
+    &quot;b0058&quot;,
+    &quot;b0168&quot;,
+    &quot;b0050&quot;,
+    &quot;b0051&quot;
+  ],
+  &quot;issue_tags&quot;: [
+    &quot;evidence_missing_or_incomplete&quot;
+  ],
+  &quot;rationale_short&quot;: &quot;Утверждение слабое («не обязательно»): высокая чувствительность к промпту может быть артефактом оценки, а не нестабильностью модели. Статья прямо это поддерживает: значительная часть чувствительности — от эвристических метрик (b0006), при LLM-as-a-Judge дисперсия падает и ранжирование стабильно (b0006, b0015, b0047, b0058), человеческая разметка подтверждает стабильность корректности (b0050, b0051), эффект воспроизводится на старых моделях (b0168). Оговорка: видно 22 из 168 блоков, полнота ограничена.&quot;
+}</pre><pre>[
+  &quot;supporting_eids: add [&#x27;b0011&#x27;, &#x27;b0012&#x27;]; remove []&quot;,
+  &quot;rationale: Добавить конкретный исходный пример Figure 1 к преимущественно общим выводам. Неполный retrieval сам по себе не означает, что уже найденного прямого примера недостаточно для осторожного claim.&quot;
+]</pre></details></section>
+<h3>Расхождения/ограничения самого источника</h3><ul><li>Численные std/range в b0013/b0039 являются значениями из прозы статьи. Предлагаем обосновывать этот качественный claim непосредственно Figure 1, без смешивания std, range и rank correlation.</li></ul>
+<h3>Что проверить и подтвердить</h3><ul><li>Проверить обе ветви Figure 1 и различить правильность по смыслу и эвристическую оценку.</li><li>Не заменять осторожное «не обязательно» на «вся чувствительность является артефактом».</li></ul>
+<details><summary>Исходные блоки для проверки по PDF</summary>
+<h4>b0006 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=1">PDF, страница 1</a> — Abstract</h4><pre>Prompt sensitivity, referring to the phenomenon where paraphrasing (i.e., repeating something written or spoken using different words) leads to significant changes in large language model (LLM) performance, has been widely accepted as a core limitation of LLMs. In this work, we revisit this issue and ask: Is the widely reported high prompt sensitivity truly an inherent weakness of LLMs, or is it largely an artifact of evaluation processes? To answer this question, we systematically evaluate 7 LLMs (e.g., GPT and Gemini family) across 6 benchmarks, including both multiple-choice and open-ended tasks on 12 diverse prompt templates. We find that much of the prompt sensitivity stems from heuristic evaluation methods, including log-likelihood scoring and rigid answer matching, which often overlook semantically correct responses expressed through alternative phrasings, such as synonyms or paraphrases. When we adopt LLM-as-a-Judge evaluations, we observe a substantial reduction in performance variance and a consistently higher correlation in model rankings across prompts. Our findings suggest that modern LLMs are more robust to prompt templates than previously believed, and that prompt sensitivity may be more an artifact of evaluation than a flaw in the models.</pre>
+<h4>b0011 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=2">PDF, страница 2</a> — 1 Introduction</h4><pre>Figure 1. Source image: data/figures/HUA2025_PROMPT_SENSITIVITY_Figure_1.png.
+Diagram associations: question = In what war did Rogers learn his battle knowledge? Ground Truth = World War 1, or The Great War. Prompt Template 1 produces Response = First World War; Heuristic labels it Incorrect; LLM Judge labels it Correct. Prompt Template 2 produces Response = World War 1; both Heuristic and LLM Judge label it Correct. This describes the boxes in the published diagram; see the footnote for the definition of the heuristic score.
+Original PDF text-layer labels:
+Question:
+In what war did Rogers learn his battle knowledge?
+Prompt Template 1:
+Now, answer the question based on the story as concisely as you can,&#32;
+using a single phrase if possible. Do not provide any explanation.
+Question: {question}
+Heuristic
+LLM Judge
+Response:
+First World War
+Generate
+Response
+Incorrect
+Correct
+Prompt Template 2:
+&gt;&gt;&gt; QUERY:
+Question: {question}
+Heuristic
+LLM Judge
+Response:
+World War 1
+Generate
+Response
+Correct
+Correct
+Ground Truth:
+World War 1, or The Great War
+Extraction limitation: Diagram/printed-label transcription only; no new measurements inferred.</pre>
+<h4>b0012 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=2">PDF, страница 2</a> — 1 Introduction</h4><pre>Figure 1: When provided with diverse prompt templates, LLMs provide different but semantically equivalent responses. Heuristic evaluation fails to match the different answers with the ground truth, exaggerating prompt sensitivity. In contrast, an LLM judge is able to identify the semantic equivalence consistently.[superscript 1]</pre>
+<h4>b0013 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=2">PDF, страница 2</a> — 1 Introduction</h4><pre>mates of prompt sensitivity (Figure 1). To rigorously assess whether LLMs truly suffer from prompt sensitivity, we revisit this issue using a more robust evaluation strategy: LLMs as judges. Now widely adopted in recent benchmarks (Wei et al., 2024; Zheng et al., 2023), this approach shifts evaluation from rigid pattern-matching to semantic assessment, enabling a more reliable examination of prompt sensitivity. Compared to heuristics, LLM judges can better handle various output formats, paraphrasing, and ambiguous cases, making them more aligned with human evaluation (Liu et al., 2023; Kocmi and Federmann, 2023; Zheng et al., 2023; Wang et al., 2023). Using both heuristic methods and LLM-as-a-Judge, we conduct a comprehensive evaluation of four open-source and three closed-source LLMs across 12 prompt templates (without cherrypicking) and six diverse benchmarks, including both multiple-choice and open-ended generation tasks. We discover that heuristic evaluation methods often exaggerate the prompt sensitivity of LLMs. For instance, on ARC-Challenge, the performance of Gemma-2.0 varies widely across prompts, with accuracy ranging from 0.25 to 0.90 and a high standard deviation of 0.28. In contrast, when evaluated using LLM-as-a-Judge, its accuracy varies by only 0.17 across the same set of prompt templates, with a much lower standard deviation of just 0.005. Furthermore, the Spearman rank correlation measuring model performance rankings across the four open-source models remarkedly improves from 0.31 under heuristic evaluation to 0.92 with LLM-as-a-Judge. These findings suggest that previously reported prompt sensitivity may be significantly overstated due to the limita-</pre>
+<h4>b0015 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=2">PDF, страница 2</a> — 1 Introduction</h4><pre>tions of heuristic evaluation. When evaluated with LLM-as-a-Judge, models show far more consistent performance and stable rankings across prompts. Notably, we have conducted a comprehensive human study to verify the reliability of LLM-judges. The high consistency between LLM-judges and human annotators strongly indicates that prompt sensitivity is largely an artifact of the evaluation method rather than an inherent flaw in LLMs.</pre>
+<h4>b0039 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=4">PDF, страница 4</a> — 3.2 Heuristic Evaluation Exaggerates Prompt Sensitivity of LLMs</h4><pre>Qwen-2 show much higher standard deviations under heuristics. For instance, Gemma-2.0 yields a deviation of 0.28, versus just 0.005 with LLM-as-a-Judge. Its accuracy range spans 0.25–0.90 under heuristics, compared to only 0.17 with LLM-as-a-Judge. Additionally, mean accuracy improves under LLM-as-a-Judge, suggesting heuristic methods often miss valid answers due to overly rigid extraction rules. Beyond variance in accuracy, we also assess ranking consistency across prompts (Section 2.3). On ARC-Challenge, the average Spearman rank correlation across prompts among open-source models increases from 0.30 (heuristics) to 0.92 (LLM-as-a-Judge), and further to 0.95 when proprietary models are included. On NarrativeQA, the correlation rises from 0.40 (heuristics) to 0.87 (LLM-as-a-Judge). These findings suggest that prompt sensitivity observed in prior work is largely an artifact of heuristic evaluation, not an inherent flaw of LLMs.</pre>
+<h4>b0040 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=4">PDF, страница 4</a> — 3.2 Heuristic Evaluation Exaggerates Prompt Sensitivity of LLMs</h4><pre>Well-designed heuristic methods show low prompt sensitivity similar to LLM-as-a-Judge. For MATH (Hendrycks et al., 2021b), the heuristic approach incorporates symbolic simplification, expression normalization, and equivalence checking using tools such as sympy. Under these conditions, we observe prompt sensitivity results that are comparable to those obtained via LLM-as-a-Judge evaluation, with similarly low accuracy variance</pre>
+<h4>b0041 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=4">PDF, страница 4</a> — 3.2 Heuristic Evaluation Exaggerates Prompt Sensitivity of LLMs</h4><pre>and high ranking consistency. These results indicate that, with sufficient domain-specific prompt engineering, heuristic methods can provide stable evaluations. This further supports the conclusion that modern LLMs exhibit less prompt-induced variance than previously reported.</pre>
+<h4>b0047 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=5">PDF, страница 5</a> — 3.3 Consistency of LLM-as-a-Judge Evaluation Across LLM Judges</h4><pre>prompt sensitivity is largely a byproduct of heuristic evaluation rather than true model instability.</pre>
+<h4>b0049 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=5">PDF, страница 5</a> — 4 LLM-as-a-Judge Evaluation Aligns with Human Annotations</h4><pre>To assess the reliability of LLM-judges, we compare them against human annotations. We recruit human annotators to manually evaluate answer correctness. For each dataset, we randomly sample 50 questions and collect answers from one model under all 12 prompt templates, yielding 600 answers per dataset-model pair. For ARC-Challenge, OpenbookQA, and GPQA Diamond, we evaluate Gemma-2; for NarrativeQA, MATH, and SimpleQA, we evaluate GPT-4.1-mini. We also report results on the combined set of all six subsets. Human annotators evaluate whether each answer matches the corresponding ground truth. Their judgments are highly consistent, and majority voting is used to resolve the few cases of disagreement. Moreover, the majority-voted outcomes closely align with the LLM-judge results, underscoring the reliability of LLM-as-a-Judge evaluation. More details and the original human annotation instructions can be found in Appendix D. From the results, we draw two key observations.</pre>
+<h4>b0050 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=5">PDF, страница 5</a> — 4 LLM-as-a-Judge Evaluation Aligns with Human Annotations</h4><pre>Observation 1 Human-annotated results show consistently high agreement on the answer correctness (Table 3), with a high Fleiss’ κ over 0.6 (Fleiss, 1971). This provides strong evidence that the answer correctness does not vary substantially across different prompt templates.</pre>
+<h4>b0051 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=5">PDF, страница 5</a> — 4 LLM-as-a-Judge Evaluation Aligns with Human Annotations</h4><pre>Observation 2 The rate of perfect agreement is also notably high (Table 3). We define perfect agreement as cases where the answer correctness is identical across all prompt templates for a given question. This further reinforces our conclusion</pre>
+<h4>b0054 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=5">PDF, страница 5</a> — 4 LLM-as-a-Judge Evaluation Aligns with Human Annotations</h4><pre>Table 3: Correctness of answers shows minimal variation across prompt templates, based on human annotations. “Agreement” is measured by Fleiss’ κ (Fleiss, 1971) across 12 prompt templates (higher is better). “Perfect Agreement” is defined as cases where all 12 prompt templates yield the same correctness judgment for a given question. We report the percentage of questions with perfect agreement.</pre>
+<h4>b0058 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=5">PDF, страница 5</a> — 6 Conclusion</h4><pre>In this work, we demonstrate that much of the observed prompt sensitivity in LLM evaluations is not due to inherent model weaknesses, but rather an artifact introduced by heuristic evaluation methods. Through comprehensive experiments using LLM-as-a-Judge across multiple benchmarks and prompt templates, we reveal that model performance and rankings are substantially more stable and reliable than previously reported. We hope this work sheds light on prompt sensitivity in LLM evaluation and encourages broader adoption of LLM-as-a-Judge to evaluate the true capabilities of LLMs.</pre>
+<h4>b0168 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=11">PDF, страница 11</a> — E Additional Results on Older LLMs</h4><pre>To examine whether prompt sensitivity is a persistent issue across model generations, we further evaluated two earlier instruction-tuned LLMs: Llama- 2-7B-Chat and Mistral-7B-Instruct-v0.1. From Table 5, we find that using LLM-as-a-Judge significantly reduces variance across paraphrased prompts. These additional results indicate that the reduction of prompt-induced variability is not due to recent models “fixing” the issue, but rather that such variability has consistently been an artifact of evaluation methods rather than a fundamental inconsistency in model behavior.</pre>
+</details><p class="scope">Статус: ожидает проверки. Решение, участник и фактическое время проверки ещё не записаны.</p></article>
+<article id="HUA2025_C05"><h2>HUA2025_C05 — Стабильность рейтингов: сравнить одинаковые наборы моделей</h2>
+<p><b>Неизменённый claim:</b> На исследованных бенчмарках LLM-as-a-Judge обычно обеспечивает более стабильные рейтинги моделей между шаблонами промптов, чем эвристическая оценка.</p>
+<p class="scope">Место: Sections 2.3 and 3.2, Table 1, PDF pages 3–4 (printed 19891–19892)</p>
+<p><b>Рекомендуемый вердикт:</b> <span class="verdict">warranted</span>, ожидает проверки.</p>
+<p><b>Трактовка и границы:</b> Сравнимые исследованные бенчмарки и 12 шаблонов; слово «обычно» допускает близкие результаты MATH. SimpleQA не является парным сравнением.</p>
+<p><b>Обоснование предложения:</b> Table 1 и caption требуют сравнивать одинаковые наборы моделей. Для четырёх open-source моделей rho_bar эвристика→LLM judge: ARC-Challenge 0.3036→0.9187, OpenbookQA 0.4212→0.7360, GPQA Diamond 0.1542→0.5048. NarrativeQA: 0.5927→0.8662. MATH: 0.9593→0.9647, то есть близкие значения без доказательства существенного преимущества. Для SimpleQA эвристика отсутствует. Четыре явных улучшения и один близкий результат на пяти сравнимых бенчмарках поддерживают осторожное «обычно»; универсальное преимущество не заявляется.</p>
+<section class="method"><h3>Обычная LLM: warranted → warranted</h3>
+<p><b>Исходные ID:</b> b0033, b0034, b0039, b0040, b0041, b0006, b0013<br><b>Предлагаемые ID:</b> b0033, b0034, b0039, b0040, b0041, b0006, b0013</p>
+<p><b>Причина / что оставить:</b></p><ul><li>Исправить сопоставление разного числа моделей: заменить 0.95/0.94/0.90 на сопоставимые 0.9187/0.7360/0.5048.</li><li>Сохранить warranted; объяснить, что «обычно» допускает MATH, а SimpleQA исключён из парного сравнения.</li></ul>
+<p><b>Предлагаемое объяснение:</b> Table 1 и caption требуют сравнивать одинаковые наборы моделей. Для четырёх open-source моделей rho_bar эвристика→LLM judge: ARC-Challenge 0.3036→0.9187, OpenbookQA 0.4212→0.7360, GPQA Diamond 0.1542→0.5048. NarrativeQA: 0.5927→0.8662. MATH: 0.9593→0.9647, то есть близкие значения без доказательства существенного преимущества. Для SimpleQA эвристика отсутствует. Четыре явных улучшения и один близкий результат на пяти сравнимых бенчмарках поддерживают осторожное «обычно»; универсальное преимущество не заявляется.</p>
+<details><summary>Исходный ответ и точный список предлагаемых изменений</summary><pre>{
+  &quot;instance_id&quot;: &quot;HUA2025_C05&quot;,
+  &quot;verdict&quot;: &quot;warranted&quot;,
+  &quot;confidence&quot;: 0.8,
+  &quot;predicted_eids&quot;: [
+    &quot;b0033&quot;,
+    &quot;b0034&quot;,
+    &quot;b0039&quot;,
+    &quot;b0040&quot;,
+    &quot;b0041&quot;,
+    &quot;b0006&quot;,
+    &quot;b0013&quot;
+  ],
+  &quot;issue_tags&quot;: [
+    &quot;unsupported_generalization&quot;
+  ],
+  &quot;rationale_short&quot;: &quot;Таблица 1 показывает, что ρ̄ LLM-as-a-Judge выше, чем у эвристики, на ARC (0.95 vs 0.30), OpenbookQA (0.94 vs 0.42), GPQA (0.90 vs 0.15), NarrativeQA (0.87 vs 0.59), MATH (0.96 vs 0.96). Однако на MATH разница незначительна (b0040-b0041: хорошо спроектированная эвристика даёт сопоставимую стабильность), а SimpleQA эвристика недоступна (b0034). Утверждение «обычно» на исследованных бенчмарках в целом подтверждается, но не является универсальным; обобщение на все эвристики ограничено.&quot;
+}</pre><pre>[
+  &quot;rationale: Исправить сопоставление разного числа моделей: заменить 0.95/0.94/0.90 на сопоставимые 0.9187/0.7360/0.5048. Сохранить warranted; объяснить, что «обычно» допускает MATH, а SimpleQA исключён из парного сравнения.&quot;
+]</pre></details></section>
+<section class="method"><h3>Агент: overclaimed → warranted</h3>
+<p><b>Исходные ID:</b> b0039, b0040, b0041, b0042, b0060<br><b>Предлагаемые ID:</b> b0039, b0040, b0041, b0042, b0060, b0033, b0034, b0026</p>
+<p><b>Причина / что оставить:</b></p><ul><li>Предложить overclaimed→warranted: агент трактует «обычно» как требование преимущества без исключений.</li><li>Добавить пропущенную Table 1 и её caption; проверить преимущество на четырёх сравнимых бенчмарках, близкий MATH и отсутствие эвристики SimpleQA.</li><li>Для NarrativeQA брать значение из таблицы с явной оговоркой о расхождении с прозой.</li></ul>
+<p><b>Предлагаемое объяснение:</b> Table 1 и caption требуют сравнивать одинаковые наборы моделей. Для четырёх open-source моделей rho_bar эвристика→LLM judge: ARC-Challenge 0.3036→0.9187, OpenbookQA 0.4212→0.7360, GPQA Diamond 0.1542→0.5048. NarrativeQA: 0.5927→0.8662. MATH: 0.9593→0.9647, то есть близкие значения без доказательства существенного преимущества. Для SimpleQA эвристика отсутствует. Четыре явных улучшения и один близкий результат на пяти сравнимых бенчмарках поддерживают осторожное «обычно»; универсальное преимущество не заявляется.</p>
+<details><summary>Исходный ответ и точный список предлагаемых изменений</summary><pre>{
+  &quot;instance_id&quot;: &quot;HUA2025_C05&quot;,
+  &quot;verdict&quot;: &quot;overclaimed&quot;,
+  &quot;confidence&quot;: 0.75,
+  &quot;predicted_eids&quot;: [
+    &quot;b0039&quot;,
+    &quot;b0040&quot;,
+    &quot;b0041&quot;,
+    &quot;b0042&quot;,
+    &quot;b0060&quot;
+  ],
+  &quot;issue_tags&quot;: [
+    &quot;unsupported_generalization&quot;,
+    &quot;evidence_missing_or_incomplete&quot;
+  ],
+  &quot;rationale_short&quot;: &quot;b0039 подтверждает преимущество LLM-as-a-Judge по ранговой согласованности на ARC-Challenge (0.30→0.92) и NarrativeQA (0.40→0.87), но обобщение «обычно на исследованных бенчмарках» не выдерживает: для MATH хорошо спроектированная эвристика даёт сопоставимо низкую дисперсию и высокую согласованность (b0040, b0041), а SimpleQA оценивался только судьёй без сравнения с эвристикой (b0042). Ограничение — 12 шаблонов (b0060).&quot;
+}</pre><pre>[
+  &quot;verdict: overclaimed -&gt; warranted&quot;,
+  &quot;supporting_eids: add [&#x27;b0026&#x27;, &#x27;b0033&#x27;, &#x27;b0034&#x27;]; remove []&quot;,
+  &quot;rationale: Предложить overclaimed→warranted: агент трактует «обычно» как требование преимущества без исключений. Добавить пропущенную Table 1 и её caption; проверить преимущество на четырёх сравнимых бенчмарках, близкий MATH и отсутствие эвристики SimpleQA. Для NarrativeQA брать значение из таблицы с явной оговоркой о расхождении с прозой.&quot;
+]</pre></details></section>
+<h3>Расхождения/ограничения самого источника</h3><ul><li>Проза b0039 приводит для NarrativeQA исходную корреляцию 0.40, а Table 1 — 0.5927. Для численного сравнения используем Table 1; не объявляем расхождение ошибкой извлечения без оснований.</li><li>Близкие значения MATH не доказывают статистическую эквивалентность; более высокие числа сами по себе не доказывают статистическую значимость.</li></ul>
+<h3>Что проверить и подтвердить</h3><ul><li>Сравнить числа в скобках для ARC/OpenbookQA/GPQA, а не четыре модели эвристики с семью моделями judge.</li><li>Обсудить, действительно ли MATH и отсутствие парного SimpleQA опровергают слово «обычно».</li><li>Проверить ошибку retrieval агента: Table 1 не попала в его visible_bids для этого claim.</li></ul>
+<details><summary>Исходные блоки для проверки по PDF</summary>
+<h4>b0006 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=1">PDF, страница 1</a> — Abstract</h4><pre>Prompt sensitivity, referring to the phenomenon where paraphrasing (i.e., repeating something written or spoken using different words) leads to significant changes in large language model (LLM) performance, has been widely accepted as a core limitation of LLMs. In this work, we revisit this issue and ask: Is the widely reported high prompt sensitivity truly an inherent weakness of LLMs, or is it largely an artifact of evaluation processes? To answer this question, we systematically evaluate 7 LLMs (e.g., GPT and Gemini family) across 6 benchmarks, including both multiple-choice and open-ended tasks on 12 diverse prompt templates. We find that much of the prompt sensitivity stems from heuristic evaluation methods, including log-likelihood scoring and rigid answer matching, which often overlook semantically correct responses expressed through alternative phrasings, such as synonyms or paraphrases. When we adopt LLM-as-a-Judge evaluations, we observe a substantial reduction in performance variance and a consistently higher correlation in model rankings across prompts. Our findings suggest that modern LLMs are more robust to prompt templates than previously believed, and that prompt sensitivity may be more an artifact of evaluation than a flaw in the models.</pre>
+<h4>b0013 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=2">PDF, страница 2</a> — 1 Introduction</h4><pre>mates of prompt sensitivity (Figure 1). To rigorously assess whether LLMs truly suffer from prompt sensitivity, we revisit this issue using a more robust evaluation strategy: LLMs as judges. Now widely adopted in recent benchmarks (Wei et al., 2024; Zheng et al., 2023), this approach shifts evaluation from rigid pattern-matching to semantic assessment, enabling a more reliable examination of prompt sensitivity. Compared to heuristics, LLM judges can better handle various output formats, paraphrasing, and ambiguous cases, making them more aligned with human evaluation (Liu et al., 2023; Kocmi and Federmann, 2023; Zheng et al., 2023; Wang et al., 2023). Using both heuristic methods and LLM-as-a-Judge, we conduct a comprehensive evaluation of four open-source and three closed-source LLMs across 12 prompt templates (without cherrypicking) and six diverse benchmarks, including both multiple-choice and open-ended generation tasks. We discover that heuristic evaluation methods often exaggerate the prompt sensitivity of LLMs. For instance, on ARC-Challenge, the performance of Gemma-2.0 varies widely across prompts, with accuracy ranging from 0.25 to 0.90 and a high standard deviation of 0.28. In contrast, when evaluated using LLM-as-a-Judge, its accuracy varies by only 0.17 across the same set of prompt templates, with a much lower standard deviation of just 0.005. Furthermore, the Spearman rank correlation measuring model performance rankings across the four open-source models remarkedly improves from 0.31 under heuristic evaluation to 0.92 with LLM-as-a-Judge. These findings suggest that previously reported prompt sensitivity may be significantly overstated due to the limita-</pre>
+<h4>b0026 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=3">PDF, страница 3</a> — 2.3 Prompt Sensitivity Measurement</h4><pre>Ranking Consistency. Beyond absolute performance, we also measure how model rankings vary across prompt templates. Given a set of K models, we rank them based on their performance under each prompt and compute pairwise Spearman’s rank correlation between all prompt pairs (Spearman, 1904). Given two templates p_i and p_j, and the corresponding performance vectors {A^{p_i}_{f_k,D}}_{k=1}^{K} and {A^{p_j}_{f_k,D}}_{k=1}^{K}, we calculate Spearman’s rank correlation coefficient rho_ij = 1 - (6 * sum_{k=1}^{K} d_k^2) / (K * (K^2 - 1)), where d_k is the difference in rankings of the k-th model under prompts p_i and p_j, and K is the number of models. The rank correlation coefficient, rho, ranges from -1 to 1, with higher values indicating stronger agreement in ranking consistency. To measure overall ranking consistency, we compute the mean Spearman’s rank correlation coefficient, denoted as rho_bar, across all pairs of prompt templates. This mean score rho_bar serves as a comprehensive metric for evaluating the stability of model rankings under prompt variation. A higher rho_bar suggests that evaluations are more robust and less dependent on the specific prompt phrasing.</pre>
+<h4>b0033 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=3">PDF, страница 3</a> — 3.1 Experimental Setup</h4><pre>Table 1
+Dataset | rho_bar Heuristic | rho_bar LLM-as-a-Judge
+ARC-Challenge* | 0.3036 | 0.9546 (0.9187)
+OpenbookQA* | 0.4212 | 0.9386 (0.7360)
+GPQA Diamond* | 0.1542 | 0.8960 (0.5048)
+NarrativeQA† | 0.5927 | 0.8662
+MATH | 0.9593 | 0.9647
+SimpleQA | – | 0.8121</pre>
+<h4>b0034 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=3">PDF, страница 3</a> — 3.1 Experimental Setup</h4><pre>Table 1: Average Spearman rank correlation ( ̄ρ) across prompt templates using heuristic vs. LLM-as-a-Judge. Results use all 7 models unless noted: * heuristic uses only 4 open-source models (parentheses show LLM-as-a-Judge restricted to the same 4 models); † NarrativeQA uses LLaMA-3.1 and 3 proprietary models due to context limits; “–” indicates heuristic not applicable.</pre>
+<h4>b0039 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=4">PDF, страница 4</a> — 3.2 Heuristic Evaluation Exaggerates Prompt Sensitivity of LLMs</h4><pre>Qwen-2 show much higher standard deviations under heuristics. For instance, Gemma-2.0 yields a deviation of 0.28, versus just 0.005 with LLM-as-a-Judge. Its accuracy range spans 0.25–0.90 under heuristics, compared to only 0.17 with LLM-as-a-Judge. Additionally, mean accuracy improves under LLM-as-a-Judge, suggesting heuristic methods often miss valid answers due to overly rigid extraction rules. Beyond variance in accuracy, we also assess ranking consistency across prompts (Section 2.3). On ARC-Challenge, the average Spearman rank correlation across prompts among open-source models increases from 0.30 (heuristics) to 0.92 (LLM-as-a-Judge), and further to 0.95 when proprietary models are included. On NarrativeQA, the correlation rises from 0.40 (heuristics) to 0.87 (LLM-as-a-Judge). These findings suggest that prompt sensitivity observed in prior work is largely an artifact of heuristic evaluation, not an inherent flaw of LLMs.</pre>
+<h4>b0040 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=4">PDF, страница 4</a> — 3.2 Heuristic Evaluation Exaggerates Prompt Sensitivity of LLMs</h4><pre>Well-designed heuristic methods show low prompt sensitivity similar to LLM-as-a-Judge. For MATH (Hendrycks et al., 2021b), the heuristic approach incorporates symbolic simplification, expression normalization, and equivalence checking using tools such as sympy. Under these conditions, we observe prompt sensitivity results that are comparable to those obtained via LLM-as-a-Judge evaluation, with similarly low accuracy variance</pre>
+<h4>b0041 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=4">PDF, страница 4</a> — 3.2 Heuristic Evaluation Exaggerates Prompt Sensitivity of LLMs</h4><pre>and high ranking consistency. These results indicate that, with sufficient domain-specific prompt engineering, heuristic methods can provide stable evaluations. This further supports the conclusion that modern LLMs exhibit less prompt-induced variance than previously reported.</pre>
+<h4>b0042 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=4">PDF, страница 4</a> — 3.2 Heuristic Evaluation Exaggerates Prompt Sensitivity of LLMs</h4><pre>Newly proposed benchmarks exhibit low prompt sensitivity. We extend the evaluation to SimpleQA (Wei et al., 2024), a newly proposed benchmark for factual and commonsense reasoning. As no official heuristic evaluation is available, we use LLM-as-a-Judge by default. Applying our prompt sensitivity analysis, we observe a low standard deviation and a high Spearman rank correlation of 0.8121 across 12 prompt templates. These results indicate that model performance remains stable across different prompt variations.</pre>
+<h4>b0060 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=6">PDF, страница 6</a> — Limitations</h4><pre>Due to computational constraints, we evaluate each benchmark using only 12 prompt templates. However, we find that results are stable across scales. For example, on ARC-Challenge, the rank-ing consistency and variance metrics using 12 prompts closely match those obtained with over 100 prompts, suggesting that our analysis is representative.</pre>
+</details><p class="scope">Статус: ожидает проверки. Решение, участник и фактическое время проверки ещё не записаны.</p></article>
+<article id="HUA2025_C06"><h2>HUA2025_C06 — Эвристики часто завышают чувствительность</h2>
+<p><b>Неизменённый claim:</b> Использованные в работе эвристические методы оценивания часто завышают чувствительность LLM к изменениям промпта.</p>
+<p class="scope">Место: Abstract; Introduction; Section 3.2; Figure 2; Conclusion, PDF pages 1–5</p>
+<p><b>Рекомендуемый вердикт:</b> <span class="verdict">warranted</span>, ожидает проверки.</p>
+<p><b>Трактовка и границы:</b> Использованные эвристики, исследованные модели и benchmarks. Возможность MATH не опровергает «часто».</p>
+<p><b>Обоснование предложения:</b> Figure 1 показывает механизм ложного различия в правильности эквивалентных ответов. Section 3.2 и Table 1 показывают снижение измеряемой чувствительности/повышение согласованности рейтингов при смысловой оценке. Дополнительная Table 5 сообщает std: Llama-2 0.1413→0.0182, Mistral 0.0389→0.0098. При этом на MATH специально разработанная эвристика даёт сопоставимые результаты. Данные поддерживают «часто» в исследованном наборе, без вывода обо всех эвристиках и всех задачах.</p>
+<section class="method"><h3>Обычная LLM: warranted → warranted</h3>
+<p><b>Исходные ID:</b> b0006, b0013, b0033, b0039, b0040, b0041, b0058, b0164<br><b>Предлагаемые ID:</b> b0006, b0013, b0033, b0039, b0040, b0041, b0058, b0164, b0011, b0012, b0034</p>
+<p><b>Причина / что оставить:</b></p><ul><li>Добавить конкретный механизм Figure 1 и caption Table 1; численный пример std взять из уже процитированной Table 5.</li><li>Наличие исключения MATH само по себе не делает осторожное «часто» необоснованным. Вердикт сохраняется.</li></ul>
+<p><b>Предлагаемое объяснение:</b> Figure 1 показывает механизм ложного различия в правильности эквивалентных ответов. Section 3.2 и Table 1 показывают снижение измеряемой чувствительности/повышение согласованности рейтингов при смысловой оценке. Дополнительная Table 5 сообщает std: Llama-2 0.1413→0.0182, Mistral 0.0389→0.0098. При этом на MATH специально разработанная эвристика даёт сопоставимые результаты. Данные поддерживают «часто» в исследованном наборе, без вывода обо всех эвристиках и всех задачах.</p>
+<details><summary>Исходный ответ и точный список предлагаемых изменений</summary><pre>{
+  &quot;instance_id&quot;: &quot;HUA2025_C06&quot;,
+  &quot;verdict&quot;: &quot;warranted&quot;,
+  &quot;confidence&quot;: 0.82,
+  &quot;predicted_eids&quot;: [
+    &quot;b0006&quot;,
+    &quot;b0013&quot;,
+    &quot;b0033&quot;,
+    &quot;b0039&quot;,
+    &quot;b0040&quot;,
+    &quot;b0041&quot;,
+    &quot;b0058&quot;,
+    &quot;b0164&quot;
+  ],
+  &quot;issue_tags&quot;: [
+    &quot;unsupported_generalization&quot;
+  ],
+  &quot;rationale_short&quot;: &quot;Статья прямо утверждает и демонстрирует, что эвристические методы оценивания завышают чувствительность LLM к промптам: снижение std и рост ранговой корреляции при LLM-as-a-Judge (b0006, b0013, b0033, b0039), а также на старых моделях (b0164). Однако авторы сами показывают, что хорошо спроектированные эвристики (MATH) дают низкую чувствительность, сравнимую с судьёй (b0040, b0041), т.е. «часто» верно, но не универсально — это ограничение, а не противоречие.&quot;
+}</pre><pre>[
+  &quot;supporting_eids: add [&#x27;b0011&#x27;, &#x27;b0012&#x27;, &#x27;b0034&#x27;]; remove []&quot;,
+  &quot;rationale: Добавить конкретный механизм Figure 1 и caption Table 1; численный пример std взять из уже процитированной Table 5. Наличие исключения MATH само по себе не делает осторожное «часто» необоснованным. Вердикт сохраняется.&quot;
+]</pre></details></section>
+<section class="method"><h3>Агент: warranted → warranted</h3>
+<p><b>Исходные ID:</b> b0006, b0013, b0036, b0039, b0040, b0041, b0056, b0058<br><b>Предлагаемые ID:</b> b0006, b0013, b0036, b0039, b0040, b0041, b0056, b0058, b0011, b0012, b0033, b0034, b0164</p>
+<p><b>Причина / что оставить:</b></p><ul><li>Добавить Figure 1 и исходную численную Table 5, чтобы опираться не только на общие выводы и прозу.</li><li>Не считать ограниченность retrieval или исключение MATH самостоятельным опровержением «часто». Вердикт сохраняется.</li></ul>
+<p><b>Предлагаемое объяснение:</b> Figure 1 показывает механизм ложного различия в правильности эквивалентных ответов. Section 3.2 и Table 1 показывают снижение измеряемой чувствительности/повышение согласованности рейтингов при смысловой оценке. Дополнительная Table 5 сообщает std: Llama-2 0.1413→0.0182, Mistral 0.0389→0.0098. При этом на MATH специально разработанная эвристика даёт сопоставимые результаты. Данные поддерживают «часто» в исследованном наборе, без вывода обо всех эвристиках и всех задачах.</p>
+<details><summary>Исходный ответ и точный список предлагаемых изменений</summary><pre>{
+  &quot;instance_id&quot;: &quot;HUA2025_C06&quot;,
+  &quot;verdict&quot;: &quot;warranted&quot;,
+  &quot;confidence&quot;: 0.88,
+  &quot;predicted_eids&quot;: [
+    &quot;b0006&quot;,
+    &quot;b0013&quot;,
+    &quot;b0036&quot;,
+    &quot;b0039&quot;,
+    &quot;b0040&quot;,
+    &quot;b0041&quot;,
+    &quot;b0056&quot;,
+    &quot;b0058&quot;
+  ],
+  &quot;issue_tags&quot;: [
+    &quot;unsupported_generalization&quot;
+  ],
+  &quot;rationale_short&quot;: &quot;Тезис подтверждён: b0006 и b0013 прямо утверждают, что эвристики (log-likelihood, rigid matching) завышают чувствительность; b0039 даёт числа (Gemma-2 std 0.28 vs 0.005; Spearman 0.30→0.92); b0056/b0058 повторяют вывод. Ограничение: b0040–b0041 показывают, что хорошо спроектированные эвристики (MATH) дают низкую чувствительность, поэтому «часто» верно, но не универсально. Покрытие частичное (21/168), ключевые разделы видны.&quot;
+}</pre><pre>[
+  &quot;supporting_eids: add [&#x27;b0011&#x27;, &#x27;b0012&#x27;, &#x27;b0033&#x27;, &#x27;b0034&#x27;, &#x27;b0164&#x27;]; remove []&quot;,
+  &quot;rationale: Добавить Figure 1 и исходную численную Table 5, чтобы опираться не только на общие выводы и прозу. Не считать ограниченность retrieval или исключение MATH самостоятельным опровержением «часто». Вердикт сохраняется.&quot;
+]</pre></details></section>
+<h3>Расхождения/ограничения самого источника</h3><ul><li>Для ranking consistency не смешивать разные наборы моделей Table 1; для NarrativeQA таблица и проза расходятся (0.5927 против 0.40). В предлагаемом обосновании нет необходимости воспроизводить спорное число из прозы.</li></ul>
+<h3>Что проверить и подтвердить</h3><ul><li>Различать std accuracy и согласованность рейтингов; это разные измерения чувствительности.</li><li>Сохранить исключение MATH и не делать универсальный причинный вывод из одного сравнения методов оценки.</li></ul>
+<details><summary>Исходные блоки для проверки по PDF</summary>
+<h4>b0006 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=1">PDF, страница 1</a> — Abstract</h4><pre>Prompt sensitivity, referring to the phenomenon where paraphrasing (i.e., repeating something written or spoken using different words) leads to significant changes in large language model (LLM) performance, has been widely accepted as a core limitation of LLMs. In this work, we revisit this issue and ask: Is the widely reported high prompt sensitivity truly an inherent weakness of LLMs, or is it largely an artifact of evaluation processes? To answer this question, we systematically evaluate 7 LLMs (e.g., GPT and Gemini family) across 6 benchmarks, including both multiple-choice and open-ended tasks on 12 diverse prompt templates. We find that much of the prompt sensitivity stems from heuristic evaluation methods, including log-likelihood scoring and rigid answer matching, which often overlook semantically correct responses expressed through alternative phrasings, such as synonyms or paraphrases. When we adopt LLM-as-a-Judge evaluations, we observe a substantial reduction in performance variance and a consistently higher correlation in model rankings across prompts. Our findings suggest that modern LLMs are more robust to prompt templates than previously believed, and that prompt sensitivity may be more an artifact of evaluation than a flaw in the models.</pre>
+<h4>b0011 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=2">PDF, страница 2</a> — 1 Introduction</h4><pre>Figure 1. Source image: data/figures/HUA2025_PROMPT_SENSITIVITY_Figure_1.png.
+Diagram associations: question = In what war did Rogers learn his battle knowledge? Ground Truth = World War 1, or The Great War. Prompt Template 1 produces Response = First World War; Heuristic labels it Incorrect; LLM Judge labels it Correct. Prompt Template 2 produces Response = World War 1; both Heuristic and LLM Judge label it Correct. This describes the boxes in the published diagram; see the footnote for the definition of the heuristic score.
+Original PDF text-layer labels:
+Question:
+In what war did Rogers learn his battle knowledge?
+Prompt Template 1:
+Now, answer the question based on the story as concisely as you can,&#32;
+using a single phrase if possible. Do not provide any explanation.
+Question: {question}
+Heuristic
+LLM Judge
+Response:
+First World War
+Generate
+Response
+Incorrect
+Correct
+Prompt Template 2:
+&gt;&gt;&gt; QUERY:
+Question: {question}
+Heuristic
+LLM Judge
+Response:
+World War 1
+Generate
+Response
+Correct
+Correct
+Ground Truth:
+World War 1, or The Great War
+Extraction limitation: Diagram/printed-label transcription only; no new measurements inferred.</pre>
+<h4>b0012 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=2">PDF, страница 2</a> — 1 Introduction</h4><pre>Figure 1: When provided with diverse prompt templates, LLMs provide different but semantically equivalent responses. Heuristic evaluation fails to match the different answers with the ground truth, exaggerating prompt sensitivity. In contrast, an LLM judge is able to identify the semantic equivalence consistently.[superscript 1]</pre>
+<h4>b0013 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=2">PDF, страница 2</a> — 1 Introduction</h4><pre>mates of prompt sensitivity (Figure 1). To rigorously assess whether LLMs truly suffer from prompt sensitivity, we revisit this issue using a more robust evaluation strategy: LLMs as judges. Now widely adopted in recent benchmarks (Wei et al., 2024; Zheng et al., 2023), this approach shifts evaluation from rigid pattern-matching to semantic assessment, enabling a more reliable examination of prompt sensitivity. Compared to heuristics, LLM judges can better handle various output formats, paraphrasing, and ambiguous cases, making them more aligned with human evaluation (Liu et al., 2023; Kocmi and Federmann, 2023; Zheng et al., 2023; Wang et al., 2023). Using both heuristic methods and LLM-as-a-Judge, we conduct a comprehensive evaluation of four open-source and three closed-source LLMs across 12 prompt templates (without cherrypicking) and six diverse benchmarks, including both multiple-choice and open-ended generation tasks. We discover that heuristic evaluation methods often exaggerate the prompt sensitivity of LLMs. For instance, on ARC-Challenge, the performance of Gemma-2.0 varies widely across prompts, with accuracy ranging from 0.25 to 0.90 and a high standard deviation of 0.28. In contrast, when evaluated using LLM-as-a-Judge, its accuracy varies by only 0.17 across the same set of prompt templates, with a much lower standard deviation of just 0.005. Furthermore, the Spearman rank correlation measuring model performance rankings across the four open-source models remarkedly improves from 0.31 under heuristic evaluation to 0.92 with LLM-as-a-Judge. These findings suggest that previously reported prompt sensitivity may be significantly overstated due to the limita-</pre>
+<h4>b0033 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=3">PDF, страница 3</a> — 3.1 Experimental Setup</h4><pre>Table 1
+Dataset | rho_bar Heuristic | rho_bar LLM-as-a-Judge
+ARC-Challenge* | 0.3036 | 0.9546 (0.9187)
+OpenbookQA* | 0.4212 | 0.9386 (0.7360)
+GPQA Diamond* | 0.1542 | 0.8960 (0.5048)
+NarrativeQA† | 0.5927 | 0.8662
+MATH | 0.9593 | 0.9647
+SimpleQA | – | 0.8121</pre>
+<h4>b0034 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=3">PDF, страница 3</a> — 3.1 Experimental Setup</h4><pre>Table 1: Average Spearman rank correlation ( ̄ρ) across prompt templates using heuristic vs. LLM-as-a-Judge. Results use all 7 models unless noted: * heuristic uses only 4 open-source models (parentheses show LLM-as-a-Judge restricted to the same 4 models); † NarrativeQA uses LLaMA-3.1 and 3 proprietary models due to context limits; “–” indicates heuristic not applicable.</pre>
+<h4>b0036 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=3">PDF, страница 3</a> — 3.2 Heuristic Evaluation Exaggerates Prompt Sensitivity of LLMs</h4><pre>When comparing the performance of the model under heuristic evaluation and LLM-as-a-Judge, we find that the heuristic methods exhibit significantly greater sensitivity to prompt variation (Figure 2). On ARC-Challenge, all open-source models except</pre>
+<h4>b0039 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=4">PDF, страница 4</a> — 3.2 Heuristic Evaluation Exaggerates Prompt Sensitivity of LLMs</h4><pre>Qwen-2 show much higher standard deviations under heuristics. For instance, Gemma-2.0 yields a deviation of 0.28, versus just 0.005 with LLM-as-a-Judge. Its accuracy range spans 0.25–0.90 under heuristics, compared to only 0.17 with LLM-as-a-Judge. Additionally, mean accuracy improves under LLM-as-a-Judge, suggesting heuristic methods often miss valid answers due to overly rigid extraction rules. Beyond variance in accuracy, we also assess ranking consistency across prompts (Section 2.3). On ARC-Challenge, the average Spearman rank correlation across prompts among open-source models increases from 0.30 (heuristics) to 0.92 (LLM-as-a-Judge), and further to 0.95 when proprietary models are included. On NarrativeQA, the correlation rises from 0.40 (heuristics) to 0.87 (LLM-as-a-Judge). These findings suggest that prompt sensitivity observed in prior work is largely an artifact of heuristic evaluation, not an inherent flaw of LLMs.</pre>
+<h4>b0040 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=4">PDF, страница 4</a> — 3.2 Heuristic Evaluation Exaggerates Prompt Sensitivity of LLMs</h4><pre>Well-designed heuristic methods show low prompt sensitivity similar to LLM-as-a-Judge. For MATH (Hendrycks et al., 2021b), the heuristic approach incorporates symbolic simplification, expression normalization, and equivalence checking using tools such as sympy. Under these conditions, we observe prompt sensitivity results that are comparable to those obtained via LLM-as-a-Judge evaluation, with similarly low accuracy variance</pre>
+<h4>b0041 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=4">PDF, страница 4</a> — 3.2 Heuristic Evaluation Exaggerates Prompt Sensitivity of LLMs</h4><pre>and high ranking consistency. These results indicate that, with sufficient domain-specific prompt engineering, heuristic methods can provide stable evaluations. This further supports the conclusion that modern LLMs exhibit less prompt-induced variance than previously reported.</pre>
+<h4>b0056 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=5">PDF, страница 5</a> — 5 Related Work</h4><pre>The ranking inconsistency with diverse prompt templates has been widely reported (Polo et al., 2024; Mizrahi et al., 2024; Chatterjee et al., 2024; Sclar et al., 2023). Mizrahi et al. (2024) conducted a large-scale study showing significant accuracy differences across prompt variants. Voronov et al. (2024) further showed that no prompt format consistently performs best across models. To address this, prior work often assumes that LLMs are in-herently unstable to prompt changes. For example, Polo et al. (2024) estimates the distribution of accuracy across prompts to improve evaluation efficiency. However, all existing methods attribute the sensitivity to model behavior. In contrast, we show that a key factor is the heuristic evaluation protocol itself, which often leads to misclassification of correct outputs and overstates prompt sensitivity.</pre>
+<h4>b0058 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=5">PDF, страница 5</a> — 6 Conclusion</h4><pre>In this work, we demonstrate that much of the observed prompt sensitivity in LLM evaluations is not due to inherent model weaknesses, but rather an artifact introduced by heuristic evaluation methods. Through comprehensive experiments using LLM-as-a-Judge across multiple benchmarks and prompt templates, we reveal that model performance and rankings are substantially more stable and reliable than previously reported. We hope this work sheds light on prompt sensitivity in LLM evaluation and encourages broader adoption of LLM-as-a-Judge to evaluate the true capabilities of LLMs.</pre>
+<h4>b0164 — <a href="../data/sources/HUA2025_PROMPT_SENSITIVITY.pdf#page=11">PDF, страница 11</a> — Appendix E: Additional Results on Older LLMs</h4><pre>Table 5
+Statistic | Llama-2 | Mistral
+Heuristic Mean | 0.3706 | 0.6125
+Heuristic Std | 0.1413 | 0.0389
+LLM-as-a-Judge Mean | 0.5587 | 0.6291
+LLM-as-a-Judge Std | 0.0182 | 0.0098</pre>
+</details><p class="scope">Статус: ожидает проверки. Решение, участник и фактическое время проверки ещё не записаны.</p></article>
+<h2>Как использовать</h2><ol>
+<li>Откройте PDF и независимо проверьте предложенный вердикт, числа, смысл и набор evidence. Можно принять, изменить или отклонить любое предложение.</li>
+<li>Сообщите ID claim, метод (LLM/агент), ваше решение, действительные ID доказательств и фактическое время проверки. Не восстанавливайте время вымышленными числами.</li>
+<li>Только после подтверждения переносим проверенные ответы в llm_corrected.jsonl и agent_corrected.jsonl с реальными данными участника.</li>
+<li>Первоначальная ручная разметка сохраняется отдельно. Эти предложения не заменяют независимую проверку вторым человеком и согласование final_annotations.</li>
+<li>Изменения художественного/редакторского характера и расширение evidence учитывайте отдельно от исправленных численных ошибок и вердиктов.</li>
+</ol><p>Генерации через API для подготовки этих предложений не выполнялись. Финальные метрики не считались.</p></html>

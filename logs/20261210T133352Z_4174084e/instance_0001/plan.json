@@ -1,0 +1,18 @@
+{
+  "queries": [
+    "human evaluation 73% combined examples answer correctness consistent across 12 prompt variants",
+    "prompt variation robustness human evaluation consistency percentage LLM answers",
+    "12 prompt variants human evaluation agreement rate",
+    "prompt sensitivity limitations human evaluation consistency"
+  ],
+  "checks": [
+    "73% figure: confirm exact percentage and denominator (combined examples) in Table 3",
+    "12 prompt variants: confirm count and whether all 12 were included in the combined set",
+    "Consistency definition: verify 'correctness matched' means same correctness label across all variants, not same answer text",
+    "Human evaluation: confirm annotators, sample size, and inter-annotator agreement",
+    "Scope: confirm whether 73% applies to combined examples across models/datasets or a subset",
+    "Comparison: check if paper reports per-variant or per-model breakdowns that qualify the 73%",
+    "Table 3 location: verify page 5 and table contents match claim",
+    "Limitations: check stated caveats about prompt-variant consistency and human evaluation"
+  ]
+}

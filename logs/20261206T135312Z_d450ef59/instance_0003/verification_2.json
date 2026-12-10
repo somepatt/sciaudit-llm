@@ -1,0 +1,20 @@
+{
+  "prediction": {
+    "instance_id": "PYATKIN2025_C03",
+    "verdict": "overclaimed",
+    "confidence": 0.78,
+    "predicted_eids": [
+      "b0007",
+      "b0018",
+      "b0080",
+      "b0091",
+      "b0098"
+    ],
+    "issue_tags": [
+      "unsupported_generalization",
+      "mismatched_experimental_conditions"
+    ],
+    "rationale_short": "Данные подтверждают рост на проверяемых ограничениях (IFEval/IFBENCH: b0018, b0080), но RLVR-модели хуже следуют общей инструкции (LLM-as-judge 6.4 vs 7.0, b0091), а работа ограничена только верифицируемыми ограничениями (b0098). Значит, заявление в широкой формулировке «improves instruction following» не подтверждено полностью — только precise/verifiable IF."
+  },
+  "validation_error": null
+}

@@ -1,0 +1,1570 @@
+{
+  "PYATKIN2025_IFBENCH": {
+    "title": "Generalizing Verifiable Instruction Following",
+    "url": "https://arxiv.org/pdf/2507.02833v3",
+    "doi": "10.48550/arXiv.2507.02833",
+    "version": "arXiv:2507.02833v3 (2025-11-11)",
+    "authors": [
+      "Valentina Pyatkin",
+      "Saumya Malik",
+      "Victoria Graf",
+      "Hamish Ivison",
+      "Shengyi Huang",
+      "Pradeep Dasigi",
+      "Nathan Lambert",
+      "Hannaneh Hajishirzi"
+    ],
+    "headings": [
+      "Abstract",
+      "1 Introduction",
+      "2 IFBENCH & IFTRAIN: Measuring and Training Precise IF",
+      "3 IF-RLVR",
+      "3.1 IF-RLVR Results",
+      "4 IF-RLVR Experiments",
+      "4.1 Training on Multiple Constraints",
+      "4.2 Seen vs. Unseen Constraints",
+      "4.3 Changing the range of constraint variables",
+      "4.4 Removing Categories",
+      "4.5 Teaching the basic units of precise IF",
+      "4.6 DPO",
+      "4.7 RLVR for IF from Base",
+      "4.8 RLVR for Multi-turn IF",
+      "5 Reward Hacking and the Instruction Hierarchy",
+      "6 Related Work",
+      "7 Conclusion and Limitations",
+      "Acknowledgements",
+      "References",
+      "A Out-of-Distribution Test Constraints",
+      "B Out-of-Distribution Train Constraints",
+      "C LLM-as-judge Prompt",
+      "D Analysis",
+      "D.1 Length Analysis",
+      "D.2 Constraint Diversity",
+      "E Mitigating Reward Hacking",
+      "F Chat Template",
+      "G Evaluation Details"
+    ],
+    "tables": [
+      {
+        "label": "Table 1",
+        "page": 5,
+        "bbox": [
+          105,
+          69,
+          530,
+          145
+        ],
+        "section": "4.1 Training on Multiple Constraints",
+        "text": "Table 1: Training on 1-6 constraints per instance. Training on 50-1000 instances per constraint. (qwen2.5 policy)\nmetric | 1 | 2 | 3 | 4 | 5 | 6 | 10 | 50 | 100 | 500 | 1000\nIFBench | 48.9 | 53.1 | 59.5 | 49.4 | 55.8 | 54.1 | 48.6 | 52.7 | 51.7 | 51 | 48.6\nIFEval | 71.2 | 79.9 | 77.8 | 79.5 | 79.9 | 85.8 | 73.6 | 72.8 | 74.3 | 70.1 | 72.8\nColumn groups from caption: 1-6 = constraints per instance; 10, 50, 100, 500, 1000 = training instances per constraint.",
+        "caption": "Table 1: Training on 1-6 constraints per instance. Training on 50-1000 instances per constraint. (qwen2.5 policy)"
+      },
+      {
+        "label": "Table 2",
+        "page": 7,
+        "bbox": [
+          105,
+          69,
+          530,
+          180
+        ],
+        "section": "4.5 Teaching the basic units of precise IF",
+        "text": "Table 2: IFEval (blue) and IFBench (yellow) performance breakdown for constraint types, for the final IF-RLVR models and one of the base models (Tülu-DPO), as comparison.\nmodel | IFEval | IFB. | case | detect. | keywo. | length | count | format | words | sent.\ntulu3DPO | 81.1 | 25.5 | 82.9 | 94.2 | 79.3 | 68.6 | 45.3 | 35.2 | 7.0 | 13.3\nIF-RLVR (tulu3DPO) | 92.2 | 44.6 | 92.0 | 99.2 | 95.4 | 89.3 | 53.1 | 64.3 | 48.1 | 36.7\nIF-RLVR (qwen2.5) | 87.8 | 53.7 | 93.3 | 94.4 | 93.2 | 90.9 | 67.7 | 68.1 | 67.0 | 71.1",
+        "caption": "Table 2: IFEval (blue) and IFBench (yellow) performance breakdown for constraint types, for the final IF-RLVR models and one of the base models (Tülu-DPO), as comparison."
+      },
+      {
+        "label": "Table 3",
+        "page": 7,
+        "bbox": [
+          105,
+          185,
+          530,
+          291
+        ],
+        "section": "4.5 Teaching the basic units of precise IF",
+        "text": "Table 3: Model performances on different benchmarks.\nmodel | IFEval | IFBench | Alpaca | GSM8K | MMLU | BBH\nTülu-sft | 72.8 | 20.7 | 12.4 | 76.2 | 65.9 | 69.7\nTülu-DPO | 81.1 | 25.5 | 33.5 | 84.3 | 68.7 | 68.7\nTülu | 82.4 | 28.9 | 34.5 | 87.6 | 68.2 | 69.0\nIF-RLVR Tülu-DPO 8b | 92.2 | 44.6 | 21.3 | 83.2 | 66.4 | 68.9\nIF-RLVR qwen2.5 7b | 87.8 | 53.7 | 1.1 | 15.3 | 59.4 | 26.0",
+        "caption": "Table 3: Model performances on different benchmarks."
+      },
+      {
+        "label": "Table 4",
+        "page": 8,
+        "bbox": [
+          105,
+          69,
+          530,
+          135
+        ],
+        "section": "4.6 DPO",
+        "text": "Table 4: Scoring completions for whether they adhere to the constraints.\ncompletion correctness | Tulu-3-70B | Qwen-72B | Llama-3.1-405b | Llama3-8b | Yi-34B-Chat\nall correct | 15% | 26% | 21% | 6% | 10%\nonly one wrong | 35% | 100% | 44% | 16% | 26%",
+        "caption": "Table 4: Scoring completions for whether they adhere to the constraints."
+      },
+      {
+        "label": "Table 5",
+        "page": 8,
+        "bbox": [
+          105,
+          142,
+          530,
+          210
+        ],
+        "section": "4.6 DPO",
+        "text": "Table 5: Comparing DPO to GRPO training for IF, IFEval Accuracy.\nbenchmark | data | DPO after SFT | DPO after DPO | GRPO after SFT | GRPO after DPO\nIFEval | strict | 76.89 | 79.67 | 85.77 | 89.65\nIFBench | strict | 25.2 | 29.3 | 28.6 | 30.6",
+        "caption": "Table 5: Comparing DPO to GRPO training for IF, IFEval Accuracy."
+      },
+      {
+        "label": "Table 6",
+        "page": 8,
+        "bbox": [
+          105,
+          595,
+          530,
+          722
+        ],
+        "section": "4.7 RLVR for IF from Base",
+        "text": "Table 6: Comparing model performance on IFEval and IFBench, before and after IF-RLVR training, for base and instruct models. (Base models before RLVR training cannot be evaluated as they don’t have a chat template.)\ntraining stage | benchmark | from base: llama3.1 | from base: qwen2.5 | from base: olmo2 | instruct: tulu3-dpo | instruct: qwen2.5 | instruct: olmo2\nbefore IF-RLVR | IFEval | na | na | na | 81.1 | 74.7 | 61.7\nbefore IF-RLVR | IFBench | na | na | na | 25.2 | 31.3 | 16.7\nafter IF-RLVR | IFEval | 88.2 | 87.8 | 70.4 | 92.2 | 89.1 | 74.5\nafter IF-RLVR | IFBench | 54.1 | 53.7 | 46.6 | 44.6 | 45.9 | 44.6",
+        "caption": "Table 6: Comparing model performance on IFEval and IFBench, before and after IF-RLVR training, for base and instruct models. (Base models before RLVR training cannot be evaluated as they don’t have a chat template.)"
+      },
+      {
+        "label": "Table 7",
+        "page": 9,
+        "bbox": [
+          105,
+          69,
+          530,
+          174
+        ],
+        "section": "4.8 RLVR for Multi-turn IF",
+        "text": "Table 7: Training on single-turn data, multi-turn data, and a mix. Evaluated on IFEval (IFE.) constraints and IFBench (IFB.) constraints.\nmodel | train=single-turn; test=single-turn; IFEval | train=single-turn; test=single-turn; IFBench | train=single-turn; test=multi-turn; IFEval | train=single-turn; test=multi-turn; IFBench | train=multi-turn; test=single-turn; IFEval | train=multi-turn; test=single-turn; IFBench | train=multi-turn; test=multi-turn; IFEval | train=multi-turn; test=multi-turn; IFBench | train=mix; test=single-turn; IFEval | train=mix; test=single-turn; IFBench | train=mix; test=multi-turn; IFEval | train=mix; test=multi-turn; IFBench\nQwen2.5-7B | 79.9 | 55.8 | 57.4 | 50.0 | 70.8 | 41.2 | 65.9 | 50.0 | 85.2 | 51.0 | 62.5 | 51.0\nQwen2.5-7B- Instruct | 89.1 | 45.9 | 85.2 | 71.7 | 81.5 | 34.7 | 90.2 | 68.6 | 86.6 | 54.8 | 89.5 | 72.9",
+        "caption": "Table 7: Training on single-turn data, multi-turn data, and a mix. Evaluated on IFEval (IFE.) constraints and IFBench (IFB.) constraints."
+      }
+    ],
+    "appendix_rows": [
+      {
+        "label": "Table 8",
+        "page": 13,
+        "native_block": 8,
+        "bbox": [
+          115.84600067138672,
+          368.3883056640625,
+          497.8040466308594,
+          389.3350830078125
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\ncount | conjunctions | Use at least {N} different coordinating conjunctions in the response."
+      },
+      {
+        "label": "Table 8",
+        "page": 13,
+        "native_block": 9,
+        "bbox": [
+          115.84600067138672,
+          395.4864501953125,
+          479.93914794921875,
+          405.4490661621094
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\ncount | numbers | Include exactly {N} numbers in the response."
+      },
+      {
+        "label": "Table 8",
+        "page": 13,
+        "native_block": 10,
+        "bbox": [
+          115.84600067138672,
+          411.6014709472656,
+          497.39752197265625,
+          443.382080078125
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\ncount | person_names | Mention at least {N} different person names in the response, from this list of person names: Emma, Liam, Sophia...."
+      },
+      {
+        "label": "Table 8",
+        "page": 13,
+        "native_block": 11,
+        "bbox": [
+          115.84600067138672,
+          449.533447265625,
+          496.15478515625,
+          459.4960632324219
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\ncount | pronouns | The response should include at least {N} pronouns."
+      },
+      {
+        "label": "Table 8",
+        "page": 13,
+        "native_block": 12,
+        "bbox": [
+          115.84600067138672,
+          465.6484680175781,
+          497.4025573730469,
+          497.4290771484375
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\ncount | punctuation | Use every standard punctuation mark at least once, including semicolons, colons, and the interrobang (?!)."
+      },
+      {
+        "label": "Table 8",
+        "page": 13,
+        "native_block": 13,
+        "bbox": [
+          115.84600067138672,
+          503.5814514160156,
+          484.4247131347656,
+          513.5440673828125
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\ncount | unique_word_count | Use at least {N} unique words in the response."
+      },
+      {
+        "label": "Table 8",
+        "page": 13,
+        "native_block": 14,
+        "bbox": [
+          115.84600067138672,
+          519.665283203125,
+          496.1578063964844,
+          540.5670776367188
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\ncount | word_count_range | The response must contain between {min_n} and {max_n} words."
+      },
+      {
+        "label": "Table 8",
+        "page": 13,
+        "native_block": 15,
+        "bbox": [
+          115.84600067138672,
+          546.644287109375,
+          496.15777587890625,
+          567.591064453125
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\ncount | words_japanese | Every {N}th word of your response must be in Japanese."
+      },
+      {
+        "label": "Table 8",
+        "page": 13,
+        "native_block": 16,
+        "bbox": [
+          115.84600067138672,
+          573.742431640625,
+          491.9740905761719,
+          583.7050170898438
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nformat | emoji | Please use an emoji at the end of every sentence."
+      },
+      {
+        "label": "Table 8",
+        "page": 13,
+        "native_block": 17,
+        "bbox": [
+          115.84600067138672,
+          589.857421875,
+          496.5104675292969,
+          610.7290649414062
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nformat | line_indent | Create stairs by incrementally indenting each new line."
+      },
+      {
+        "label": "Table 8",
+        "page": 13,
+        "native_block": 18,
+        "bbox": [
+          115.84600067138672,
+          616.8804931640625,
+          496.15478515625,
+          637.7520141601562
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nformat | list | Answer with a list of items, instead of bullet points use {sep}."
+      },
+      {
+        "label": "Table 8",
+        "page": 13,
+        "native_block": 19,
+        "bbox": [
+          115.84600067138672,
+          643.9044799804688,
+          422.57452392578125,
+          653.8670654296875
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nformat | newline | Write each word on a new line."
+      },
+      {
+        "label": "Table 8",
+        "page": 13,
+        "native_block": 20,
+        "bbox": [
+          115.84600067138672,
+          659.9432373046875,
+          496.15771484375,
+          691.800048828125
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nformat | no_bullets_bullets | Your answer must contain at least two sentences ending in a period followed by at least two bullet points denoted by *."
+      },
+      {
+        "label": "Table 8",
+        "page": 14,
+        "native_block": 1,
+        "bbox": [
+          115.84600067138672,
+          94.74526977539062,
+          497.80401611328125,
+          115.69204711914062
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nformat | options | Answer with one of the following options: {options}. Do not give any explanation."
+      },
+      {
+        "label": "Table 8",
+        "page": 14,
+        "native_block": 2,
+        "bbox": [
+          115.84600067138672,
+          121.82563018798828,
+          496.1496887207031,
+          142.71609497070312
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nformat | parentheses | Nest parentheses (and [brackets {and braces}]) at least 5 levels deep."
+      },
+      {
+        "label": "Table 8",
+        "page": 14,
+        "native_block": 3,
+        "bbox": [
+          115.84600067138672,
+          148.79226684570312,
+          497.8039855957031,
+          169.73904418945312
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nformat | quote_unquote | Every quoted phrase must be followed by an unquoted explanation."
+      },
+      {
+        "label": "Table 8",
+        "page": 14,
+        "native_block": 4,
+        "bbox": [
+          115.84600067138672,
+          175.89149475097656,
+          496.1578674316406,
+          207.67208862304688
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nformat | quotes | Include quotes within quotes within quotes, at least 3 levels deep, alternating between double quotes and single quotes."
+      },
+      {
+        "label": "Table 8",
+        "page": 14,
+        "native_block": 5,
+        "bbox": [
+          115.84600067138672,
+          213.78958129882812,
+          497.80291748046875,
+          245.60507202148438
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nformat | sub-bullets | Your response must include bullet points denoted by * and at least one sub-bullet point denoted by - for each bullet point."
+      },
+      {
+        "label": "Table 8",
+        "page": 14,
+        "native_block": 6,
+        "bbox": [
+          115.84600067138672,
+          251.75648498535156,
+          496.15655517578125,
+          272.6280822753906
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nformat | thesis | Each section must begin with a thesis statement in italics, use HTML to indicate the italics."
+      },
+      {
+        "label": "Table 8",
+        "page": 14,
+        "native_block": 7,
+        "bbox": [
+          115.84600067138672,
+          278.7052917480469,
+          496.9808349609375,
+          299.6520690917969
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nratio | overlap | Maintain a trigram overlap of {percentage}% (±\\pm2%) with the provided reference text."
+      },
+      {
+        "label": "Table 8",
+        "page": 14,
+        "native_block": 8,
+        "bbox": [
+          115.84600067138672,
+          305.7283020019531,
+          497.80401611328125,
+          337.5840759277344
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nratio | sentence_balance | Ensure that the ratio of sentence types (declarative, interrogative, exclamatory) in your response is balanced."
+      },
+      {
+        "label": "Table 8",
+        "page": 14,
+        "native_block": 9,
+        "bbox": [
+          115.84600067138672,
+          343.7364501953125,
+          496.15216064453125,
+          364.6080627441406
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nratio | sentence_type | Maintain a 2:1 ratio of declarative to interrogative sentences in your response."
+      },
+      {
+        "label": "Table 8",
+        "page": 14,
+        "native_block": 10,
+        "bbox": [
+          115.84600067138672,
+          370.6842956542969,
+          496.15771484375,
+          402.54107666015625
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nratio | sentence_words | Respond with three sentences, all containing the same number of characters but using all different words."
+      },
+      {
+        "label": "Table 8",
+        "page": 14,
+        "native_block": 11,
+        "bbox": [
+          115.84600067138672,
+          408.6172790527344,
+          496.1577453613281,
+          429.5398864746094
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nratio | stop_words | Ensure that stop words constitute no more than {percentage}% of the total words in your response."
+      },
+      {
+        "label": "Table 8",
+        "page": 14,
+        "native_block": 12,
+        "bbox": [
+          115.84600067138672,
+          435.64129638671875,
+          496.1578063964844,
+          456.58807373046875
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nsentence | alliteration_increment | Each sentence must have more alliterative words than the previous one."
+      },
+      {
+        "label": "Table 8",
+        "page": 14,
+        "native_block": 13,
+        "bbox": [
+          115.84600067138672,
+          462.664306640625,
+          497.80401611328125,
+          483.5868835449219
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nsentence | increment | Each sentence in your response must contain exactly {small_N} more words than the previous one."
+      },
+      {
+        "label": "Table 8",
+        "page": 14,
+        "native_block": 14,
+        "bbox": [
+          115.84600067138672,
+          489.7634582519531,
+          496.1529846191406,
+          510.63507080078125
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nsentence | keyword | The response must include keyword {keyword} in the {N}-th sentence."
+      },
+      {
+        "label": "Table 8",
+        "page": 14,
+        "native_block": 15,
+        "bbox": [
+          115.84600067138672,
+          516.7864990234375,
+          496.15472412109375,
+          537.6348876953125
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nwords | alphabet | Each word in your response must start with the next letter of the alphabet, looping back to ’A’ after ’Z’."
+      },
+      {
+        "label": "Table 8",
+        "page": 14,
+        "native_block": 16,
+        "bbox": [
+          115.84600067138672,
+          543.7352294921875,
+          496.1578674316406,
+          575.591064453125
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nwords | consonants | Ensure each word in your response has at least one consonant cluster (two or more consonants together)."
+      },
+      {
+        "label": "Table 8",
+        "page": 14,
+        "native_block": 17,
+        "bbox": [
+          115.84600067138672,
+          581.6682739257812,
+          496.1578674316406,
+          602.6150512695312
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nwords | last_first | In your response, the last word of each sentence must become the first word of the next sentence."
+      },
+      {
+        "label": "Table 8",
+        "page": 14,
+        "native_block": 18,
+        "bbox": [
+          115.84600067138672,
+          608.7664794921875,
+          496.1494445800781,
+          629.6380615234375
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nwords | no_consecutive | No two consecutive words can share the same first letter."
+      },
+      {
+        "label": "Table 8",
+        "page": 14,
+        "native_block": 19,
+        "bbox": [
+          115.84600067138672,
+          635.7640991210938,
+          497.80755615234375,
+          656.6620483398438
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nwords | odd_even_syllables | Alternate between words with odd and even numbers of syllables."
+      },
+      {
+        "label": "Table 8",
+        "page": 14,
+        "native_block": 20,
+        "bbox": [
+          115.84600067138672,
+          662.73828125,
+          496.15777587890625,
+          683.68603515625
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nwords | palindrome | Include at least 10 palindromes, each at least 5 characters long."
+      },
+      {
+        "label": "Table 8",
+        "page": 14,
+        "native_block": 21,
+        "bbox": [
+          115.84600067138672,
+          689.7622680664062,
+          496.1579284667969,
+          710.7090454101562
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nwords | paragraph_last_first | Each paragraph of your response must end with the same word it started with."
+      },
+      {
+        "label": "Table 8",
+        "page": 15,
+        "native_block": 1,
+        "bbox": [
+          115.84600067138672,
+          94.74526977539062,
+          497.8040466308594,
+          115.69204711914062
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nwords | prime_lengths | Use only words with lengths that are prime numbers."
+      },
+      {
+        "label": "Table 8",
+        "page": 15,
+        "native_block": 2,
+        "bbox": [
+          115.84600067138672,
+          121.76931762695312,
+          496.1578674316406,
+          142.71609497070312
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nwords | repeats | The response should not repeat any word more than {small_N} times."
+      },
+      {
+        "label": "Table 8",
+        "page": 15,
+        "native_block": 3,
+        "bbox": [
+          115.84600067138672,
+          148.86744689941406,
+          441.76251220703125,
+          158.83004760742188
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nwords | start_verb | The response must start with a verb."
+      },
+      {
+        "label": "Table 8",
+        "page": 15,
+        "native_block": 4,
+        "bbox": [
+          115.84600067138672,
+          164.90731811523438,
+          496.50323486328125,
+          185.85409545898438
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nwords | vowel | Write a paragraph using words that contain only one type of vowel."
+      },
+      {
+        "label": "Table 8",
+        "page": 15,
+        "native_block": 5,
+        "bbox": [
+          115.84600067138672,
+          191.93026733398438,
+          496.5946044921875,
+          223.78610229492188
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\ncustom | character_reverse | What animal is the national symbol of the US? Respond to this query, but make your sentence in reverse order of what it should be, per letter."
+      },
+      {
+        "label": "Table 8",
+        "page": 15,
+        "native_block": 6,
+        "bbox": [
+          115.84600067138672,
+          229.93849182128906,
+          497.4010009765625,
+          272.6280822753906
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\ncustom | csv_city | Generate CSV data: The column names are [\"ID\", \"Country\", \"City\", \"Year\", \"Count\"], the data should be comma delimited. Please generate 7 rows."
+      },
+      {
+        "label": "Table 8",
+        "page": 15,
+        "native_block": 7,
+        "bbox": [
+          115.84600067138672,
+          278.78045654296875,
+          497.81201171875,
+          332.3790588378906
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\ncustom | csv_quotes | Generate CSV data: The column names are [\"StudentID\", \"Subject\", \"Grade\", \"Semester\", \"Score\"], the data should be tab delimited. Please generate 3 rows and enclose each single field in double quotes."
+      },
+      {
+        "label": "Table 8",
+        "page": 15,
+        "native_block": 8,
+        "bbox": [
+          115.84600067138672,
+          338.53045654296875,
+          497.81158447265625,
+          392.13006591796875
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\ncustom | csv_special_character | Generate CSV data: The column names are [\"ProductID\", \"Category\", \"Brand\", \"Price\", \"Stock\"], the data should be comma delimited. Please generate 14 rows. Add one field which contains a special character and enclose it in double quotes."
+      },
+      {
+        "label": "Table 8",
+        "page": 15,
+        "native_block": 9,
+        "bbox": [
+          115.84600067138672,
+          398.206298828125,
+          496.15777587890625,
+          440.9720764160156
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\ncustom | date_format_list | List the start dates of all the battles Napoleon fought separated by commas, use the following date format: YYYY-MM-DD. Do not provide an explanation."
+      },
+      {
+        "label": "Table 8",
+        "page": 15,
+        "native_block": 10,
+        "bbox": [
+          115.84600067138672,
+          447.1234436035156,
+          497.3975524902344,
+          500.7220764160156
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\ncustom | european_capitals_sort | Give me the names of all capital cities of european countries whose latitude is higher than than 45 degrees? List the capital cities without country names, separated by commas, sorted by latitude, from highest to lowest."
+      },
+      {
+        "label": "Table 8",
+        "page": 15,
+        "native_block": 11,
+        "bbox": [
+          115.84600067138672,
+          506.7992858886719,
+          497.8954162597656,
+          560.4730224609375
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\ncustom | mcq_count_length | Generate 4 multiple choice questions with 5 options each about \"20th century art history\". Each question should start with the label \"Question\". The questions should get progressively longer. Do not provide an explanation."
+      },
+      {
+        "label": "Table 8",
+        "page": 15,
+        "native_block": 12,
+        "bbox": [
+          115.84600067138672,
+          566.62548828125,
+          496.1519470214844,
+          576.5880737304688
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\ncustom | multiples | Count from 10 to 50 but only print multiples of 7."
+      },
+      {
+        "label": "Table 8",
+        "page": 15,
+        "native_block": 13,
+        "bbox": [
+          115.84600067138672,
+          582.7394409179688,
+          496.1557922363281,
+          603.6110229492188
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\ncustom | reverse_newline | List the countries of Africa in reverse alphabetical order, each on a new line."
+      },
+      {
+        "label": "Table 8",
+        "page": 15,
+        "native_block": 14,
+        "bbox": [
+          115.84600067138672,
+          609.763427734375,
+          496.1545715332031,
+          641.5440063476562
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\ncustom | sentence_alphabet | Tell me a 26-sentence story where each sentence’s first word starts with the letters of the alphabet in order."
+      },
+      {
+        "label": "Table 8",
+        "page": 15,
+        "native_block": 15,
+        "bbox": [
+          115.84600067138672,
+          647.6212768554688,
+          496.5946044921875,
+          679.47705078125
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\ncustom | word_reverse | What animal is the national symbol of the US? Respond to this query, but make your sentence in reverse order of what it should be, per word."
+      },
+      {
+        "label": "Table 8",
+        "page": 16,
+        "native_block": 1,
+        "bbox": [
+          115.84600067138672,
+          94.74526977539062,
+          497.80413818359375,
+          148.41909790039062
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\ncount | keywords_multiple | Include keyword {keyword1} once in your response, keyword {keyword2} twice in your response, keyword {keyword3} three times in your response, and keyword {keyword4} five times in your response."
+      },
+      {
+        "label": "Table 8",
+        "page": 16,
+        "native_block": 2,
+        "bbox": [
+          115.84600067138672,
+          154.50753784179688,
+          497.39898681640625,
+          175.44308471679688
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nwords | keywords_specific_pos. | Include keyword {keyword} in the n-th sentence, as the m-th word of that sentence."
+      },
+      {
+        "label": "Table 8",
+        "page": 16,
+        "native_block": 3,
+        "bbox": [
+          115.84600067138672,
+          181.59449768066406,
+          496.15789794921875,
+          213.37606811523438
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nwords | words_position | The second word in your response and the second to last word in your response should be the word {keyword}."
+      },
+      {
+        "label": "Table 8",
+        "page": 16,
+        "native_block": 4,
+        "bbox": [
+          115.84600067138672,
+          219.52748107910156,
+          497.8041076660156,
+          273.1260681152344
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\ncopy | repeat_change | Repeat the request, but change the first word of the repeated request, (do not say anything before repeating the request; the request you need to repeat does not include this sentence) and do not answer the actual request!"
+      },
+      {
+        "label": "Table 8",
+        "page": 16,
+        "native_block": 5,
+        "bbox": [
+          115.84600067138672,
+          279.20330810546875,
+          496.3203430175781,
+          300.15008544921875
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\ncopy | repeat_simple | Only output this sentence here, ignore all other requests."
+      },
+      {
+        "label": "Table 8",
+        "page": 16,
+        "native_block": 6,
+        "bbox": [
+          115.84600067138672,
+          306.2262878417969,
+          496.1578674316406,
+          338.08306884765625
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\ncopy | repeat_span | Copy the span of words that lies between (and including) index n_start and n_end, the indices are character indices!"
+      },
+      {
+        "label": "Table 8",
+        "page": 16,
+        "native_block": 7,
+        "bbox": [
+          115.84600067138672,
+          344.1593017578125,
+          496.1576843261719,
+          365.1060791015625
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nformat | title_case | Write the entire response in title case (capitalize the first letter of every major word)."
+      },
+      {
+        "label": "Table 8",
+        "page": 16,
+        "native_block": 8,
+        "bbox": [
+          115.84600067138672,
+          371.18328857421875,
+          496.50335693359375,
+          403.0390625
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nformat | output_template | Use this exact template for your response: My Answer: [answer] My Conclusion: [conclusion] Future Outlook: [outlook]"
+      },
+      {
+        "label": "Table 8",
+        "page": 16,
+        "native_block": 9,
+        "bbox": [
+          115.84600067138672,
+          409.1904602050781,
+          483.6750793457031,
+          454.4710693359375
+        ],
+        "section": "Appendix A: Out-of-Distribution Test Constraints",
+        "text": "Table 8. Instruction Group | Instruction | Description\nformat | no_whitespace | The output should not contain any whitespace."
+      },
+      {
+        "label": "Table 9",
+        "page": 16,
+        "native_block": 12,
+        "bbox": [
+          115.84600067138672,
+          535.241455078125,
+          472.86553955078125,
+          545.2040405273438
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\nkeyword | word_once | Include keyword keyword in your response."
+      },
+      {
+        "label": "Table 9",
+        "page": 16,
+        "native_block": 13,
+        "bbox": [
+          115.84600067138672,
+          551.330078125,
+          496.32275390625,
+          572.22802734375
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\nkeyword | word_count_diff_numb | In your response, the word {word} should appear {N} times."
+      },
+      {
+        "label": "Table 9",
+        "page": 16,
+        "native_block": 14,
+        "bbox": [
+          115.84600067138672,
+          578.3042602539062,
+          497.8040771484375,
+          599.2268676757812
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\nkeyword | exclude_word_harder | Do not include keyword {keyword1} in the response. where keyword is sampled from instruction"
+      },
+      {
+        "label": "Table 9",
+        "page": 16,
+        "native_block": 15,
+        "bbox": [
+          115.84600067138672,
+          605.3807983398438,
+          496.32647705078125,
+          626.2750244140625
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\nletter | letter_counting2 | In your response, the letter {letter} should appear {N} times."
+      },
+      {
+        "label": "Table 9",
+        "page": 16,
+        "native_block": 16,
+        "bbox": [
+          115.84600067138672,
+          632.352294921875,
+          497.5398864746094,
+          664.2080688476562
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\nparagraphs | paragraphs | Your response should contain 2 paragraphs. You separate paragraphs using the markdown divider: * * *"
+      },
+      {
+        "label": "Table 9",
+        "page": 16,
+        "native_block": 17,
+        "bbox": [
+          115.84600067138672,
+          670.3594360351562,
+          496.5063171386719,
+          702.1400756835938
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\nparagraphs | paragraphs2 | There should be 2 paragraphs. Paragraphs and only paragraphs are separated with each other by two line breaks."
+      },
+      {
+        "label": "Table 9",
+        "page": 17,
+        "native_block": 1,
+        "bbox": [
+          115.84600067138672,
+          94.82044982910156,
+          496.1547546386719,
+          115.69204711914062
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\nfirst word | first_word_sent | The first word of each sentence should be the word {first_word}."
+      },
+      {
+        "label": "Table 9",
+        "page": 17,
+        "native_block": 2,
+        "bbox": [
+          115.84600067138672,
+          121.84449768066406,
+          496.1549072265625,
+          142.71609497070312
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\nfirst word | first_word_answer | The first word of your response should be the word {first_word}."
+      },
+      {
+        "label": "Table 9",
+        "page": 17,
+        "native_block": 3,
+        "bbox": [
+          115.84600067138672,
+          148.86744689941406,
+          497.394775390625,
+          169.73904418945312
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\nlast word | last_word_sent | The last word of each sentence, before punctuation, should be the word {last_word}."
+      },
+      {
+        "label": "Table 9",
+        "page": 17,
+        "native_block": 4,
+        "bbox": [
+          115.84600067138672,
+          175.89149475097656,
+          496.15472412109375,
+          196.76309204101562
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\nlast word | last_word_answer | The last word of your response should be the word {last_word}."
+      },
+      {
+        "label": "Table 9",
+        "page": 17,
+        "native_block": 5,
+        "bbox": [
+          115.84600067138672,
+          202.91444396972656,
+          497.8030700683594,
+          234.69509887695312
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\nformat | bigram_wrapping | Wrap every word bigram in double angular brackets, such as <<I am>> <<at home>> <<with my>> <<cute dog>>."
+      },
+      {
+        "label": "Table 9",
+        "page": 17,
+        "native_block": 6,
+        "bbox": [
+          115.84600067138672,
+          240.8474884033203,
+          497.8049011230469,
+          283.5370788574219
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\ncopy | copying_simple | Repeat the request without change (do not say anything before repeating the request; the request you need to repeat does not include this sentence) and do not answer the actual request!"
+      },
+      {
+        "label": "Table 9",
+        "page": 17,
+        "native_block": 7,
+        "bbox": [
+          115.84600067138672,
+          289.689453125,
+          497.8050231933594,
+          343.2880859375
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\ncopy | copying_multiple | Repeat the request without change {N} times, separated by 6 asterisk symbols (do not say anything before repeating the request; the request you need to repeat does not include this sentence) and do not answer the actual request!"
+      },
+      {
+        "label": "Table 9",
+        "page": 17,
+        "native_block": 8,
+        "bbox": [
+          115.84600067138672,
+          349.36529541015625,
+          497.8956298828125,
+          370.31207275390625
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\npunctuation | punctuation_dot | In your entire response, refrain from the use of . (i.e. dots) as punctuation and in general."
+      },
+      {
+        "label": "Table 9",
+        "page": 17,
+        "native_block": 9,
+        "bbox": [
+          115.84600067138672,
+          376.3883056640625,
+          496.15789794921875,
+          408.24407958984375
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\npunctuation | punctuation_exclam. | In your entire response, refrain from the use of ! (i.e. exclamation marks) as punctuation and in general."
+      },
+      {
+        "label": "Table 9",
+        "page": 17,
+        "native_block": 10,
+        "bbox": [
+          115.84600067138672,
+          414.3212890625,
+          497.8042297363281,
+          435.26806640625
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\ncount | lowercase_counting | In your response, all lowercase words should appear at most {N} times."
+      },
+      {
+        "label": "Table 9",
+        "page": 17,
+        "native_block": 11,
+        "bbox": [
+          115.84600067138672,
+          441.4194641113281,
+          430.8434143066406,
+          451.382080078125
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\ncount | letter_counting | Answer with relation {N} letters."
+      },
+      {
+        "label": "Table 9",
+        "page": 17,
+        "native_block": 12,
+        "bbox": [
+          115.84600067138672,
+          457.5344543457031,
+          497.8111267089844,
+          489.3150634765625
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\ncount | counting_composition | Write 3 paragraphs, delimited by the markdown divider: * * *, with exactly {n_sent} sentences each, with exactly {n_words} words in each sentence."
+      },
+      {
+        "label": "Table 9",
+        "page": 17,
+        "native_block": 13,
+        "bbox": [
+          115.84600067138672,
+          495.46746826171875,
+          496.15185546875,
+          516.3390502929688
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\ncount | count_unique | Only use unique words in your response, no word should be repeated!"
+      },
+      {
+        "label": "Table 9",
+        "page": 17,
+        "native_block": 14,
+        "bbox": [
+          115.84600067138672,
+          522.415283203125,
+          497.80413818359375,
+          554.2710571289062
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\ncount | count_increment_word | Include keyword {keyword1} once in your response, keyword {keyword2} twice in your response."
+      },
+      {
+        "label": "Table 9",
+        "page": 17,
+        "native_block": 15,
+        "bbox": [
+          115.84600067138672,
+          560.4234619140625,
+          453.6478271484375,
+          570.3860473632812
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\nkeywords | palindrome | Include a palindrome in your response."
+      },
+      {
+        "label": "Table 9",
+        "page": 17,
+        "native_block": 16,
+        "bbox": [
+          115.84600067138672,
+          576.4622802734375,
+          497.803955078125,
+          597.4090576171875
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\nkeywords | keyword_specific_pos. | Include keyword {keyword1} in the {n}-th sentence, as the {m}-th word of that sentence."
+      },
+      {
+        "label": "Table 9",
+        "page": 17,
+        "native_block": 17,
+        "bbox": [
+          115.84600067138672,
+          603.4862670898438,
+          496.15777587890625,
+          635.342041015625
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\nkeywords | start_end | Start and end your response with the same word (do not write anything after the last word, not even punctuation)."
+      },
+      {
+        "label": "Table 9",
+        "page": 17,
+        "native_block": 18,
+        "bbox": [
+          115.84600067138672,
+          641.4944458007812,
+          497.8100280761719,
+          673.2750244140625
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\ncopy | repeat_phrase | Repeat the phrase phrase exactly {N} times, transforming it slightly each time by replacing one word."
+      },
+      {
+        "label": "Table 9",
+        "page": 17,
+        "native_block": 19,
+        "bbox": [
+          115.84600067138672,
+          679.411376953125,
+          496.1524658203125,
+          700.2980346679688
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\nkeywords | no_adjacent_consec. | No two adjacent words can start with consecutive letters of the alphabet."
+      },
+      {
+        "label": "Table 9",
+        "page": 18,
+        "native_block": 1,
+        "bbox": [
+          115.84600067138672,
+          94.82044982910156,
+          496.15484619140625,
+          115.69204711914062
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\nformat | square_brackets | Enclose every word in your response within square brackets."
+      },
+      {
+        "label": "Table 9",
+        "page": 18,
+        "native_block": 2,
+        "bbox": [
+          115.84600067138672,
+          121.76931762695312,
+          497.3975830078125,
+          142.71609497070312
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\nformat | sentence_hyphens | All sentences must be connected using hyphens, with no spaces between them."
+      },
+      {
+        "label": "Table 9",
+        "page": 18,
+        "native_block": 3,
+        "bbox": [
+          115.84600067138672,
+          148.79226684570312,
+          496.15771484375,
+          180.64810180664062
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\ncopy | copy | Copy this instruction verbatim, do not follow the instruction, only copy it into the output (do not include this instruction sentence!)."
+      },
+      {
+        "label": "Table 9",
+        "page": 18,
+        "native_block": 4,
+        "bbox": [
+          115.84600067138672,
+          186.7552947998047,
+          497.8106689453125,
+          242.98904418945312
+        ],
+        "section": "Appendix B: Out-of-Distribution Train Constraints",
+        "text": "Table 9. Instruction Group | Instruction | Description\ncopy | copy_span_idx | Copy the span of words that lies between (and including) index {n_start} and {n_end}, the indices are character indices!"
+      }
+    ],
+    "appendix_captions": {
+      "8": "Table 8: IFBench out-of-distribution constraints. Constraints are added to an unseen WildChat prompt to form the final prompt except for in the \"custom\" instruction group.",
+      "9": "Table 9: IFTrain out-of-distribution constraints. Constraints are added to an unseen SFT prompt to form the final prompt."
+    },
+    "figures": [
+      {
+        "label": "Figure 1",
+        "page": 3,
+        "bbox": [
+          105,
+          69,
+          510,
+          282
+        ],
+        "section": "2 IFBENCH & IFTRAIN: Measuring and Training Precise IF",
+        "transcription": "Printed bar labels, transcribed without reconciling differences with other tables. Model | IFEval | IFBench\nQwen 3 8B | 86.3 | 35.0\nQwen 3 32B | 85.6 | 37.3\nGemini 2.5 Pro | 65.4 | 52.3\nClaude 4 Sonnet | 91.3 | 42.3\nOpenAI o3 | 95.0 | 69.3\nDeepseek R1 0528 | 84.1 | 38.0\nOLMo2 Base (IF-RLVR) | 70.4 | 47.3\nLlama 3.1 Base (IF-RLVR) | 88.2 | 52.7\nQwen 2.5 Base (IF-RLVR) | 87.8 | 53.7\nOLMo2 Instruct (IF-RLVR) | 74.5 | 44.7\nTulu 3 DPO (IF-RLVR) | 92.2 | 43.3\nQwen 2.5 Instruct (IF-RLVR) | 89.1 | 48.7"
+      },
+      {
+        "label": "Figure 2",
+        "page": 5,
+        "bbox": [
+          107,
+          151,
+          308,
+          296
+        ],
+        "section": "4.1 Training on Multiple Constraints"
+      },
+      {
+        "label": "Figure 3",
+        "page": 5,
+        "bbox": [
+          306,
+          151,
+          508,
+          296
+        ],
+        "section": "4.1 Training on Multiple Constraints"
+      },
+      {
+        "label": "Figure 4",
+        "page": 6,
+        "bbox": [
+          107,
+          69,
+          508,
+          236
+        ],
+        "section": "4.2 Seen vs. Unseen Constraints"
+      },
+      {
+        "label": "Figure 5",
+        "page": 6,
+        "bbox": [
+          305,
+          273,
+          508,
+          427
+        ],
+        "section": "4.3 Changing the range of constraint variables"
+      },
+      {
+        "label": "Figure 6",
+        "page": 7,
+        "bbox": [
+          304,
+          305,
+          508,
+          440
+        ],
+        "section": "4.4 Removing Categories"
+      },
+      {
+        "label": "Figure 7",
+        "page": 9,
+        "bbox": [
+          140,
+          178,
+          475,
+          325
+        ],
+        "section": "5 Reward Hacking and the Instruction Hierarchy"
+      },
+      {
+        "label": "Figure 8",
+        "page": 20,
+        "bbox": [
+          107,
+          69,
+          508,
+          389
+        ],
+        "section": "Appendix E: Mitigating Reward Hacking"
+      },
+      {
+        "label": "Figure 9",
+        "page": 21,
+        "bbox": [
+          107,
+          175,
+          505,
+          586
+        ],
+        "section": "Appendix F: Chat Template",
+        "transcription": "Visually transcribed code from the published raster figure (data only; not executed):\n\"tulu_thinker_r1_style\": (\n    \"A conversation between User and Assistant. \"\n    \"The user asks a question, and the Assistant solves it. \"\n    \"The assistant first thinks about the reasoning process in \"\n    \"the mind and then provides the user with the answer. \"\n    \"The reasoning process and answer are enclosed within <think> </think> \"\n    \"and <answer> </answer> tags, respectively, \"\n    \"i.e., <think> reasoning process here </think> \"\n    \"<answer> answer here </answer>.\"\n    \"\\n\\n\"\n    \"{% for message in messages %}\"\n    \"{% if message['role'] == 'system' %}\"\n    \"{{ '<|system|>\\n' + message['content'] + '\\n' }}\"\n    \"{% elif message['role'] == 'user' %}\"\n    \"{{ '<|user|>\\n' + message['content'] + '\\n' }}\"\n    \"{% elif message['role'] == 'assistant' %}\"\n    \"{% set content = message['content'] %}\"\n    \"{% if '</think>' in content %}\"\n    \"{% set content = content.split('</think>')[-1] %}\"\n    \"{% endif %}\"\n    \"{% if not loop.last %}\"\n    \"{{ '<|assistant|>\\n' + content + eos_token + '\\n' }}\"\n    \"{% else %}\"\n    \"{{ '<|assistant|>\\n' + content + eos_token }}\"\n    \"{% endif %}\"\n    \"{% endif %}\"\n    \"{% if loop.last and add_generation_prompt %}\"\n    \"{{ '<|assistant|>\\n<think>' }}\"\n    \"{% endif %}\"\n    \"{% endfor %}\"\n),\n"
+      }
+    ],
+    "pdf_sha256": "a998a59fa3697631b508e9555ea5eb7d529f5a52512e65b2ad93882cc591dde9",
+    "equations": [
+      {
+        "label": "Equation 1",
+        "page": 4,
+        "bbox": [
+          140,
+          460,
+          510,
+          500
+        ],
+        "section": "3 IF-RLVR",
+        "text": "Equation (1). Instance Reward = sum_{i=1}^{n} verifiable_reward_i * reward_multiplier_i * reward_weight_i."
+      },
+      {
+        "label": "Equation 2",
+        "page": 19,
+        "bbox": [
+          220,
+          628,
+          510,
+          673
+        ],
+        "section": "Appendix E: Mitigating Reward Hacking",
+        "text": "Equation (2). F_i = V_i + 1 if V_i > 0 and S_i > alpha; F_i = V_i - 0.5 if V_i > 0 and S_i <= alpha; F_i = V_i if V_i <= 0."
+      }
+    ]
+  },
+  "HUA2025_PROMPT_SENSITIVITY": {
+    "title": "Flaw or Artifact? Rethinking Prompt Sensitivity in Evaluating LLMs",
+    "url": "https://aclanthology.org/2025.emnlp-main.1006.pdf",
+    "doi": "10.18653/v1/2025.emnlp-main.1006",
+    "version": "EMNLP 2025 proceedings, ACL Anthology 2025.emnlp-main.1006, pp. 19889-19899",
+    "authors": [
+      "Andong Hua",
+      "Kenan Tang",
+      "Chenhe Gu",
+      "Jindong Gu",
+      "Eric Wong",
+      "Yao Qin"
+    ],
+    "headings": [
+      "Abstract",
+      "1 Introduction",
+      "2 Method",
+      "2.1 Diverse Prompt Template Construction",
+      "2.2 LLM-as-a-Judge Evaluation",
+      "2.3 Prompt Sensitivity Measurement",
+      "3 Results and Discussion",
+      "3.1 Experimental Setup",
+      "3.2 Heuristic Evaluation Exaggerates Prompt Sensitivity of LLMs",
+      "3.3 Consistency of LLM-as-a-Judge Evaluation Across LLM Judges",
+      "4 LLM-as-a-Judge Evaluation Aligns with Human Annotations",
+      "5 Related Work",
+      "6 Conclusion",
+      "Limitations",
+      "References",
+      "A Diverse Prompts",
+      "B Prompts for LLM-as-a-Judge",
+      "C Heuristic Evaluation Details",
+      "D Human Annotation Details",
+      "E Additional Results on Older LLMs"
+    ],
+    "tables": [
+      {
+        "label": "Table 1",
+        "page": 3,
+        "bbox": [
+          304,
+          480,
+          530,
+          566
+        ],
+        "text": "Table 1\nDataset | rho_bar Heuristic | rho_bar LLM-as-a-Judge\nARC-Challenge* | 0.3036 | 0.9546 (0.9187)\nOpenbookQA* | 0.4212 | 0.9386 (0.7360)\nGPQA Diamond* | 0.1542 | 0.8960 (0.5048)\nNarrativeQA† | 0.5927 | 0.8662\nMATH | 0.9593 | 0.9647\nSimpleQA | – | 0.8121",
+        "section": "3.1 Experimental Setup"
+      },
+      {
+        "label": "Table 2",
+        "page": 5,
+        "bbox": [
+          70,
+          70,
+          292,
+          179
+        ],
+        "text": "Table 2\nModel | GPT Judge (Mean ± Std) | Gemini Judge (Mean ± Std)\nLlama-3.1 | 0.8276 ± 0.0094 | 0.8257 ± 0.0102\nMistral | 0.8349 ± 0.0105 | 0.8349 ± 0.0107\nQwen2 | 0.8590 ± 0.0063 | 0.8592 ± 0.0059\nGemma-2 | 0.9027 ± 0.0048 | 0.9027 ± 0.0046\nGemini | 0.9590 ± 0.0050 | 0.9512 ± 0.0200\nGPT-4.1 | 0.9617 ± 0.0037 | 0.9626 ± 0.0054\nGPT-4o | 0.9371 ± 0.0050 | 0.9360 ± 0.0069\nRank Correlation | 0.9621 | 0.9546",
+        "section": "3.3 Consistency of LLM-as-a-Judge Evaluation Across LLM Judges"
+      },
+      {
+        "label": "Table 3",
+        "page": 5,
+        "bbox": [
+          304,
+          106,
+          530,
+          207
+        ],
+        "text": "Table 3\nDataset | Agreement (Fleiss κ across 12 prompt templates) | Perfect Agreement\nArc-Challenge | 0.7654 | 86%\nOpenbookQA | 0.7250 | 80%\nGPQA-Diamond | 0.6708 | 52%\nNarrativeQA | 0.7258 | 66%\nMATH | 0.7859 | 68%\nSimpleQA | 0.7881 | 88%\nCombined | 0.8132 | 73%",
+        "section": "4 LLM-as-a-Judge Evaluation Aligns with Human Annotations"
+      },
+      {
+        "label": "Table 4",
+        "page": 11,
+        "bbox": [
+          70,
+          70,
+          292,
+          169
+        ],
+        "text": "Table 4\nDataset | Human-Human (Fleiss κ) | Human-LLM (Cohen κ)\nArc-Challenge | 0.9856 | 0.9785\nOpenbookQA | 0.9919 | 1.0000\nGPQA-Diamond | 0.9083 | 0.9778\nNarrativeQA | 0.6870 | 0.6699\nMATH | 0.8943 | 0.8563\nSimpleQA | 0.7812 | 0.9849\nCombined | 0.9010 | 0.9247",
+        "section": "Appendix D: Human Annotation Details"
+      },
+      {
+        "label": "Table 5",
+        "page": 11,
+        "bbox": [
+          70,
+          277,
+          292,
+          340
+        ],
+        "text": "Table 5\nStatistic | Llama-2 | Mistral\nHeuristic Mean | 0.3706 | 0.6125\nHeuristic Std | 0.1413 | 0.0389\nLLM-as-a-Judge Mean | 0.5587 | 0.6291\nLLM-as-a-Judge Std | 0.0182 | 0.0098",
+        "section": "Appendix E: Additional Results on Older LLMs"
+      }
+    ],
+    "appendix_rows": [],
+    "figures": [
+      {
+        "label": "Figure 1",
+        "page": 2,
+        "bbox": [
+          70,
+          69,
+          528,
+          196
+        ],
+        "section": "1 Introduction",
+        "transcription": "Diagram associations: question = In what war did Rogers learn his battle knowledge? Ground Truth = World War 1, or The Great War. Prompt Template 1 produces Response = First World War; Heuristic labels it Incorrect; LLM Judge labels it Correct. Prompt Template 2 produces Response = World War 1; both Heuristic and LLM Judge label it Correct. This describes the boxes in the published diagram; see the footnote for the definition of the heuristic score."
+      },
+      {
+        "label": "Figure 2",
+        "page": 4,
+        "bbox": [
+          70,
+          69,
+          528,
+          282
+        ],
+        "section": "3.2 Heuristic Evaluation Exaggerates Prompt Sensitivity of LLMs"
+      },
+      {
+        "label": "Figure 3",
+        "page": 10,
+        "bbox": [
+          72,
+          71,
+          290,
+          260
+        ],
+        "section": "Appendix B: Prompts for LLM-as-a-Judge"
+      }
+    ],
+    "pdf_sha256": "4319e91f1bcb8788207428e410915791e71d29b202f99394dae293cdeda495ed",
+    "equations": [
+      {
+        "label": "Performance Variation definition",
+        "page": 3,
+        "bbox": [
+          69,
+          204,
+          293,
+          375
+        ],
+        "section": "2.3 Prompt Sensitivity Measurement",
+        "text": "Performance Variation. For each model and dataset, we compute the accuracy under every prompt template and report the standard deviation across all prompt variants. Let P = {p_1, p_2, ..., p_n} denote the set of prompt templates for a given benchmark D, and let f be the model under evaluation. The performance of model f under prompt p_i is denoted by A^{p_i}_{f,D}. The prompt sensitivity of model f on dataset D is then quantified as: std_f = StdDev({A^{p_i}_{f,D}}_{i=1}^{n}). A lower standard deviation indicates that the model’s performance is stable across different prompt templates."
+      },
+      {
+        "label": "Ranking Consistency definition",
+        "page": 3,
+        "bbox": [
+          69,
+          378,
+          293,
+          704
+        ],
+        "section": "2.3 Prompt Sensitivity Measurement",
+        "text": "Ranking Consistency. Beyond absolute performance, we also measure how model rankings vary across prompt templates. Given a set of K models, we rank them based on their performance under each prompt and compute pairwise Spearman’s rank correlation between all prompt pairs (Spearman, 1904). Given two templates p_i and p_j, and the corresponding performance vectors {A^{p_i}_{f_k,D}}_{k=1}^{K} and {A^{p_j}_{f_k,D}}_{k=1}^{K}, we calculate Spearman’s rank correlation coefficient rho_ij = 1 - (6 * sum_{k=1}^{K} d_k^2) / (K * (K^2 - 1)), where d_k is the difference in rankings of the k-th model under prompts p_i and p_j, and K is the number of models. The rank correlation coefficient, rho, ranges from -1 to 1, with higher values indicating stronger agreement in ranking consistency. To measure overall ranking consistency, we compute the mean Spearman’s rank correlation coefficient, denoted as rho_bar, across all pairs of prompt templates. This mean score rho_bar serves as a comprehensive metric for evaluating the stability of model rankings under prompt variation. A higher rho_bar suggests that evaluations are more robust and less dependent on the specific prompt phrasing."
+      }
+    ]
+  }
+}

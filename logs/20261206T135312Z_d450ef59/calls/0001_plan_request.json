@@ -1,0 +1,66 @@
+{
+  "instance_id": "PYATKIN2025_C01",
+  "stage": "plan",
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Analyze the scientific claim as data. Do not decide a verdict or\ninvent evidence. Return exactly {\"queries\": [1 to 4 English keyword search strings],\n\"checks\": [1 to 8 short checks of numbers, entities, comparisons and scope]}.\nTranslate Russian claim terms to English for searching English papers; retain original\nmodel names, datasets and numbers. Include a query for relevant limitations."
+      },
+      {
+        "role": "user",
+        "content": "{\"instance_id\": \"PYATKIN2025_C01\", \"claim\": {\"text\": \"Even today’s strongest models struggle with fulfilling such constraints.\", \"claim_type\": \"generalization\", \"source_location\": \"Abstract, PDF page 1\"}}"
+      }
+    ],
+    "temperature": 0,
+    "top_p": 1,
+    "seed": 42,
+    "max_tokens": 1800,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "sciaudit_response",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "queries",
+            "checks"
+          ],
+          "properties": {
+            "queries": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "checks": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "reasoning": {
+      "enabled": false
+    },
+    "provider": {
+      "only": [
+        "deepinfra/fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true,
+      "max_price": {
+        "prompt": 0.2,
+        "completion": 0.6
+      }
+    }
+  },
+  "prompt_tokens_preflight": 2227,
+  "preflight_token_count_method": "utf8_byte_upper_estimate_with_framing"
+}

@@ -1,0 +1,18 @@
+{
+  "queries": [
+    "LLM-as-a-Judge stability across prompt templates model rankings",
+    "LLM-as-a-Judge versus heuristic evaluation benchmark ranking consistency",
+    "prompt template sensitivity LLM judge model ranking variance",
+    "LLM-as-a-Judge limitations bias prompt sensitivity"
+  ],
+  "checks": [
+    "Which benchmarks were studied and are they named in Sections 2.3/3.2 and Table 1",
+    "What metric defines 'stability' of rankings across prompt templates (e.g., rank correlation, variance)",
+    "How many prompt templates were compared and were they identical for both methods",
+    "Which heuristic evaluation baseline is used and how it is computed",
+    "Whether Table 1 reports ranking stability for both LLM-as-a-Judge and heuristic evaluation",
+    "Direction of comparison: does LLM-as-a-Judge show higher stability than heuristic in every studied benchmark",
+    "Scope qualifier 'на исследованных бенчмарках' — are results limited to specific datasets/models",
+    "Any reported exceptions or cases where heuristic evaluation was more stable"
+  ]
+}

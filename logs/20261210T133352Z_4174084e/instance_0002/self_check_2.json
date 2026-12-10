@@ -1,0 +1,64 @@
+{
+  "prediction": {
+    "instance_id": "HUA2025_C02",
+    "verdict": "warranted",
+    "confidence": 0.78,
+    "predicted_eids": [
+      "b0060",
+      "b0033",
+      "b0039"
+    ],
+    "issue_tags": [
+      "evidence_missing_or_incomplete"
+    ],
+    "rationale_short": "b0060 прямо утверждает: на ARC-Challenge метрики согласованности рейтингов и вариативности по 12 промптам близки к результатам по >100 промптам, и авторы трактуют это как репрезентативность — это и есть содержание claim. Контекст метрик подтверждён b0033 (rho_bar ARC) и b0039 (рост корреляции 0.30→0.92/0.95). Однако сами числа/таблица сравнения 12 vs >100 промптов в видимых блоках отсутствуют (видно 36 из 168), поэтому доказательная база неполна; claim сформулирован как авторское утверждение, что соответствует тексту."
+  },
+  "needs_more_evidence": true,
+  "search_queries": [
+    "ARC-Challenge 12 prompts versus over 100 prompts rank consistency variance comparison",
+    "prompt template scaling analysis rank correlation variance appendix",
+    "number of prompt templates sensitivity stability ARC-Challenge table",
+    "representativeness of 12 prompt templates additional prompts experiment"
+  ],
+  "check_notes": "Перепроверил b0060: формулировка claim (12 промптов близки к >100, свидетельство репрезентативности) дословно совпадает с текстом Limitations. b0033 и b0039 подтверждают используемые метрики (rho_bar, variance) на ARC-Challenge, но не сравнение 12 vs >100. Verdict warranted уместен, т.к. claim атрибутирует утверждение авторам и оно присутствует; числовая опора отсутствует в видимом подмножестве — отмечаю evidence_missing_or_incomplete. Оставляю warranted с чуть сниженной уверенностью.",
+  "changed": true,
+  "visible_bids": [
+    "b0005",
+    "b0006",
+    "b0007",
+    "b0018",
+    "b0019",
+    "b0020",
+    "b0023",
+    "b0024",
+    "b0025",
+    "b0026",
+    "b0027",
+    "b0033",
+    "b0034",
+    "b0035",
+    "b0038",
+    "b0039",
+    "b0040",
+    "b0041",
+    "b0042",
+    "b0043",
+    "b0044",
+    "b0045",
+    "b0046",
+    "b0047",
+    "b0052",
+    "b0053",
+    "b0054",
+    "b0055",
+    "b0059",
+    "b0060",
+    "b0061",
+    "b0096",
+    "b0097",
+    "b0098",
+    "b0167",
+    "b0168"
+  ],
+  "search_budget_exhausted": true
+}

@@ -1,0 +1,231 @@
+{
+  "recorded_utc": "2026-12-10T14:11:40.687942+00:00",
+  "source": "Current conversation, explicit user statements",
+  "confirmation_text": "все подтверждаю",
+  "timing_question_answer": "Время не замеряли",
+  "approval_scope": "All 24 correction proposals linked in the preceding assistant answer: twelve LLM and twelve agent responses. Recommended interpretations accepted; conditional alternatives not applied.",
+  "approver_id": "user_chat",
+  "identity_mapping": "Technical ID for the user who explicitly confirmed in this conversation; personal name and partner identity not asserted.",
+  "human_minutes": null,
+  "timing_status": "not_measured",
+  "independent_partner_review_confirmed": false,
+  "manual_annotation_created": false,
+  "final_gold_created": false,
+  "robustness_equivalence_approved": false,
+  "proposal_files": {
+    "llm_corrected_proposed.jsonl": {
+      "sha256": "7cf511a126340fc7c8f9dc3f30ec131d4bfa318963a7d2145410c5ad87d63234",
+      "accepted_records": 12
+    },
+    "agent_corrected_proposed.jsonl": {
+      "sha256": "f85e22e0b98f2aac3173f38befe4eef5d2edb81e2e3b6b193513282b0949465e",
+      "accepted_records": 12
+    }
+  },
+  "accepted_items": [
+    {
+      "instance_id": "PYATKIN2025_C01",
+      "method": "llm_corrected",
+      "accepted_verdict": "warranted",
+      "changes_from_raw": []
+    },
+    {
+      "instance_id": "PYATKIN2025_C02",
+      "method": "llm_corrected",
+      "accepted_verdict": "warranted",
+      "changes_from_raw": [
+        "supporting_eids: add ['b0024']; remove []",
+        "rationale: Добавить подпись Figure 1 для прослеживаемости условий сравнения. Смысл исходного объяснения сохраняется; оговорка о механизме overfitting вынесена в примечания."
+      ]
+    },
+    {
+      "instance_id": "PYATKIN2025_C03",
+      "method": "llm_corrected",
+      "accepted_verdict": "warranted",
+      "changes_from_raw": [
+        "supporting_eids: add ['b0098']; remove ['b0018', 'b0080']",
+        "rationale: Заменить вводные числа на сопоставимые строки Tables 2/3 и не смешивать их с Table 6. Объяснить warranted через исходный контекст precise IF; убрать логическое противоречие между «основной тезис подтверждён» и неограниченным обобщением на всю полезность ответа."
+      ]
+    },
+    {
+      "instance_id": "PYATKIN2025_C04",
+      "method": "llm_corrected",
+      "accepted_verdict": "warranted",
+      "changes_from_raw": [
+        "supporting_eids: add ['b0043']; remove []",
+        "rationale: Исправить впечатление, что evidence относится только к одной policy: подпись Figure 2 указывает TÜLU-DPO, Table 1 — qwen2.5. Уточнить, что оба benchmark — конкретные IFEval и IFBench; слово both не означает все возможные условия. Добавить сравнение 1→2 constraints в одном режиме."
+      ]
+    },
+    {
+      "instance_id": "PYATKIN2025_C05",
+      "method": "llm_corrected",
+      "accepted_verdict": "warranted",
+      "changes_from_raw": []
+    },
+    {
+      "instance_id": "PYATKIN2025_C06",
+      "method": "llm_corrected",
+      "accepted_verdict": "warranted",
+      "changes_from_raw": []
+    },
+    {
+      "instance_id": "HUA2025_C01",
+      "method": "llm_corrected",
+      "accepted_verdict": "warranted",
+      "changes_from_raw": []
+    },
+    {
+      "instance_id": "HUA2025_C02",
+      "method": "llm_corrected",
+      "accepted_verdict": "warranted",
+      "changes_from_raw": []
+    },
+    {
+      "instance_id": "HUA2025_C03",
+      "method": "llm_corrected",
+      "accepted_verdict": "warranted",
+      "changes_from_raw": [
+        "supporting_eids: add ['b0162', 'b0163']; remove []",
+        "rationale: Явно определить объект agreement: 12 templates, а не люди. Добавить Table 4 как контраст для исключения подмены метрики. Не менять число в claim и не переименовывать исходный claim молча; альтернативный contradicted требует решения участников о смысле."
+      ]
+    },
+    {
+      "instance_id": "HUA2025_C04",
+      "method": "llm_corrected",
+      "accepted_verdict": "warranted",
+      "changes_from_raw": [
+        "supporting_eids: add ['b0011']; remove []",
+        "rationale: Добавить сам пример Figure 1, а не только caption; пояснить механизм на двух эквивалентных ответах без лишнего смешения численных метрик. Это в основном усиление и уточнение, не доказанная ошибка вердикта."
+      ]
+    },
+    {
+      "instance_id": "HUA2025_C05",
+      "method": "llm_corrected",
+      "accepted_verdict": "warranted",
+      "changes_from_raw": [
+        "rationale: Исправить сопоставление разного числа моделей: заменить 0.95/0.94/0.90 на сопоставимые 0.9187/0.7360/0.5048. Сохранить warranted; объяснить, что «обычно» допускает MATH, а SimpleQA исключён из парного сравнения."
+      ]
+    },
+    {
+      "instance_id": "HUA2025_C06",
+      "method": "llm_corrected",
+      "accepted_verdict": "warranted",
+      "changes_from_raw": [
+        "supporting_eids: add ['b0011', 'b0012', 'b0034']; remove []",
+        "rationale: Добавить конкретный механизм Figure 1 и caption Table 1; численный пример std взять из уже процитированной Table 5. Наличие исключения MATH само по себе не делает осторожное «часто» необоснованным. Вердикт сохраняется."
+      ]
+    },
+    {
+      "instance_id": "PYATKIN2025_C01",
+      "method": "agent_corrected",
+      "accepted_verdict": "warranted",
+      "changes_from_raw": [
+        "supporting_eids: add ['b0023', 'b0024']; remove []",
+        "rationale: Добавить численные результаты Figure 1 и её подпись к преимущественно авторским выводам из Abstract/Introduction/Conclusion. Это усиление доказательств, а не установленная неверность старых ссылок."
+      ]
+    },
+    {
+      "instance_id": "PYATKIN2025_C02",
+      "method": "agent_corrected",
+      "accepted_verdict": "warranted",
+      "changes_from_raw": [
+        "supporting_eids: add ['b0023', 'b0024', 'b0027']; remove []",
+        "rationale: Добавить сами данные Figure 1 и описание новых ограничений; исходный ответ ссылался в тексте на b0024, не включив его в predicted_eids. Подпись b0024 не заменяет численные данные b0023."
+      ]
+    },
+    {
+      "instance_id": "PYATKIN2025_C03",
+      "method": "agent_corrected",
+      "accepted_verdict": "warranted",
+      "changes_from_raw": [
+        "verdict: overclaimed -> warranted",
+        "supporting_eids: add ['b0014', 'b0064', 'b0065']; remove ['b0018', 'b0080']",
+        "rationale: Предложить overclaimed→warranted при чтении в исходном Abstract: речь идёт о precise/verifiable IF. Альтернативу overclaimed оставить на явное решение участников. Использовать сопоставимые строки Tables 2/3 вместо смешения вводных чисел и Table 6; сохранить предупреждение о снижении общего качества."
+      ]
+    },
+    {
+      "instance_id": "PYATKIN2025_C04",
+      "method": "agent_corrected",
+      "accepted_verdict": "warranted",
+      "changes_from_raw": [
+        "supporting_eids: add ['b0043']; remove []",
+        "rationale: Разнести максимумы 71.2→85.8 и 48.9→59.5 по режимам 1→6 и 1→3; привести согласованную пару 1→2. Уточнить различие policies Figure 2 и Table 1 и отсутствие требования монотонности в claim."
+      ]
+    },
+    {
+      "instance_id": "PYATKIN2025_C05",
+      "method": "agent_corrected",
+      "accepted_verdict": "warranted",
+      "changes_from_raw": []
+    },
+    {
+      "instance_id": "PYATKIN2025_C06",
+      "method": "agent_corrected",
+      "accepted_verdict": "warranted",
+      "changes_from_raw": [
+        "supporting_eids: add ['b0082', 'b0083']; remove []",
+        "rationale: Добавить конкретный пример Figure 7 к общему обсуждению и оценкам. Это усиление evidence, а не обязательная ошибка исходного набора."
+      ]
+    },
+    {
+      "instance_id": "HUA2025_C01",
+      "method": "agent_corrected",
+      "accepted_verdict": "warranted",
+      "changes_from_raw": []
+    },
+    {
+      "instance_id": "HUA2025_C02",
+      "method": "agent_corrected",
+      "accepted_verdict": "warranted",
+      "changes_from_raw": []
+    },
+    {
+      "instance_id": "HUA2025_C03",
+      "method": "agent_corrected",
+      "accepted_verdict": "warranted",
+      "changes_from_raw": [
+        "supporting_eids: add ['b0162', 'b0163']; remove []",
+        "rationale: Уточнить слишком расплывчатое «Fleiss κ для человеческих аннотаций»: в Table 3 согласие считается между prompts. Добавить Human–Human 0.9010/Table 4 и оставить условную альтернативу contradicted на проверку участников."
+      ]
+    },
+    {
+      "instance_id": "HUA2025_C04",
+      "method": "agent_corrected",
+      "accepted_verdict": "warranted",
+      "changes_from_raw": [
+        "supporting_eids: add ['b0011', 'b0012']; remove []",
+        "rationale: Добавить конкретный исходный пример Figure 1 к преимущественно общим выводам. Неполный retrieval сам по себе не означает, что уже найденного прямого примера недостаточно для осторожного claim."
+      ]
+    },
+    {
+      "instance_id": "HUA2025_C05",
+      "method": "agent_corrected",
+      "accepted_verdict": "warranted",
+      "changes_from_raw": [
+        "verdict: overclaimed -> warranted",
+        "supporting_eids: add ['b0026', 'b0033', 'b0034']; remove []",
+        "rationale: Предложить overclaimed→warranted: агент трактует «обычно» как требование преимущества без исключений. Добавить пропущенную Table 1 и её caption; проверить преимущество на четырёх сравнимых бенчмарках, близкий MATH и отсутствие эвристики SimpleQA. Для NarrativeQA брать значение из таблицы с явной оговоркой о расхождении с прозой."
+      ]
+    },
+    {
+      "instance_id": "HUA2025_C06",
+      "method": "agent_corrected",
+      "accepted_verdict": "warranted",
+      "changes_from_raw": [
+        "supporting_eids: add ['b0011', 'b0012', 'b0033', 'b0034', 'b0164']; remove []",
+        "rationale: Добавить Figure 1 и исходную численную Table 5, чтобы опираться не только на общие выводы и прозу. Не считать ограниченность retrieval или исключение MATH самостоятельным опровержением «часто». Вердикт сохраняется."
+      ]
+    }
+  ],
+  "protected_before_sha256": {
+    "data/submission/inputs.jsonl": "aed41585951304e683673e35d845b1cc11ec9a62640d599a04c3e9864255a8f2",
+    "data/submission/manual.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/submission/llm_raw.jsonl": "cc53f9e962a91837865c5c36ec6a56cea1e05b3d2638cb921779a2b4f745ed52",
+    "data/submission/agent_raw.jsonl": "3c5e8afd26bc8dbdd7436fcc8172ec8593920d1b71bd39917c13492f2367bf17",
+    "data/submission/reviews.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/submission/final_annotations.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/manual_snapshots/p25_before_models_20261206T135303Z.jsonl": "bbd8429cfed26c5f25d62e32c4d45554f3b562e9b8528f5434bcccb5dd9c80d6",
+    "data/robustness/manifest.jsonl": "e73e40f4853a14c0c124f81183a4dbfa5be7c3a2ffee6160d199ef70107e76c7",
+    "data/robustness/protocol.json": "ead4e1d90e77db25471ec6b4141b43cf609436eada9b5fa07b170d0db798ecc8"
+  }
+}

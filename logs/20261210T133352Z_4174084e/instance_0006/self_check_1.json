@@ -1,0 +1,49 @@
+{
+  "prediction": {
+    "instance_id": "HUA2025_C06",
+    "verdict": "warranted",
+    "confidence": 0.88,
+    "predicted_eids": [
+      "b0006",
+      "b0013",
+      "b0036",
+      "b0039",
+      "b0040",
+      "b0041",
+      "b0056",
+      "b0058"
+    ],
+    "issue_tags": [
+      "unsupported_generalization"
+    ],
+    "rationale_short": "Тезис подтверждён: b0006 и b0013 прямо утверждают, что эвристики (log-likelihood, rigid matching) завышают чувствительность; b0039 даёт числа (Gemma-2 std 0.28 vs 0.005; Spearman 0.30→0.92); b0056/b0058 повторяют вывод. Ограничение: b0040–b0041 показывают, что хорошо спроектированные эвристики (MATH) дают низкую чувствительность, поэтому «часто» верно, но не универсально. Покрытие частичное (21/168), ключевые разделы видны."
+  },
+  "needs_more_evidence": false,
+  "search_queries": [],
+  "check_notes": "Перепроверил ID: b0006 (абстракт, 'heuristic evaluation methods ... often overlook semantically correct responses'), b0013 ('heuristic evaluation methods often exaggerate the prompt sensitivity'), b0039 (числа Gemma-2 0.28 vs 0.005, Spearman 0.30→0.92), b0056/b0058 (вывод). b0036 — заголовок/начало фразы, поддерживает направление. b0040–b0041 — контрпример для обобщения (MATH, well-designed heuristics). Слово «часто» в тезисе согласуется с ограничением, поэтому verdict warranted, а не overclaimed; issue_tag unsupported_generalization оставлен как напоминание об ограниченной области. Убрал b0038 (только caption, без чисел) из цитат, чтобы не переоценивать. Покрытие 21/168 — явно ограничено, но ключевые разделы (Abstract, Intro, 3.2, Conclusion) присутствуют.",
+  "changed": true,
+  "visible_bids": [
+    "b0005",
+    "b0006",
+    "b0007",
+    "b0012",
+    "b0013",
+    "b0014",
+    "b0035",
+    "b0036",
+    "b0037",
+    "b0038",
+    "b0039",
+    "b0040",
+    "b0041",
+    "b0046",
+    "b0047",
+    "b0048",
+    "b0055",
+    "b0056",
+    "b0057",
+    "b0058",
+    "b0059"
+  ],
+  "search_budget_exhausted": false
+}

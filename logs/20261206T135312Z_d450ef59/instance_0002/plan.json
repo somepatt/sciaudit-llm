@@ -1,0 +1,17 @@
+{
+  "queries": [
+    "precise instruction following verifiable constraints overfitting generalization unseen constraints",
+    "instruction following benchmark models overfit output constraints generalization",
+    "IFBench precise instruction following unseen constraints evaluation",
+    "instruction following generalization limitations benchmark constraints"
+  ],
+  "checks": [
+    "Verify the claim scope: 'most models' — check how many models were evaluated and what fraction showed strong overfitting",
+    "Check the definition and size of the 'small set of verifiable constraints' used in the benchmarks",
+    "Confirm the term 'precise instruction following' matches the paper's terminology",
+    "Check whether 'unseen output constraints' refers to held-out constraint types and how they were constructed",
+    "Verify the comparison metric used to conclude models 'are not able to generalize well' (e.g., train vs. held-out performance gap)",
+    "Check whether the claim applies to all tested abilities or only specific constraint categories",
+    "Confirm the source location (Abstract, PDF page 1) contains this exact claim"
+  ]
+}

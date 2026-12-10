@@ -1,0 +1,875 @@
+{
+  "queries": [
+    "В объединённой человеческой проверке коэффициент согласия Fleiss’ κ составляет 0,8132.",
+    "Fleiss kappa 0.8132 human evaluation agreement",
+    "Fleiss' kappa inter-annotator agreement human evaluation LLM",
+    "Fleiss kappa combined human verification agreement",
+    "Fleiss kappa limitations interpretation agreement coefficient"
+  ],
+  "all_candidates": [
+    {
+      "bid": "b0053",
+      "score": 23.14941168,
+      "index": 52
+    },
+    {
+      "bid": "b0163",
+      "score": 18.84626378,
+      "index": 162
+    },
+    {
+      "bid": "b0162",
+      "score": 15.150705,
+      "index": 161
+    },
+    {
+      "bid": "b0054",
+      "score": 14.58845936,
+      "index": 53
+    },
+    {
+      "bid": "b0050",
+      "score": 14.11989571,
+      "index": 49
+    },
+    {
+      "bid": "b0066",
+      "score": 9.44076795,
+      "index": 65
+    },
+    {
+      "bid": "b0166",
+      "score": 9.36612251,
+      "index": 165
+    },
+    {
+      "bid": "b0059",
+      "score": 8.67727415,
+      "index": 58
+    },
+    {
+      "bid": "b0068",
+      "score": 8.40586234,
+      "index": 67
+    },
+    {
+      "bid": "b0161",
+      "score": 8.37132762,
+      "index": 160
+    },
+    {
+      "bid": "b0051",
+      "score": 7.58003569,
+      "index": 50
+    },
+    {
+      "bid": "b0160",
+      "score": 6.71486165,
+      "index": 159
+    },
+    {
+      "bid": "b0048",
+      "score": 6.62624327,
+      "index": 47
+    },
+    {
+      "bid": "b0043",
+      "score": 6.61255894,
+      "index": 42
+    },
+    {
+      "bid": "b0049",
+      "score": 6.0026238,
+      "index": 48
+    },
+    {
+      "bid": "b0047",
+      "score": 5.26952804,
+      "index": 46
+    },
+    {
+      "bid": "b0046",
+      "score": 5.13564139,
+      "index": 45
+    },
+    {
+      "bid": "b0052",
+      "score": 4.98421007,
+      "index": 51
+    },
+    {
+      "bid": "b0026",
+      "score": 4.54568583,
+      "index": 25
+    },
+    {
+      "bid": "b0015",
+      "score": 4.49990334,
+      "index": 14
+    },
+    {
+      "bid": "b0159",
+      "score": 4.49690102,
+      "index": 158
+    },
+    {
+      "bid": "b0081",
+      "score": 4.02006838,
+      "index": 80
+    },
+    {
+      "bid": "b0058",
+      "score": 4.00080069,
+      "index": 57
+    },
+    {
+      "bid": "b0060",
+      "score": 3.90307865,
+      "index": 59
+    },
+    {
+      "bid": "b0021",
+      "score": 3.79067545,
+      "index": 20
+    },
+    {
+      "bid": "b0077",
+      "score": 3.54442843,
+      "index": 76
+    },
+    {
+      "bid": "b0012",
+      "score": 3.46244412,
+      "index": 11
+    },
+    {
+      "bid": "b0044",
+      "score": 3.16995086,
+      "index": 43
+    },
+    {
+      "bid": "b0045",
+      "score": 3.12216965,
+      "index": 44
+    },
+    {
+      "bid": "b0013",
+      "score": 3.03798557,
+      "index": 12
+    },
+    {
+      "bid": "b0011",
+      "score": 2.63646252,
+      "index": 10
+    },
+    {
+      "bid": "b0020",
+      "score": 2.58929505,
+      "index": 19
+    },
+    {
+      "bid": "b0144",
+      "score": 2.53649372,
+      "index": 143
+    },
+    {
+      "bid": "b0154",
+      "score": 2.53628845,
+      "index": 153
+    },
+    {
+      "bid": "b0035",
+      "score": 2.34432189,
+      "index": 34
+    },
+    {
+      "bid": "b0006",
+      "score": 2.12603794,
+      "index": 5
+    },
+    {
+      "bid": "b0158",
+      "score": 2.12334345,
+      "index": 157
+    },
+    {
+      "bid": "b0036",
+      "score": 1.89589532,
+      "index": 35
+    },
+    {
+      "bid": "b0157",
+      "score": 1.85335374,
+      "index": 156
+    },
+    {
+      "bid": "b0042",
+      "score": 1.7829529,
+      "index": 41
+    },
+    {
+      "bid": "b0156",
+      "score": 1.74671064,
+      "index": 155
+    },
+    {
+      "bid": "b0038",
+      "score": 1.68590573,
+      "index": 37
+    },
+    {
+      "bid": "b0087",
+      "score": 1.65346558,
+      "index": 86
+    },
+    {
+      "bid": "b0040",
+      "score": 1.63343938,
+      "index": 39
+    },
+    {
+      "bid": "b0019",
+      "score": 1.62362549,
+      "index": 18
+    },
+    {
+      "bid": "b0017",
+      "score": 1.58981354,
+      "index": 16
+    },
+    {
+      "bid": "b0082",
+      "score": 1.44180325,
+      "index": 81
+    },
+    {
+      "bid": "b0041",
+      "score": 1.31900501,
+      "index": 40
+    },
+    {
+      "bid": "b0155",
+      "score": 1.31900501,
+      "index": 154
+    },
+    {
+      "bid": "b0022",
+      "score": 1.27818153,
+      "index": 21
+    },
+    {
+      "bid": "b0031",
+      "score": 1.16498068,
+      "index": 30
+    },
+    {
+      "bid": "b0037",
+      "score": 1.16498068,
+      "index": 36
+    },
+    {
+      "bid": "b0056",
+      "score": 1.13822376,
+      "index": 55
+    },
+    {
+      "bid": "b0010",
+      "score": 1.09342802,
+      "index": 9
+    },
+    {
+      "bid": "b0039",
+      "score": 1.09303565,
+      "index": 38
+    },
+    {
+      "bid": "b0137",
+      "score": 1.06869761,
+      "index": 136
+    },
+    {
+      "bid": "b0168",
+      "score": 0.91821017,
+      "index": 167
+    },
+    {
+      "bid": "b0025",
+      "score": 0.74219181,
+      "index": 24
+    },
+    {
+      "bid": "b0001",
+      "score": 0.0,
+      "index": 0
+    },
+    {
+      "bid": "b0002",
+      "score": 0.0,
+      "index": 1
+    },
+    {
+      "bid": "b0003",
+      "score": 0.0,
+      "index": 2
+    },
+    {
+      "bid": "b0004",
+      "score": 0.0,
+      "index": 3
+    },
+    {
+      "bid": "b0005",
+      "score": 0.0,
+      "index": 4
+    },
+    {
+      "bid": "b0007",
+      "score": 0.0,
+      "index": 6
+    },
+    {
+      "bid": "b0008",
+      "score": 0.0,
+      "index": 7
+    },
+    {
+      "bid": "b0009",
+      "score": 0.0,
+      "index": 8
+    },
+    {
+      "bid": "b0014",
+      "score": 0.0,
+      "index": 13
+    },
+    {
+      "bid": "b0016",
+      "score": 0.0,
+      "index": 15
+    },
+    {
+      "bid": "b0018",
+      "score": 0.0,
+      "index": 17
+    },
+    {
+      "bid": "b0023",
+      "score": 0.0,
+      "index": 22
+    },
+    {
+      "bid": "b0024",
+      "score": 0.0,
+      "index": 23
+    },
+    {
+      "bid": "b0027",
+      "score": 0.0,
+      "index": 26
+    },
+    {
+      "bid": "b0028",
+      "score": 0.0,
+      "index": 27
+    },
+    {
+      "bid": "b0029",
+      "score": 0.0,
+      "index": 28
+    },
+    {
+      "bid": "b0030",
+      "score": 0.0,
+      "index": 29
+    },
+    {
+      "bid": "b0032",
+      "score": 0.0,
+      "index": 31
+    },
+    {
+      "bid": "b0033",
+      "score": 0.0,
+      "index": 32
+    },
+    {
+      "bid": "b0034",
+      "score": 0.0,
+      "index": 33
+    },
+    {
+      "bid": "b0055",
+      "score": 0.0,
+      "index": 54
+    },
+    {
+      "bid": "b0057",
+      "score": 0.0,
+      "index": 56
+    },
+    {
+      "bid": "b0061",
+      "score": 0.0,
+      "index": 60
+    },
+    {
+      "bid": "b0062",
+      "score": 0.0,
+      "index": 61
+    },
+    {
+      "bid": "b0063",
+      "score": 0.0,
+      "index": 62
+    },
+    {
+      "bid": "b0064",
+      "score": 0.0,
+      "index": 63
+    },
+    {
+      "bid": "b0065",
+      "score": 0.0,
+      "index": 64
+    },
+    {
+      "bid": "b0067",
+      "score": 0.0,
+      "index": 66
+    },
+    {
+      "bid": "b0069",
+      "score": 0.0,
+      "index": 68
+    },
+    {
+      "bid": "b0070",
+      "score": 0.0,
+      "index": 69
+    },
+    {
+      "bid": "b0071",
+      "score": 0.0,
+      "index": 70
+    },
+    {
+      "bid": "b0072",
+      "score": 0.0,
+      "index": 71
+    },
+    {
+      "bid": "b0073",
+      "score": 0.0,
+      "index": 72
+    },
+    {
+      "bid": "b0074",
+      "score": 0.0,
+      "index": 73
+    },
+    {
+      "bid": "b0075",
+      "score": 0.0,
+      "index": 74
+    },
+    {
+      "bid": "b0076",
+      "score": 0.0,
+      "index": 75
+    },
+    {
+      "bid": "b0078",
+      "score": 0.0,
+      "index": 77
+    },
+    {
+      "bid": "b0079",
+      "score": 0.0,
+      "index": 78
+    },
+    {
+      "bid": "b0080",
+      "score": 0.0,
+      "index": 79
+    },
+    {
+      "bid": "b0083",
+      "score": 0.0,
+      "index": 82
+    },
+    {
+      "bid": "b0084",
+      "score": 0.0,
+      "index": 83
+    },
+    {
+      "bid": "b0085",
+      "score": 0.0,
+      "index": 84
+    },
+    {
+      "bid": "b0086",
+      "score": 0.0,
+      "index": 85
+    },
+    {
+      "bid": "b0088",
+      "score": 0.0,
+      "index": 87
+    },
+    {
+      "bid": "b0089",
+      "score": 0.0,
+      "index": 88
+    },
+    {
+      "bid": "b0090",
+      "score": 0.0,
+      "index": 89
+    },
+    {
+      "bid": "b0091",
+      "score": 0.0,
+      "index": 90
+    },
+    {
+      "bid": "b0092",
+      "score": 0.0,
+      "index": 91
+    },
+    {
+      "bid": "b0093",
+      "score": 0.0,
+      "index": 92
+    },
+    {
+      "bid": "b0094",
+      "score": 0.0,
+      "index": 93
+    },
+    {
+      "bid": "b0095",
+      "score": 0.0,
+      "index": 94
+    },
+    {
+      "bid": "b0096",
+      "score": 0.0,
+      "index": 95
+    },
+    {
+      "bid": "b0097",
+      "score": 0.0,
+      "index": 96
+    },
+    {
+      "bid": "b0098",
+      "score": 0.0,
+      "index": 97
+    },
+    {
+      "bid": "b0099",
+      "score": 0.0,
+      "index": 98
+    },
+    {
+      "bid": "b0100",
+      "score": 0.0,
+      "index": 99
+    },
+    {
+      "bid": "b0101",
+      "score": 0.0,
+      "index": 100
+    },
+    {
+      "bid": "b0102",
+      "score": 0.0,
+      "index": 101
+    },
+    {
+      "bid": "b0103",
+      "score": 0.0,
+      "index": 102
+    },
+    {
+      "bid": "b0104",
+      "score": 0.0,
+      "index": 103
+    },
+    {
+      "bid": "b0105",
+      "score": 0.0,
+      "index": 104
+    },
+    {
+      "bid": "b0106",
+      "score": 0.0,
+      "index": 105
+    },
+    {
+      "bid": "b0107",
+      "score": 0.0,
+      "index": 106
+    },
+    {
+      "bid": "b0108",
+      "score": 0.0,
+      "index": 107
+    },
+    {
+      "bid": "b0109",
+      "score": 0.0,
+      "index": 108
+    },
+    {
+      "bid": "b0110",
+      "score": 0.0,
+      "index": 109
+    },
+    {
+      "bid": "b0111",
+      "score": 0.0,
+      "index": 110
+    },
+    {
+      "bid": "b0112",
+      "score": 0.0,
+      "index": 111
+    },
+    {
+      "bid": "b0113",
+      "score": 0.0,
+      "index": 112
+    },
+    {
+      "bid": "b0114",
+      "score": 0.0,
+      "index": 113
+    },
+    {
+      "bid": "b0115",
+      "score": 0.0,
+      "index": 114
+    },
+    {
+      "bid": "b0116",
+      "score": 0.0,
+      "index": 115
+    },
+    {
+      "bid": "b0117",
+      "score": 0.0,
+      "index": 116
+    },
+    {
+      "bid": "b0118",
+      "score": 0.0,
+      "index": 117
+    },
+    {
+      "bid": "b0119",
+      "score": 0.0,
+      "index": 118
+    },
+    {
+      "bid": "b0120",
+      "score": 0.0,
+      "index": 119
+    },
+    {
+      "bid": "b0121",
+      "score": 0.0,
+      "index": 120
+    },
+    {
+      "bid": "b0122",
+      "score": 0.0,
+      "index": 121
+    },
+    {
+      "bid": "b0123",
+      "score": 0.0,
+      "index": 122
+    },
+    {
+      "bid": "b0124",
+      "score": 0.0,
+      "index": 123
+    },
+    {
+      "bid": "b0125",
+      "score": 0.0,
+      "index": 124
+    },
+    {
+      "bid": "b0126",
+      "score": 0.0,
+      "index": 125
+    },
+    {
+      "bid": "b0127",
+      "score": 0.0,
+      "index": 126
+    },
+    {
+      "bid": "b0128",
+      "score": 0.0,
+      "index": 127
+    },
+    {
+      "bid": "b0129",
+      "score": 0.0,
+      "index": 128
+    },
+    {
+      "bid": "b0130",
+      "score": 0.0,
+      "index": 129
+    },
+    {
+      "bid": "b0131",
+      "score": 0.0,
+      "index": 130
+    },
+    {
+      "bid": "b0132",
+      "score": 0.0,
+      "index": 131
+    },
+    {
+      "bid": "b0133",
+      "score": 0.0,
+      "index": 132
+    },
+    {
+      "bid": "b0134",
+      "score": 0.0,
+      "index": 133
+    },
+    {
+      "bid": "b0135",
+      "score": 0.0,
+      "index": 134
+    },
+    {
+      "bid": "b0136",
+      "score": 0.0,
+      "index": 135
+    },
+    {
+      "bid": "b0138",
+      "score": 0.0,
+      "index": 137
+    },
+    {
+      "bid": "b0139",
+      "score": 0.0,
+      "index": 138
+    },
+    {
+      "bid": "b0140",
+      "score": 0.0,
+      "index": 139
+    },
+    {
+      "bid": "b0141",
+      "score": 0.0,
+      "index": 140
+    },
+    {
+      "bid": "b0142",
+      "score": 0.0,
+      "index": 141
+    },
+    {
+      "bid": "b0143",
+      "score": 0.0,
+      "index": 142
+    },
+    {
+      "bid": "b0145",
+      "score": 0.0,
+      "index": 144
+    },
+    {
+      "bid": "b0146",
+      "score": 0.0,
+      "index": 145
+    },
+    {
+      "bid": "b0147",
+      "score": 0.0,
+      "index": 146
+    },
+    {
+      "bid": "b0148",
+      "score": 0.0,
+      "index": 147
+    },
+    {
+      "bid": "b0149",
+      "score": 0.0,
+      "index": 148
+    },
+    {
+      "bid": "b0150",
+      "score": 0.0,
+      "index": 149
+    },
+    {
+      "bid": "b0151",
+      "score": 0.0,
+      "index": 150
+    },
+    {
+      "bid": "b0152",
+      "score": 0.0,
+      "index": 151
+    },
+    {
+      "bid": "b0153",
+      "score": 0.0,
+      "index": 152
+    },
+    {
+      "bid": "b0164",
+      "score": 0.0,
+      "index": 163
+    },
+    {
+      "bid": "b0165",
+      "score": 0.0,
+      "index": 164
+    },
+    {
+      "bid": "b0167",
+      "score": 0.0,
+      "index": 166
+    }
+  ],
+  "visible_bids": [
+    "b0049",
+    "b0050",
+    "b0051",
+    "b0052",
+    "b0053",
+    "b0054",
+    "b0055",
+    "b0058",
+    "b0059",
+    "b0060",
+    "b0065",
+    "b0066",
+    "b0067",
+    "b0161",
+    "b0162",
+    "b0163",
+    "b0164",
+    "b0165",
+    "b0166",
+    "b0167"
+  ],
+  "total_blocks": 168,
+  "prompt_tokens": 11536
+}

@@ -1,0 +1,21 @@
+{
+  "prediction": {
+    "instance_id": "HUA2025_C05",
+    "verdict": "overclaimed",
+    "confidence": 0.72,
+    "predicted_eids": [
+      "b0039",
+      "b0040",
+      "b0041",
+      "b0038",
+      "b0058",
+      "b0060"
+    ],
+    "issue_tags": [
+      "unsupported_generalization",
+      "evidence_missing_or_incomplete"
+    ],
+    "rationale_short": "Данные подтверждают преимущество LLM-as-a-Judge по стабильности рейтингов на части бенчмарков (ARC-Challenge: 0.30→0.92; NarrativeQA: 0.40→0.87, b0039), но не «обычно на исследованных бенчмарках»: для MATH хорошо спроектированная эвристика даёт сопоставимо низкую чувствительность и высокую согласованность ранжирования (b0040, b0041), а SimpleQA оценивался только судьёй без сравнения (b0042). Также ограничение — лишь 12 шаблонов (b0060)."
+  },
+  "validation_error": null
+}

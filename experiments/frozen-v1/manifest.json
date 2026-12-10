@@ -1,0 +1,22 @@
+{
+  "purpose": "Immutable pipeline that generated the original research results; retained to run robustness with the exact same code after maintenance/style fixes.",
+  "source_runtime_sha256": {
+    "requirements.txt": "cb9e5058abe248be8579db704a1c9e30e655b30cb7d5dd093bebf97f44766591",
+    "run.py": "9d52e7b55f5469b361d9da2a49ba7e414668cb9147529076f453a0800d4267bf",
+    "schemas/claim_input.schema.json": "244255988e9b4d30bd6b5324d482292a8a2c08b3cfb6e9f34844f3f44b2f527f",
+    "schemas/paper.schema.json": "e656c76659e996e6f505f39b687610354a8c2f61a25322c55deaa318d84a96a1",
+    "schemas/prediction.schema.json": "9eee36003502beea2e587dff93c69f92828e406a44630a295f22d853cc2660c6",
+    "schemas/review.schema.json": "fcd1196c8f0a93cc703ba4ec332f28bad572d729f35fabeaa1c844a1ab4b2b1e",
+    "schemas/student_annotation.schema.json": "abd4518e489f838992489a7525dd0a845346b4af1413fab6c5dbd2fa7cb18d28",
+    "src/__init__.py": "4a16358e0df30040cf78b824cbc9683f4d320429d05a206a74727de0ac591389",
+    "src/agent.py": "e094d62667d60eccfe0752c1bde95c0b544a22ec03b3abdfeae5baf1662a8a31",
+    "src/baseline.py": "010cb9775600eaec39afdbd0ee1381e8712f6d9ed8048f1cd63d16303cd6b272",
+    "src/llm.py": "16e322c1c075d0fd9954152396a17cb8d6111738a33eefbeb7501168eaabd52a",
+    "src/metrics.py": "2ae9a26786709a3cea27909e1635814c0236530a45625f7a6c827b5d3cc3c163",
+    "src/paper_loader.py": "57f47948cce57ae6754e4caa2aba3ffcbbaa83355d7a97ed96dc1eb5bc17f62f",
+    "src/prompts.py": "5e16adab7277ff0abe16caed6b36264be69d4c6155bc1dc69fdac0d45e06c7aa",
+    "src/retrieval.py": "3c2c4d5a0a16d94ed0283a1459e36c5efd0dfa11ce904463abf909772cb931d8",
+    "src/validation.py": "6aac35c45d52f8cba0e5cfb391e272f9122b4f289df3f4c6c6294c18603dc875"
+  },
+  "source_commit": "74967b8"
+}

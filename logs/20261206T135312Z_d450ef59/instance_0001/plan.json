@@ -1,0 +1,18 @@
+{
+  "queries": [
+    "LLM instruction following constraint satisfaction benchmark",
+    "large language models struggle with constraints evaluation",
+    "constrained text generation LLM limitations",
+    "LLM instruction following limitations survey"
+  ],
+  "checks": [
+    "Scope: does 'such constraints' refer to a specific constraint type defined in the paper (e.g., length, format, content)?",
+    "Which models are evaluated and are they described as 'strongest' or state-of-the-art?",
+    "Are quantitative results reported (accuracy/failure rates) supporting 'struggle'?",
+    "Is the claim about all constraints or a specific subset?",
+    "Does the evidence come from the paper's own experiments or cited prior work?",
+    "Are benchmark datasets and model versions/numbers retained and consistent?",
+    "Is 'even today' time-scoped to the paper's publication date?",
+    "Are limitations or counterexamples (models succeeding) acknowledged?"
+  ]
+}

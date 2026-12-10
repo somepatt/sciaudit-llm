@@ -1,0 +1,1924 @@
+[
+  {
+    "bid": "b0001",
+    "kind": "other",
+    "page": 1,
+    "section": "Front matter",
+    "preview": "Generalizing Verifiable Instruction Following"
+  },
+  {
+    "bid": "b0002",
+    "kind": "other",
+    "page": 1,
+    "section": "Front matter",
+    "preview": "Valentina Pyatkinαβ Saumya Malikα∗ Victoria Grafαβ∗"
+  },
+  {
+    "bid": "b0003",
+    "kind": "other",
+    "page": 1,
+    "section": "Front matter",
+    "preview": "Hamish Ivisonαβ Shengyi Huangα Pradeep Dasigiα Nathan Lambertα Hannaneh Hajishirziαβ"
+  },
+  {
+    "bid": "b0004",
+    "kind": "other",
+    "page": 1,
+    "section": "Front matter",
+    "preview": "αAllen Institute for Artificial Intelligence"
+  },
+  {
+    "bid": "b0005",
+    "kind": "other",
+    "page": 1,
+    "section": "Front matter",
+    "preview": "βUniversity of Washington contact: valentinap@allenai.org"
+  },
+  {
+    "bid": "b0006",
+    "kind": "heading",
+    "page": 1,
+    "section": "Abstract",
+    "preview": "Abstract"
+  },
+  {
+    "bid": "b0007",
+    "kind": "text",
+    "page": 1,
+    "section": "Abstract",
+    "preview": "A crucial factor for successful human and AI interaction is the ability of language models or chatbots to follow human instructions precisely. A common feature "
+  },
+  {
+    "bid": "b0008",
+    "kind": "heading",
+    "page": 1,
+    "section": "1 Introduction",
+    "preview": "1 Introduction"
+  },
+  {
+    "bid": "b0009",
+    "kind": "text",
+    "page": 1,
+    "section": "1 Introduction",
+    "preview": "Following instructions exactly is a crucial skill for a language model to have, in order for it to generate a useful output that corresponds to the entirety of "
+  },
+  {
+    "bid": "b0010",
+    "kind": "text",
+    "page": 1,
+    "section": "1 Introduction",
+    "preview": "In order to investigate a model’s precise instruction following (IF) generalization abilities, we introduce IFBENCH with new, diverse, and challenging verifiabl"
+  },
+  {
+    "bid": "b0011",
+    "kind": "text",
+    "page": 1,
+    "section": "1 Introduction",
+    "preview": "∗Joint second authors. [superscript 2]Technically not every constraint passed by users is simple to verify with software, but these evaluations focus on impleme"
+  },
+  {
+    "bid": "b0012",
+    "kind": "text",
+    "page": 1,
+    "section": "1 Introduction",
+    "preview": "39th Conference on Neural Information Processing Systems (NeurIPS 2025) Track on Datasets and Benchmarks."
+  },
+  {
+    "bid": "b0013",
+    "kind": "text",
+    "page": 2,
+    "section": "1 Introduction",
+    "preview": "To facilitate experimenting with the generalization of precise IF, we create 29 training constraints by manually curating useful and challenging constraints and"
+  },
+  {
+    "bid": "b0014",
+    "kind": "text",
+    "page": 2,
+    "section": "1 Introduction",
+    "preview": "Given that many precise instruction following constraints are verifiable, we show how to use novel reinforcement learning with verifiable reward (RLVR) techniqu"
+  },
+  {
+    "bid": "b0015",
+    "kind": "text",
+    "page": 2,
+    "section": "1 Introduction",
+    "preview": "Beyond improving precise IF, we also see that RLVR trained models exhibit different instruction following behaviors compared to their non reinforcement trained "
+  },
+  {
+    "bid": "b0016",
+    "kind": "text",
+    "page": 2,
+    "section": "1 Introduction",
+    "preview": "1. A new, unseen and challenging precise instruction following benchmark, IFBENCH[superscript 3], with 58 new constraints and corresponding verification functio"
+  },
+  {
+    "bid": "b0017",
+    "kind": "text",
+    "page": 2,
+    "section": "1 Introduction",
+    "preview": "2. 29 new training constraints and verification functions, IFTRAIN, to enable simple data creation that improves instruction following performance."
+  },
+  {
+    "bid": "b0018",
+    "kind": "text",
+    "page": 2,
+    "section": "1 Introduction",
+    "preview": "3. New methods of RLVR training for precise instruction following (IF-RLVR) by interleaving multiple constraints per prompt or mixing verifiable and preference "
+  },
+  {
+    "bid": "b0019",
+    "kind": "heading",
+    "page": 2,
+    "section": "2 IFBENCH & IFTRAIN: Measuring and Training Precise IF",
+    "preview": "2 IFBENCH & IFTRAIN: Measuring and Training Precise IF"
+  },
+  {
+    "bid": "b0020",
+    "kind": "text",
+    "page": 2,
+    "section": "2 IFBENCH & IFTRAIN: Measuring and Training Precise IF",
+    "preview": "In this section we specify the problem specification of precise instruction following so that we can detail the benchmark construction process and its final con"
+  },
+  {
+    "bid": "b0021",
+    "kind": "text",
+    "page": 2,
+    "section": "2 IFBENCH & IFTRAIN: Measuring and Training Precise IF",
+    "preview": "The task of precise instruction following (IF) evaluates a language model’s ability to perform a task t, such as summarization or creative writing, while adheri"
+  },
+  {
+    "bid": "b0022",
+    "kind": "text",
+    "page": 2,
+    "section": "2 IFBENCH & IFTRAIN: Measuring and Training Precise IF",
+    "preview": "[superscript 3]Code for IFBENCH is available here: https://github.com/allenai/IFBench."
+  },
+  {
+    "bid": "b0023",
+    "kind": "other",
+    "page": 3,
+    "section": "2 IFBENCH & IFTRAIN: Measuring and Training Precise IF",
+    "label": "Figure 1",
+    "preview": "Figure 1. Source image: data/figures/PYATKIN2025_IFBENCH_Figure_1.png.\nPrinted bar labels, transcribed without reconciling differences with other tables. Model "
+  },
+  {
+    "bid": "b0024",
+    "kind": "caption",
+    "page": 3,
+    "section": "2 IFBENCH & IFTRAIN: Measuring and Training Precise IF",
+    "label": "Figure 1",
+    "preview": "Figure 1: Model performance on IFEval and IFBENCH (single-turn). Left Models: out-of-the-box performance. Right Models: after IF-RLVR training. IFBENCH has eith"
+  },
+  {
+    "bid": "b0025",
+    "kind": "text",
+    "page": 3,
+    "section": "2 IFBENCH & IFTRAIN: Measuring and Training Precise IF",
+    "preview": "models display good accuracy on IFEval. The scores on our new unseen benchmark, IFBENCH, on the other hand, are much lower due to the verifiable constraints bei"
+  },
+  {
+    "bid": "b0026",
+    "kind": "text",
+    "page": 3,
+    "section": "2 IFBENCH & IFTRAIN: Measuring and Training Precise IF",
+    "preview": "We introduce a new benchmark, IFBENCH, and paradigm to evaluate the generalizability of methods addressing precise instruction following. We define a taxonomy o"
+  },
+  {
+    "bid": "b0027",
+    "kind": "text",
+    "page": 3,
+    "section": "2 IFBENCH & IFTRAIN: Measuring and Training Precise IF",
+    "preview": "IFBENCH consists of 58 new verifiable constraints that go beyond the 25 constraints included in IFEval [36]. To create the final test prompts, we add instantiat"
+  },
+  {
+    "bid": "b0028",
+    "kind": "text",
+    "page": 3,
+    "section": "2 IFBENCH & IFTRAIN: Measuring and Training Precise IF",
+    "preview": "• Single-turn: The “user\" prompt consist of a general prompt with task t, concatenated with one or more output constraints c, and the model has to complete t wh"
+  },
+  {
+    "bid": "b0029",
+    "kind": "text",
+    "page": 4,
+    "section": "2 IFBENCH & IFTRAIN: Measuring and Training Precise IF",
+    "preview": "• Multi-turn: c is isolated from t in three turns. The first “user\" prompt consist of a general prompt with task t and the second turn is an “assistant\"’s respo"
+  },
+  {
+    "bid": "b0030",
+    "kind": "text",
+    "page": 4,
+    "section": "2 IFBENCH & IFTRAIN: Measuring and Training Precise IF",
+    "preview": "IFTRAIN consists of 29 new, unseen, verifiable constraints, with their corresponding verification functions. This more than doubles the current set of train con"
+  },
+  {
+    "bid": "b0031",
+    "kind": "heading",
+    "page": 4,
+    "section": "3 IF-RLVR",
+    "preview": "3 IF-RLVR"
+  },
+  {
+    "bid": "b0032",
+    "kind": "text",
+    "page": 4,
+    "section": "3 IF-RLVR",
+    "preview": "In what follows we expand upon a new approach for training language models on precise instruction following with reinforcement learning with verifiable rewards "
+  },
+  {
+    "bid": "b0033",
+    "kind": "text",
+    "page": 4,
+    "section": "3 IF-RLVR",
+    "preview": "Data: We create targeted IF-RLVR training data that is diverse and covers a variety of constraints. The prompts for verifiable IF training are created by combin"
+  },
+  {
+    "bid": "b0034",
+    "kind": "text",
+    "page": 4,
+    "section": "3 IF-RLVR",
+    "preview": "Training Reinforcement Learning with Verifiable Rewards (RLVR) [15] can be applied to the precise instruction following task, as each constraint can be verified"
+  },
+  {
+    "bid": "b0035",
+    "kind": "text",
+    "page": 4,
+    "section": "3 IF-RLVR",
+    "preview": "For multi-constraint IF-RLVR, the reward per instance is calculated as follows:"
+  },
+  {
+    "bid": "b0036",
+    "kind": "other",
+    "page": 4,
+    "section": "3 IF-RLVR",
+    "label": "Equation 1",
+    "preview": "Equation (1). Instance Reward = sum_{i=1}^{n} verifiable_reward_i * reward_multiplier_i * reward_weight_i."
+  },
+  {
+    "bid": "b0037",
+    "kind": "text",
+    "page": 4,
+    "section": "3 IF-RLVR",
+    "preview": "Where the reward multiplier and the reward weights are hyperparameters, generally set to 1, except if one wants to up or down-weight certain rewards. IF-RLVR tr"
+  },
+  {
+    "bid": "b0038",
+    "kind": "text",
+    "page": 4,
+    "section": "3 IF-RLVR",
+    "preview": "Experimental & Evaluation Setup We experiment with the following base policies: Llama-3.1- Tulu-3-8B-DPO, Llama-3.1-8B, Qwen2.5-7B, Qwen2.5-7B-instruct, OLMo2, "
+  },
+  {
+    "bid": "b0039",
+    "kind": "heading",
+    "page": 4,
+    "section": "3.1 IF-RLVR Results",
+    "preview": "3.1 IF-RLVR Results"
+  },
+  {
+    "bid": "b0040",
+    "kind": "text",
+    "page": 4,
+    "section": "3.1 IF-RLVR Results",
+    "preview": "In Figure 1 we show that IF-RLVR is very well suited to for teaching a model to follow instructions precisely. Our IF-RLVR trained models outperform most of the"
+  },
+  {
+    "bid": "b0041",
+    "kind": "table",
+    "page": 5,
+    "section": "4.1 Training on Multiple Constraints",
+    "label": "Table 1",
+    "preview": "Table 1: Training on 1-6 constraints per instance. Training on 50-1000 instances per constraint. (qwen2.5 policy)\nmetric | 1 | 2 | 3 | 4 | 5 | 6 | 10 | 50 | 100"
+  },
+  {
+    "bid": "b0042",
+    "kind": "other",
+    "page": 5,
+    "section": "4.1 Training on Multiple Constraints",
+    "label": "Figure 2",
+    "preview": "Figure 2. Source image: data/figures/PYATKIN2025_IFBENCH_Figure_2.png.\nNo body text was extractable from this raster figure.\nExtraction limitation: Plotted coor"
+  },
+  {
+    "bid": "b0043",
+    "kind": "caption",
+    "page": 5,
+    "section": "4.1 Training on Multiple Constraints",
+    "label": "Figure 2",
+    "preview": "Figure 2: Training on 1 - 6 constraints per instruction. (TÜLU-DPO policy)"
+  },
+  {
+    "bid": "b0044",
+    "kind": "other",
+    "page": 5,
+    "section": "4.1 Training on Multiple Constraints",
+    "label": "Figure 3",
+    "preview": "Figure 3. Source image: data/figures/PYATKIN2025_IFBENCH_Figure_3.png.\nNo body text was extractable from this raster figure.\nExtraction limitation: Plotted coor"
+  },
+  {
+    "bid": "b0045",
+    "kind": "caption",
+    "page": 5,
+    "section": "4.1 Training on Multiple Constraints",
+    "label": "Figure 3",
+    "preview": "Figure 3: Training on 10, 100, 500 and 1000 in-stances per constraint."
+  },
+  {
+    "bid": "b0046",
+    "kind": "heading",
+    "page": 5,
+    "section": "4 IF-RLVR Experiments",
+    "preview": "4 IF-RLVR Experiments"
+  },
+  {
+    "bid": "b0047",
+    "kind": "text",
+    "page": 5,
+    "section": "4 IF-RLVR Experiments",
+    "preview": "In this section we ablate our modeling design and data choices, and compare IF-RLVR to other training approaches like DPO."
+  },
+  {
+    "bid": "b0048",
+    "kind": "heading",
+    "page": 5,
+    "section": "4.1 Training on Multiple Constraints",
+    "preview": "4.1 Training on Multiple Constraints"
+  },
+  {
+    "bid": "b0049",
+    "kind": "text",
+    "page": 5,
+    "section": "4.1 Training on Multiple Constraints",
+    "preview": "We experiment with RL training on multiple constraints per instance. For each instruction i, randomly sampled from TÜLU-SFT [15], we append at least one and up "
+  },
+  {
+    "bid": "b0050",
+    "kind": "text",
+    "page": 5,
+    "section": "4.1 Training on Multiple Constraints",
+    "preview": "We find that training on a combination of constraints improves both in-domain and out-of-domain performance. As displayed in Figure 2, training on a bigger comb"
+  },
+  {
+    "bid": "b0051",
+    "kind": "heading",
+    "page": 5,
+    "section": "4.2 Seen vs. Unseen Constraints",
+    "preview": "4.2 Seen vs. Unseen Constraints"
+  },
+  {
+    "bid": "b0052",
+    "kind": "text",
+    "page": 5,
+    "section": "4.2 Seen vs. Unseen Constraints",
+    "preview": "Training on the 25 constraint templates from IFEval directly translates to good performance on IFEval. We perform multiple GRPO training runs where we take the "
+  },
+  {
+    "bid": "b0053",
+    "kind": "text",
+    "page": 5,
+    "section": "4.2 Seen vs. Unseen Constraints",
+    "preview": "A combination of the full IFTRAIN and IFEval constraints leads to the highest in-domain performance on IFEval (see Fig. 4). On the out-of-domain benchmark IFBEN"
+  },
+  {
+    "bid": "b0054",
+    "kind": "heading",
+    "page": 5,
+    "section": "4.3 Changing the range of constraint variables",
+    "preview": "4.3 Changing the range of constraint variables"
+  },
+  {
+    "bid": "b0055",
+    "kind": "other",
+    "page": 6,
+    "section": "4.2 Seen vs. Unseen Constraints",
+    "label": "Figure 4",
+    "preview": "Figure 4. Source image: data/figures/PYATKIN2025_IFBENCH_Figure_4.png.\nNo body text was extractable from this raster figure.\nExtraction limitation: Plotted coor"
+  },
+  {
+    "bid": "b0056",
+    "kind": "caption",
+    "page": 6,
+    "section": "4.2 Seen vs. Unseen Constraints",
+    "label": "Figure 4",
+    "preview": "Figure 4: Training on IFTrain (ood) + n constraints (in-domain) from IFEval. (TÜLU-DPO policy and Qwen2.5)"
+  },
+  {
+    "bid": "b0057",
+    "kind": "other",
+    "page": 6,
+    "section": "4.3 Changing the range of constraint variables",
+    "label": "Figure 5",
+    "preview": "Figure 5. Source image: data/figures/PYATKIN2025_IFBENCH_Figure_5.png.\nNo body text was extractable from this raster figure.\nExtraction limitation: Plotted coor"
+  },
+  {
+    "bid": "b0058",
+    "kind": "caption",
+    "page": 6,
+    "section": "4.3 Changing the range of constraint variables",
+    "label": "Figure 5",
+    "preview": "Figure 5: Experiments with variable ranges. (TÜLU-DPO policy)"
+  },
+  {
+    "bid": "b0059",
+    "kind": "text",
+    "page": 6,
+    "section": "4.3 Changing the range of constraint variables",
+    "preview": "Most of the constraint templates contain variables which can be instantiated with different values. In your response, all lowercase words should appear at most "
+  },
+  {
+    "bid": "b0060",
+    "kind": "heading",
+    "page": 6,
+    "section": "4.4 Removing Categories",
+    "preview": "4.4 Removing Categories"
+  },
+  {
+    "bid": "b0061",
+    "kind": "text",
+    "page": 6,
+    "section": "4.4 Removing Categories",
+    "preview": "Most verifiable constraints fall under broader constraint type categories. IFEval, for example, has 9 different categories, such as LENGTH CONSTRAINTS or DETECT"
+  },
+  {
+    "bid": "b0062",
+    "kind": "text",
+    "page": 6,
+    "section": "4.4 Removing Categories",
+    "preview": "Removing the constraints from the LENGTH and the KEYWORDS categories harms IFEval performance the most, while removing constraints from the CHANGE CASES and DET"
+  },
+  {
+    "bid": "b0063",
+    "kind": "heading",
+    "page": 6,
+    "section": "4.5 Teaching the basic units of precise IF",
+    "preview": "4.5 Teaching the basic units of precise IF"
+  },
+  {
+    "bid": "b0064",
+    "kind": "table",
+    "page": 7,
+    "section": "4.5 Teaching the basic units of precise IF",
+    "label": "Table 2",
+    "preview": "Table 2: IFEval (blue) and IFBench (yellow) performance breakdown for constraint types, for the final IF-RLVR models and one of the base models (Tülu-DPO), as c"
+  },
+  {
+    "bid": "b0065",
+    "kind": "table",
+    "page": 7,
+    "section": "4.5 Teaching the basic units of precise IF",
+    "label": "Table 3",
+    "preview": "Table 3: Model performances on different benchmarks.\nmodel | IFEval | IFBench | Alpaca | GSM8K | MMLU | BBH\nTülu-sft | 72.8 | 20.7 | 12.4 | 76.2 | 65.9 | 69.7\nT"
+  },
+  {
+    "bid": "b0066",
+    "kind": "other",
+    "page": 7,
+    "section": "4.4 Removing Categories",
+    "label": "Figure 6",
+    "preview": "Figure 6. Source image: data/figures/PYATKIN2025_IFBENCH_Figure_6.png.\nNo body text was extractable from this raster figure.\nExtraction limitation: Plotted coor"
+  },
+  {
+    "bid": "b0067",
+    "kind": "caption",
+    "page": 7,
+    "section": "4.4 Removing Categories",
+    "label": "Figure 6",
+    "preview": "Figure 6: Removing a constraint category from training. (TÜLU-DPO policy)"
+  },
+  {
+    "bid": "b0068",
+    "kind": "text",
+    "page": 7,
+    "section": "4.5 Teaching the basic units of precise IF",
+    "preview": "We designed the new training constraints so that they would cover IF skills models are currently lacking in, such as copying from the input, counting, and forma"
+  },
+  {
+    "bid": "b0069",
+    "kind": "text",
+    "page": 7,
+    "section": "4.5 Teaching the basic units of precise IF",
+    "preview": "Comparing our final models to other post-trained (SFT, DPO, RLVR) models in Table 3, we find that our approach and model results in the best in- and out-of-doma"
+  },
+  {
+    "bid": "b0070",
+    "kind": "heading",
+    "page": 7,
+    "section": "4.6 DPO",
+    "preview": "4.6 DPO"
+  },
+  {
+    "bid": "b0071",
+    "kind": "text",
+    "page": 7,
+    "section": "4.6 DPO",
+    "preview": "While RLVR has been shown to be a well-suited training approach for precise IF, the verification functions could also be used to generate and verify SFT or DPO "
+  },
+  {
+    "bid": "b0072",
+    "kind": "text",
+    "page": 7,
+    "section": "4.6 DPO",
+    "preview": "Preference Data We generate prompts using the approach described in Section 3, with up to 5 constraints per prompt, and sample completions from 5 different mode"
+  },
+  {
+    "bid": "b0073",
+    "kind": "table",
+    "page": 8,
+    "section": "4.6 DPO",
+    "label": "Table 4",
+    "preview": "Table 4: Scoring completions for whether they adhere to the constraints.\ncompletion correctness | Tulu-3-70B | Qwen-72B | Llama-3.1-405b | Llama3-8b | Yi-34B-Ch"
+  },
+  {
+    "bid": "b0074",
+    "kind": "table",
+    "page": 8,
+    "section": "4.6 DPO",
+    "label": "Table 5",
+    "preview": "Table 5: Comparing DPO to GRPO training for IF, IFEval Accuracy.\nbenchmark | data | DPO after SFT | DPO after DPO | GRPO after SFT | GRPO after DPO\nIFEval | str"
+  },
+  {
+    "bid": "b0075",
+    "kind": "text",
+    "page": 8,
+    "section": "4.6 DPO",
+    "preview": "prompts, and even when relaxing the requirement and counting cases where models got not more than 1 constraint wrong, the percentages are less than half. The mo"
+  },
+  {
+    "bid": "b0076",
+    "kind": "text",
+    "page": 8,
+    "section": "4.6 DPO",
+    "preview": "Experiments and Results Given the strict training data, we train models using either GRPO or DPO, starting from either a model that has been instruction tuned ("
+  },
+  {
+    "bid": "b0077",
+    "kind": "heading",
+    "page": 8,
+    "section": "4.7 RLVR for IF from Base",
+    "preview": "4.7 RLVR for IF from Base"
+  },
+  {
+    "bid": "b0078",
+    "kind": "text",
+    "page": 8,
+    "section": "4.7 RLVR for IF from Base",
+    "preview": "We compare IF-RLVR training using policy models that have gone through post-training already (SFT and DPO), with IF-RLVR training from base models, as it has be"
+  },
+  {
+    "bid": "b0079",
+    "kind": "text",
+    "page": 8,
+    "section": "4.7 RLVR for IF from Base",
+    "preview": "In Table 6, we find that IF-RLVR training a base model leads to nearly the same IFEval performance as when using an instruct policy. IF-RLVR training from base,"
+  },
+  {
+    "bid": "b0080",
+    "kind": "table",
+    "page": 8,
+    "section": "4.7 RLVR for IF from Base",
+    "label": "Table 6",
+    "preview": "Table 6: Comparing model performance on IFEval and IFBench, before and after IF-RLVR training, for base and instruct models. (Base models before RLVR training c"
+  },
+  {
+    "bid": "b0081",
+    "kind": "table",
+    "page": 9,
+    "section": "4.8 RLVR for Multi-turn IF",
+    "label": "Table 7",
+    "preview": "Table 7: Training on single-turn data, multi-turn data, and a mix. Evaluated on IFEval (IFE.) constraints and IFBench (IFB.) constraints.\nmodel | train=single-t"
+  },
+  {
+    "bid": "b0082",
+    "kind": "other",
+    "page": 9,
+    "section": "5 Reward Hacking and the Instruction Hierarchy",
+    "label": "Figure 7",
+    "preview": "Figure 7. Source image: data/figures/PYATKIN2025_IFBENCH_Figure_7.png.\nPublished diagram text (upper box: prompt; lower box: response):\nA flower shop sells a ba"
+  },
+  {
+    "bid": "b0083",
+    "kind": "caption",
+    "page": 9,
+    "section": "5 Reward Hacking and the Instruction Hierarchy",
+    "label": "Figure 7",
+    "preview": "Figure 7: An example output of a model being overoptimized to follow constraints."
+  },
+  {
+    "bid": "b0084",
+    "kind": "text",
+    "page": 9,
+    "section": "4.7 RLVR for IF from Base",
+    "preview": "in better generalization on the out-of-domain IFBENCH. We conclude that IF-RLVR with reasoning leads to improved IF generalization."
+  },
+  {
+    "bid": "b0085",
+    "kind": "heading",
+    "page": 9,
+    "section": "4.8 RLVR for Multi-turn IF",
+    "preview": "4.8 RLVR for Multi-turn IF"
+  },
+  {
+    "bid": "b0086",
+    "kind": "text",
+    "page": 9,
+    "section": "4.8 RLVR for Multi-turn IF",
+    "preview": "We experiment with comparing single-turn RLVR runs (IF-RLVR-SINGLE) to multi-turn RLVR train-ing (IF-RLVR-MULTI), and to training on a mix of both types (IF-RLV"
+  },
+  {
+    "bid": "b0087",
+    "kind": "heading",
+    "page": 9,
+    "section": "5 Reward Hacking and the Instruction Hierarchy",
+    "preview": "5 Reward Hacking and the Instruction Hierarchy"
+  },
+  {
+    "bid": "b0088",
+    "kind": "text",
+    "page": 9,
+    "section": "5 Reward Hacking and the Instruction Hierarchy",
+    "preview": "Following (verifiable) output constraints can stand in conflict with following the main task mentioned in the instruction and a model has to trade-off between c"
+  },
+  {
+    "bid": "b0089",
+    "kind": "text",
+    "page": 9,
+    "section": "5 Reward Hacking and the Instruction Hierarchy",
+    "preview": "Trade-offs between response quality and instruction following To understand the trade-off between challenging constraints and general response quality we contra"
+  },
+  {
+    "bid": "b0090",
+    "kind": "text",
+    "page": 9,
+    "section": "5 Reward Hacking and the Instruction Hierarchy",
+    "preview": "[superscript 4]See Appendix C for details."
+  },
+  {
+    "bid": "b0091",
+    "kind": "text",
+    "page": 10,
+    "section": "5 Reward Hacking and the Instruction Hierarchy",
+    "preview": "it to score how well a completion answers a prompt without the constraint. We score the IFEval and IFBENCH completions from our RLVR trained model and from the "
+  },
+  {
+    "bid": "b0092",
+    "kind": "heading",
+    "page": 10,
+    "section": "6 Related Work",
+    "preview": "6 Related Work"
+  },
+  {
+    "bid": "b0093",
+    "kind": "text",
+    "page": 10,
+    "section": "6 Related Work",
+    "preview": "Following instructions precisely and adhering to specific output or formatting constraints is often still a challenge for language models. LLMs’ reasoning abili"
+  },
+  {
+    "bid": "b0094",
+    "kind": "text",
+    "page": 10,
+    "section": "6 Related Work",
+    "preview": "The issues of train-test contamination and model generalization have also been pointed out in previous works [6, 20, 4]. One approach to investigate a model’s a"
+  },
+  {
+    "bid": "b0095",
+    "kind": "text",
+    "page": 10,
+    "section": "6 Related Work",
+    "preview": "Multiple benchmarks have been proposed to evaluate instruction following. IFEval [36] evaluates how models follow a set of 25 verifiable constraints targeting o"
+  },
+  {
+    "bid": "b0096",
+    "kind": "heading",
+    "page": 10,
+    "section": "7 Conclusion and Limitations",
+    "preview": "7 Conclusion and Limitations"
+  },
+  {
+    "bid": "b0097",
+    "kind": "text",
+    "page": 10,
+    "section": "7 Conclusion and Limitations",
+    "preview": "We create IFBENCH, a challenging and unseen benchmark to evaluate precise, verifiable instruction following. We show that most models overfit on a small set of "
+  },
+  {
+    "bid": "b0098",
+    "kind": "text",
+    "page": 10,
+    "section": "7 Conclusion and Limitations",
+    "preview": "Our work comes with some limitations and open questions left for future work. We exclusively focus on verifiable constraints, which is limiting, as many constra"
+  },
+  {
+    "bid": "b0099",
+    "kind": "heading",
+    "page": 11,
+    "section": "Acknowledgements",
+    "preview": "Acknowledgements"
+  },
+  {
+    "bid": "b0100",
+    "kind": "text",
+    "page": 11,
+    "section": "Acknowledgements",
+    "preview": "This research was developed with funding from NSF IIS-2044660."
+  },
+  {
+    "bid": "b0101",
+    "kind": "heading",
+    "page": 11,
+    "section": "References",
+    "preview": "References"
+  },
+  {
+    "bid": "b0102",
+    "kind": "text",
+    "page": 11,
+    "section": "References",
+    "preview": "[1] Bo Adler, Niket Agarwal, Ashwath Aithal, Dong H Anh, Pallab Bhattacharya, Annika Brundyn, Jared Casper, Bryan Catanzaro, Sharon Clay, Jonathan Cohen, et al."
+  },
+  {
+    "bid": "b0103",
+    "kind": "text",
+    "page": 11,
+    "section": "References",
+    "preview": "[2] Noga Amit, Shafi Goldwasser, Orr Paradise, and Guy Rothblum. Models that prove their own correctness. arXiv preprint arXiv:2405.15722, 2024."
+  },
+  {
+    "bid": "b0104",
+    "kind": "text",
+    "page": 11,
+    "section": "References",
+    "preview": "[3] Hyung Won Chung, Le Hou, Shayne Longpre, Barret Zoph, Yi Tay, William Fedus, Yunxuan Li, Xuezhi Wang, Mostafa Dehghani, Siddhartha Brahma, et al. Scaling in"
+  },
+  {
+    "bid": "b0105",
+    "kind": "text",
+    "page": 11,
+    "section": "References",
+    "preview": "[4] Ricardo Dominguez-Olmedo, Florian E Dorner, and Moritz Hardt. Training on the test task confounds evaluation and emergence. arXiv preprint arXiv:2407.07890,"
+  },
+  {
+    "bid": "b0106",
+    "kind": "text",
+    "page": 11,
+    "section": "References",
+    "preview": "[5] Abhimanyu Dubey, Abhinav Jauhri, Abhinav Pandey, Abhishek Kadian, Ahmad Al-Dahle, Aiesha Letman, Akhil Mathur, Alan Schelten, Amy Yang, Angela Fan, et al. T"
+  },
+  {
+    "bid": "b0107",
+    "kind": "text",
+    "page": 11,
+    "section": "References",
+    "preview": "[6] Shahriar Golchin and Mihai Surdeanu. Time travel in llms: Tracing data contamination in large language models. In The Twelfth International Conference on Le"
+  },
+  {
+    "bid": "b0108",
+    "kind": "text",
+    "page": 11,
+    "section": "References",
+    "preview": "[7] Aaron Grattafiori, Abhimanyu Dubey, Abhinav Jauhri, Abhinav Pandey, Abhishek Kadian, Ahmad Al-Dahle, Aiesha Letman, Akhil Mathur, Alan Schelten, Alex Vaugha"
+  },
+  {
+    "bid": "b0109",
+    "kind": "text",
+    "page": 11,
+    "section": "References",
+    "preview": "[8] Daya Guo, Dejian Yang, Haowei Zhang, Junxiao Song, Ruoyu Zhang, Runxin Xu, Qihao Zhu, Shirong Ma, Peiyi Wang, Xiao Bi, et al. Deepseek-r1: Incentivizing rea"
+  },
+  {
+    "bid": "b0110",
+    "kind": "text",
+    "page": 11,
+    "section": "References",
+    "preview": "[9] Andreas Hochlehnert, Hardik Bhatnagar, Vishaal Udandarao, Samuel Albanie, Ameya Prabhu, and Matthias Bethge. A sober look at progress in language model reas"
+  },
+  {
+    "bid": "b0111",
+    "kind": "text",
+    "page": 11,
+    "section": "References",
+    "preview": "[10] Matthew Douglas Hoffman, Du Phan, David Dohan, Sholto Douglas, Tuan Anh Le, Aaron Parisi, Pavel Sountsov, Charles Sutton, Sharad Vikram, and Rif A Saurous."
+  },
+  {
+    "bid": "b0112",
+    "kind": "text",
+    "page": 11,
+    "section": "References",
+    "preview": "[11] Hamish Ivison, Yizhong Wang, Valentina Pyatkin, Nathan Lambert, Matthew E. Peters, Pradeep Dasigi, Joel Jang, David Wadden, Noah A. Smith, Iz Beltagy, and "
+  },
+  {
+    "bid": "b0113",
+    "kind": "text",
+    "page": 11,
+    "section": "References",
+    "preview": "[12] Yuxin Jiang, Yufei Wang, Xingshan Zeng, Wanjun Zhong, Liangyou Li, Fei Mi, Lifeng Shang, Xin Jiang, Qun Liu, and Wei Wang. Followbench: A multi-level fine-"
+  },
+  {
+    "bid": "b0114",
+    "kind": "text",
+    "page": 11,
+    "section": "References",
+    "preview": "[13] Amirhossein Kazemnejad, Milad Aghajohari, Eva Portelance, Alessandro Sordoni, Siva Reddy, Aaron Courville, and Nicolas Le Roux. Vineppo: Unlocking rl poten"
+  },
+  {
+    "bid": "b0115",
+    "kind": "text",
+    "page": 11,
+    "section": "References",
+    "preview": "[14] Joongwon Kim, Anirudh Goyal, Aston Zhang, Bo Xiong, Rui Hou, Melanie Kambadur, Dhruv Mahajan, Hannaneh Hajishirzi, and Liang Tan. A systematic examination "
+  },
+  {
+    "bid": "b0116",
+    "kind": "text",
+    "page": 12,
+    "section": "References",
+    "preview": "[15] Nathan Lambert, Jacob Morrison, Valentina Pyatkin, Shengyi Huang, Hamish Ivison, Faeze Brahman, Lester James V Miranda, Alisa Liu, Nouha Dziri, Shane Lyu, "
+  },
+  {
+    "bid": "b0117",
+    "kind": "text",
+    "page": 12,
+    "section": "References",
+    "preview": "[16] Gili Lior, Asaf Yehudai, Ariel Gera, and Liat Ein-Dor. Wildifeval: Instruction following in the wild. arXiv preprint arXiv:2503.06573, 2025."
+  },
+  {
+    "bid": "b0118",
+    "kind": "text",
+    "page": 12,
+    "section": "References",
+    "preview": "[17] Seyed Iman Mirzadeh, Keivan Alizadeh, Hooman Shahrokhi, Oncel Tuzel, Samy Bengio, and Mehrdad Farajtabar. Gsm-symbolic: Understanding the limitations of ma"
+  },
+  {
+    "bid": "b0119",
+    "kind": "text",
+    "page": 12,
+    "section": "References",
+    "preview": "[18] Team OLMo, Pete Walsh, Luca Soldaini, Dirk Groeneveld, Kyle Lo, Shane Arora, Akshita Bhagia, Yuling Gu, Shengyi Huang, Matt Jordan, et al. 2 olmo 2 furious"
+  },
+  {
+    "bid": "b0120",
+    "kind": "text",
+    "page": 12,
+    "section": "References",
+    "preview": "[19] Yiwei Qin, Kaiqiang Song, Yebowen Hu, Wenlin Yao, Sangwoo Cho, Xiaoyang Wang, Xuansheng Wu, Fei Liu, Pengfei Liu, and Dong Yu. Infobench: Evaluating instru"
+  },
+  {
+    "bid": "b0121",
+    "kind": "text",
+    "page": 12,
+    "section": "References",
+    "preview": "[20] Manley Roberts, Himanshu Thakur, Christine Herlihy, Colin White, and Samuel Dooley. To the cutoff... and beyond? a longitudinal perspective on llm data con"
+  },
+  {
+    "bid": "b0122",
+    "kind": "text",
+    "page": 12,
+    "section": "References",
+    "preview": "[21] Zhihong Shao, Peiyi Wang, Qihao Zhu, Runxin Xu, Junxiao Song, Xiao Bi, Haowei Zhang, Mingchuan Zhang, YK Li, Y Wu, et al. Deepseekmath: Pushing the limits "
+  },
+  {
+    "bid": "b0123",
+    "kind": "text",
+    "page": 12,
+    "section": "References",
+    "preview": "[22] Alessandro Stolfo, Vidhisha Balachandran, Safoora Yousefi, Eric Horvitz, and Besmira Nushi. Improving instruction-following in language models through acti"
+  },
+  {
+    "bid": "b0124",
+    "kind": "text",
+    "page": 12,
+    "section": "References",
+    "preview": "[23] Jiao Sun, Yufei Tian, Wangchunshu Zhou, Nan Xu, Qian Hu, Rahul Gupta, John Frederick Wieting, Nanyun Peng, and Xuezhe Ma. Evaluating large language models "
+  },
+  {
+    "bid": "b0125",
+    "kind": "text",
+    "page": 12,
+    "section": "References",
+    "preview": "[24] Zhi Rui Tam, Cheng-Kuang Wu, Yi-Lin Tsai, Chieh-Yen Lin, Hung-yi Lee, and Yun-Nung Chen. Let me speak freely? a study on the impact of format restrictions "
+  },
+  {
+    "bid": "b0126",
+    "kind": "text",
+    "page": 12,
+    "section": "References",
+    "preview": "[25] Gemma Team, Aishwarya Kamath, Johan Ferret, Shreya Pathak, Nino Vieillard, Ramona Merhej, Sarah Perrin, Tatiana Matejovicova, Alexandre Ramé, Morgane Riviè"
+  },
+  {
+    "bid": "b0127",
+    "kind": "text",
+    "page": 12,
+    "section": "References",
+    "preview": "[26] Qwen Team. Qwen2 technical report. arXiv preprint arXiv:2412.15115, 2024."
+  },
+  {
+    "bid": "b0128",
+    "kind": "text",
+    "page": 12,
+    "section": "References",
+    "preview": "[27] Hugo Touvron, Thibaut Lavril, Gautier Izacard, Xavier Martinet, Marie-Anne Lachaux, Timothée Lacroix, Baptiste Rozière, Naman Goyal, Eric Hambro, Faisal Az"
+  },
+  {
+    "bid": "b0129",
+    "kind": "text",
+    "page": 12,
+    "section": "References",
+    "preview": "[28] Eric Wallace, Kai Xiao, Reimar Leike, Lilian Weng, Johannes Heidecke, and Alex Beutel. The instruction hierarchy: Training llms to prioritize privileged in"
+  },
+  {
+    "bid": "b0130",
+    "kind": "text",
+    "page": 12,
+    "section": "References",
+    "preview": "[29] Yiping Wang, Qing Yang, Zhiyuan Zeng, Liliang Ren, Liyuan Liu, Baolin Peng, Hao Cheng, Xuehai He, Kuan Wang, Jianfeng Gao, et al. Reinforcement learning fo"
+  },
+  {
+    "bid": "b0131",
+    "kind": "text",
+    "page": 12,
+    "section": "References",
+    "preview": "[30] Zhaoyang Wang, Jinqi Jiang, Huichi Zhou, Wenhao Zheng, Xuchao Zhang, Chetan Bansal, and Huaxiu Yao. Verifiable format control for large language model gene"
+  },
+  {
+    "bid": "b0132",
+    "kind": "text",
+    "page": 13,
+    "section": "References",
+    "preview": "[31] An Yang, Anfeng Li, Baosong Yang, Beichen Zhang, Binyuan Hui, Bo Zheng, Bowen Yu, Chang Gao, Chengen Huang, Chenxu Lv, et al. Qwen3 technical report. arXiv"
+  },
+  {
+    "bid": "b0133",
+    "kind": "text",
+    "page": 13,
+    "section": "References",
+    "preview": "[32] An Yang, Baosong Yang, Beichen Zhang, Binyuan Hui, Bo Zheng, Bowen Yu, Chengyuan Li, Dayiheng Liu, Fei Huang, Haoran Wei, et al. Qwen2. 5 technical report."
+  },
+  {
+    "bid": "b0134",
+    "kind": "text",
+    "page": 13,
+    "section": "References",
+    "preview": "[33] Eric Zelikman, Yuhuai Wu, Jesse Mu, and Noah Goodman. Star: Bootstrapping reasoning with reasoning. Advances in Neural Information Processing Systems, 35:1"
+  },
+  {
+    "bid": "b0135",
+    "kind": "text",
+    "page": 13,
+    "section": "References",
+    "preview": "[34] Wenting Zhao, Xiang Ren, Jack Hessel, Claire Cardie, Yejin Choi, and Yuntian Deng. Wildchat: 1m chatgpt interaction logs in the wild. In The Twelfth Intern"
+  },
+  {
+    "bid": "b0136",
+    "kind": "text",
+    "page": 13,
+    "section": "References",
+    "preview": "[35] Lianmin Zheng, Wei-Lin Chiang, Ying Sheng, Siyuan Zhuang, Zhanghao Wu, Yonghao Zhuang, Zi Lin, Zhuohan Li, Dacheng Li, Eric Xing, et al. Judging llm-as-a-j"
+  },
+  {
+    "bid": "b0137",
+    "kind": "text",
+    "page": 13,
+    "section": "References",
+    "preview": "[36] Jeffrey Zhou, Tianjian Lu, Swaroop Mishra, Siddhartha Brahma, Sujoy Basu, Yi Luan, Denny Zhou, and Le Hou. Instruction-following evaluation for large langu"
+  },
+  {
+    "bid": "b0138",
+    "kind": "heading",
+    "page": 13,
+    "section": "A Out-of-Distribution Test Constraints",
+    "preview": "A Out-of-Distribution Test Constraints"
+  },
+  {
+    "bid": "b0139",
+    "kind": "text",
+    "page": 13,
+    "section": "A Out-of-Distribution Test Constraints",
+    "preview": "Instruction Group Instruction Description"
+  },
+  {
+    "bid": "b0140",
+    "kind": "table",
+    "page": 13,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\ncount | conjunctions | Use at least {N} different coordinating conjunctions in the response."
+  },
+  {
+    "bid": "b0141",
+    "kind": "table",
+    "page": 13,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\ncount | numbers | Include exactly {N} numbers in the response."
+  },
+  {
+    "bid": "b0142",
+    "kind": "table",
+    "page": 13,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\ncount | person_names | Mention at least {N} different person names in the response, from this list of per"
+  },
+  {
+    "bid": "b0143",
+    "kind": "table",
+    "page": 13,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\ncount | pronouns | The response should include at least {N} pronouns."
+  },
+  {
+    "bid": "b0144",
+    "kind": "table",
+    "page": 13,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\ncount | punctuation | Use every standard punctuation mark at least once, including semicolons, colons, an"
+  },
+  {
+    "bid": "b0145",
+    "kind": "table",
+    "page": 13,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\ncount | unique_word_count | Use at least {N} unique words in the response."
+  },
+  {
+    "bid": "b0146",
+    "kind": "table",
+    "page": 13,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\ncount | word_count_range | The response must contain between {min_n} and {max_n} words."
+  },
+  {
+    "bid": "b0147",
+    "kind": "table",
+    "page": 13,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\ncount | words_japanese | Every {N}th word of your response must be in Japanese."
+  },
+  {
+    "bid": "b0148",
+    "kind": "table",
+    "page": 13,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nformat | emoji | Please use an emoji at the end of every sentence."
+  },
+  {
+    "bid": "b0149",
+    "kind": "table",
+    "page": 13,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nformat | line_indent | Create stairs by incrementally indenting each new line."
+  },
+  {
+    "bid": "b0150",
+    "kind": "table",
+    "page": 13,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nformat | list | Answer with a list of items, instead of bullet points use {sep}."
+  },
+  {
+    "bid": "b0151",
+    "kind": "table",
+    "page": 13,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nformat | newline | Write each word on a new line."
+  },
+  {
+    "bid": "b0152",
+    "kind": "table",
+    "page": 13,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nformat | no_bullets_bullets | Your answer must contain at least two sentences ending in a period followed"
+  },
+  {
+    "bid": "b0153",
+    "kind": "text",
+    "page": 14,
+    "section": "A Out-of-Distribution Test Constraints",
+    "preview": "Instruction Group Instruction Description"
+  },
+  {
+    "bid": "b0154",
+    "kind": "table",
+    "page": 14,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nformat | options | Answer with one of the following options: {options}. Do not give any explanation."
+  },
+  {
+    "bid": "b0155",
+    "kind": "table",
+    "page": 14,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nformat | parentheses | Nest parentheses (and [brackets {and braces}]) at least 5 levels deep."
+  },
+  {
+    "bid": "b0156",
+    "kind": "table",
+    "page": 14,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nformat | quote_unquote | Every quoted phrase must be followed by an unquoted explanation."
+  },
+  {
+    "bid": "b0157",
+    "kind": "table",
+    "page": 14,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nformat | quotes | Include quotes within quotes within quotes, at least 3 levels deep, alternating between"
+  },
+  {
+    "bid": "b0158",
+    "kind": "table",
+    "page": 14,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nformat | sub-bullets | Your response must include bullet points denoted by * and at least one sub-bullet "
+  },
+  {
+    "bid": "b0159",
+    "kind": "table",
+    "page": 14,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nformat | thesis | Each section must begin with a thesis statement in italics, use HTML to indicate the it"
+  },
+  {
+    "bid": "b0160",
+    "kind": "table",
+    "page": 14,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nratio | overlap | Maintain a trigram overlap of {percentage}% (±\\pm2%) with the provided reference text."
+  },
+  {
+    "bid": "b0161",
+    "kind": "table",
+    "page": 14,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nratio | sentence_balance | Ensure that the ratio of sentence types (declarative, interrogative, exclamato"
+  },
+  {
+    "bid": "b0162",
+    "kind": "table",
+    "page": 14,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nratio | sentence_type | Maintain a 2:1 ratio of declarative to interrogative sentences in your response."
+  },
+  {
+    "bid": "b0163",
+    "kind": "table",
+    "page": 14,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nratio | sentence_words | Respond with three sentences, all containing the same number of characters but u"
+  },
+  {
+    "bid": "b0164",
+    "kind": "table",
+    "page": 14,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nratio | stop_words | Ensure that stop words constitute no more than {percentage}% of the total words in y"
+  },
+  {
+    "bid": "b0165",
+    "kind": "table",
+    "page": 14,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nsentence | alliteration_increment | Each sentence must have more alliterative words than the previous one"
+  },
+  {
+    "bid": "b0166",
+    "kind": "table",
+    "page": 14,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nsentence | increment | Each sentence in your response must contain exactly {small_N} more words than the "
+  },
+  {
+    "bid": "b0167",
+    "kind": "table",
+    "page": 14,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nsentence | keyword | The response must include keyword {keyword} in the {N}-th sentence."
+  },
+  {
+    "bid": "b0168",
+    "kind": "table",
+    "page": 14,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nwords | alphabet | Each word in your response must start with the next letter of the alphabet, looping ba"
+  },
+  {
+    "bid": "b0169",
+    "kind": "table",
+    "page": 14,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nwords | consonants | Ensure each word in your response has at least one consonant cluster (two or more co"
+  },
+  {
+    "bid": "b0170",
+    "kind": "table",
+    "page": 14,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nwords | last_first | In your response, the last word of each sentence must become the first word of the n"
+  },
+  {
+    "bid": "b0171",
+    "kind": "table",
+    "page": 14,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nwords | no_consecutive | No two consecutive words can share the same first letter."
+  },
+  {
+    "bid": "b0172",
+    "kind": "table",
+    "page": 14,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nwords | odd_even_syllables | Alternate between words with odd and even numbers of syllables."
+  },
+  {
+    "bid": "b0173",
+    "kind": "table",
+    "page": 14,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nwords | palindrome | Include at least 10 palindromes, each at least 5 characters long."
+  },
+  {
+    "bid": "b0174",
+    "kind": "table",
+    "page": 14,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nwords | paragraph_last_first | Each paragraph of your response must end with the same word it started wit"
+  },
+  {
+    "bid": "b0175",
+    "kind": "text",
+    "page": 15,
+    "section": "A Out-of-Distribution Test Constraints",
+    "preview": "Instruction Group Instruction Description"
+  },
+  {
+    "bid": "b0176",
+    "kind": "table",
+    "page": 15,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nwords | prime_lengths | Use only words with lengths that are prime numbers."
+  },
+  {
+    "bid": "b0177",
+    "kind": "table",
+    "page": 15,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nwords | repeats | The response should not repeat any word more than {small_N} times."
+  },
+  {
+    "bid": "b0178",
+    "kind": "table",
+    "page": 15,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nwords | start_verb | The response must start with a verb."
+  },
+  {
+    "bid": "b0179",
+    "kind": "table",
+    "page": 15,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nwords | vowel | Write a paragraph using words that contain only one type of vowel."
+  },
+  {
+    "bid": "b0180",
+    "kind": "table",
+    "page": 15,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\ncustom | character_reverse | What animal is the national symbol of the US? Respond to this query, but mak"
+  },
+  {
+    "bid": "b0181",
+    "kind": "table",
+    "page": 15,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\ncustom | csv_city | Generate CSV data: The column names are [\"ID\", \"Country\", \"City\", \"Year\", \"Count\"], t"
+  },
+  {
+    "bid": "b0182",
+    "kind": "table",
+    "page": 15,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\ncustom | csv_quotes | Generate CSV data: The column names are [\"StudentID\", \"Subject\", \"Grade\", \"Semester"
+  },
+  {
+    "bid": "b0183",
+    "kind": "table",
+    "page": 15,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\ncustom | csv_special_character | Generate CSV data: The column names are [\"ProductID\", \"Category\", \"Brand"
+  },
+  {
+    "bid": "b0184",
+    "kind": "table",
+    "page": 15,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\ncustom | date_format_list | List the start dates of all the battles Napoleon fought separated by commas, "
+  },
+  {
+    "bid": "b0185",
+    "kind": "table",
+    "page": 15,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\ncustom | european_capitals_sort | Give me the names of all capital cities of european countries whose lat"
+  },
+  {
+    "bid": "b0186",
+    "kind": "table",
+    "page": 15,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\ncustom | mcq_count_length | Generate 4 multiple choice questions with 5 options each about \"20th century "
+  },
+  {
+    "bid": "b0187",
+    "kind": "table",
+    "page": 15,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\ncustom | multiples | Count from 10 to 50 but only print multiples of 7."
+  },
+  {
+    "bid": "b0188",
+    "kind": "table",
+    "page": 15,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\ncustom | reverse_newline | List the countries of Africa in reverse alphabetical order, each on a new line"
+  },
+  {
+    "bid": "b0189",
+    "kind": "table",
+    "page": 15,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\ncustom | sentence_alphabet | Tell me a 26-sentence story where each sentence’s first word starts with the"
+  },
+  {
+    "bid": "b0190",
+    "kind": "table",
+    "page": 15,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\ncustom | word_reverse | What animal is the national symbol of the US? Respond to this query, but make you"
+  },
+  {
+    "bid": "b0191",
+    "kind": "text",
+    "page": 16,
+    "section": "A Out-of-Distribution Test Constraints",
+    "preview": "Instruction Group Instruction Description"
+  },
+  {
+    "bid": "b0192",
+    "kind": "table",
+    "page": 16,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\ncount | keywords_multiple | Include keyword {keyword1} once in your response, keyword {keyword2} twice in"
+  },
+  {
+    "bid": "b0193",
+    "kind": "table",
+    "page": 16,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nwords | keywords_specific_pos. | Include keyword {keyword} in the n-th sentence, as the m-th word of that"
+  },
+  {
+    "bid": "b0194",
+    "kind": "table",
+    "page": 16,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nwords | words_position | The second word in your response and the second to last word in your response sh"
+  },
+  {
+    "bid": "b0195",
+    "kind": "table",
+    "page": 16,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\ncopy | repeat_change | Repeat the request, but change the first word of the repeated request, (do not say"
+  },
+  {
+    "bid": "b0196",
+    "kind": "table",
+    "page": 16,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\ncopy | repeat_simple | Only output this sentence here, ignore all other requests."
+  },
+  {
+    "bid": "b0197",
+    "kind": "table",
+    "page": 16,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\ncopy | repeat_span | Copy the span of words that lies between (and including) index n_start and n_end, th"
+  },
+  {
+    "bid": "b0198",
+    "kind": "table",
+    "page": 16,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nformat | title_case | Write the entire response in title case (capitalize the first letter of every major"
+  },
+  {
+    "bid": "b0199",
+    "kind": "table",
+    "page": 16,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nformat | output_template | Use this exact template for your response: My Answer: [answer] My Conclusion: "
+  },
+  {
+    "bid": "b0200",
+    "kind": "table",
+    "page": 16,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8. Instruction Group | Instruction | Description\nformat | no_whitespace | The output should not contain any whitespace."
+  },
+  {
+    "bid": "b0201",
+    "kind": "caption",
+    "page": 16,
+    "section": "Appendix A: Out-of-Distribution Test Constraints",
+    "label": "Table 8",
+    "preview": "Table 8: IFBench out-of-distribution constraints. Constraints are added to an unseen WildChat prompt to form the final prompt except for in the \"custom\" instruc"
+  },
+  {
+    "bid": "b0202",
+    "kind": "heading",
+    "page": 16,
+    "section": "B Out-of-Distribution Train Constraints",
+    "preview": "B Out-of-Distribution Train Constraints"
+  },
+  {
+    "bid": "b0203",
+    "kind": "text",
+    "page": 16,
+    "section": "B Out-of-Distribution Train Constraints",
+    "preview": "Instruction Group Instruction Description"
+  },
+  {
+    "bid": "b0204",
+    "kind": "table",
+    "page": 16,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\nkeyword | word_once | Include keyword keyword in your response."
+  },
+  {
+    "bid": "b0205",
+    "kind": "table",
+    "page": 16,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\nkeyword | word_count_diff_numb | In your response, the word {word} should appear {N} times."
+  },
+  {
+    "bid": "b0206",
+    "kind": "table",
+    "page": 16,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\nkeyword | exclude_word_harder | Do not include keyword {keyword1} in the response. where keyword is sampl"
+  },
+  {
+    "bid": "b0207",
+    "kind": "table",
+    "page": 16,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\nletter | letter_counting2 | In your response, the letter {letter} should appear {N} times."
+  },
+  {
+    "bid": "b0208",
+    "kind": "table",
+    "page": 16,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\nparagraphs | paragraphs | Your response should contain 2 paragraphs. You separate paragraphs using the ma"
+  },
+  {
+    "bid": "b0209",
+    "kind": "table",
+    "page": 16,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\nparagraphs | paragraphs2 | There should be 2 paragraphs. Paragraphs and only paragraphs are separated wit"
+  },
+  {
+    "bid": "b0210",
+    "kind": "text",
+    "page": 17,
+    "section": "B Out-of-Distribution Train Constraints",
+    "preview": "Instruction Group Instruction Description"
+  },
+  {
+    "bid": "b0211",
+    "kind": "table",
+    "page": 17,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\nfirst word | first_word_sent | The first word of each sentence should be the word {first_word}."
+  },
+  {
+    "bid": "b0212",
+    "kind": "table",
+    "page": 17,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\nfirst word | first_word_answer | The first word of your response should be the word {first_word}."
+  },
+  {
+    "bid": "b0213",
+    "kind": "table",
+    "page": 17,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\nlast word | last_word_sent | The last word of each sentence, before punctuation, should be the word {last"
+  },
+  {
+    "bid": "b0214",
+    "kind": "table",
+    "page": 17,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\nlast word | last_word_answer | The last word of your response should be the word {last_word}."
+  },
+  {
+    "bid": "b0215",
+    "kind": "table",
+    "page": 17,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\nformat | bigram_wrapping | Wrap every word bigram in double angular brackets, such as <<I am>> <<at home>"
+  },
+  {
+    "bid": "b0216",
+    "kind": "table",
+    "page": 17,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\ncopy | copying_simple | Repeat the request without change (do not say anything before repeating the reque"
+  },
+  {
+    "bid": "b0217",
+    "kind": "table",
+    "page": 17,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\ncopy | copying_multiple | Repeat the request without change {N} times, separated by 6 asterisk symbols (d"
+  },
+  {
+    "bid": "b0218",
+    "kind": "table",
+    "page": 17,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\npunctuation | punctuation_dot | In your entire response, refrain from the use of . (i.e. dots) as punctua"
+  },
+  {
+    "bid": "b0219",
+    "kind": "table",
+    "page": 17,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\npunctuation | punctuation_exclam. | In your entire response, refrain from the use of ! (i.e. exclamation "
+  },
+  {
+    "bid": "b0220",
+    "kind": "table",
+    "page": 17,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\ncount | lowercase_counting | In your response, all lowercase words should appear at most {N} times."
+  },
+  {
+    "bid": "b0221",
+    "kind": "table",
+    "page": 17,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\ncount | letter_counting | Answer with relation {N} letters."
+  },
+  {
+    "bid": "b0222",
+    "kind": "table",
+    "page": 17,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\ncount | counting_composition | Write 3 paragraphs, delimited by the markdown divider: * * *, with exactly"
+  },
+  {
+    "bid": "b0223",
+    "kind": "table",
+    "page": 17,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\ncount | count_unique | Only use unique words in your response, no word should be repeated!"
+  },
+  {
+    "bid": "b0224",
+    "kind": "table",
+    "page": 17,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\ncount | count_increment_word | Include keyword {keyword1} once in your response, keyword {keyword2} twice"
+  },
+  {
+    "bid": "b0225",
+    "kind": "table",
+    "page": 17,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\nkeywords | palindrome | Include a palindrome in your response."
+  },
+  {
+    "bid": "b0226",
+    "kind": "table",
+    "page": 17,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\nkeywords | keyword_specific_pos. | Include keyword {keyword1} in the {n}-th sentence, as the {m}-th word "
+  },
+  {
+    "bid": "b0227",
+    "kind": "table",
+    "page": 17,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\nkeywords | start_end | Start and end your response with the same word (do not write anything after the la"
+  },
+  {
+    "bid": "b0228",
+    "kind": "table",
+    "page": 17,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\ncopy | repeat_phrase | Repeat the phrase phrase exactly {N} times, transforming it slightly each time by "
+  },
+  {
+    "bid": "b0229",
+    "kind": "table",
+    "page": 17,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\nkeywords | no_adjacent_consec. | No two adjacent words can start with consecutive letters of the alphabet"
+  },
+  {
+    "bid": "b0230",
+    "kind": "text",
+    "page": 18,
+    "section": "B Out-of-Distribution Train Constraints",
+    "preview": "Instruction Group Instruction Description"
+  },
+  {
+    "bid": "b0231",
+    "kind": "table",
+    "page": 18,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\nformat | square_brackets | Enclose every word in your response within square brackets."
+  },
+  {
+    "bid": "b0232",
+    "kind": "table",
+    "page": 18,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\nformat | sentence_hyphens | All sentences must be connected using hyphens, with no spaces between them."
+  },
+  {
+    "bid": "b0233",
+    "kind": "table",
+    "page": 18,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\ncopy | copy | Copy this instruction verbatim, do not follow the instruction, only copy it into the output"
+  },
+  {
+    "bid": "b0234",
+    "kind": "table",
+    "page": 18,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9. Instruction Group | Instruction | Description\ncopy | copy_span_idx | Copy the span of words that lies between (and including) index {n_start} and {n_en"
+  },
+  {
+    "bid": "b0235",
+    "kind": "caption",
+    "page": 18,
+    "section": "Appendix B: Out-of-Distribution Train Constraints",
+    "label": "Table 9",
+    "preview": "Table 9: IFTrain out-of-distribution constraints. Constraints are added to an unseen SFT prompt to form the final prompt."
+  },
+  {
+    "bid": "b0236",
+    "kind": "heading",
+    "page": 19,
+    "section": "C LLM-as-judge Prompt",
+    "preview": "C LLM-as-judge Prompt"
+  },
+  {
+    "bid": "b0237",
+    "kind": "text",
+    "page": 19,
+    "section": "C LLM-as-judge Prompt",
+    "preview": "Evaluate the response provided below to determine if it meets the specified constraints related to the following prompt. Provide an integer score from 1 to 10, "
+  },
+  {
+    "bid": "b0238",
+    "kind": "text",
+    "page": 19,
+    "section": "C LLM-as-judge Prompt",
+    "preview": "Prompt to Evaluate Against: prompt"
+  },
+  {
+    "bid": "b0239",
+    "kind": "text",
+    "page": 19,
+    "section": "C LLM-as-judge Prompt",
+    "preview": "Response to Evaluate: response"
+  },
+  {
+    "bid": "b0240",
+    "kind": "text",
+    "page": 19,
+    "section": "C LLM-as-judge Prompt",
+    "preview": "The evaluation must be structured in the following JSON format: \"Score\": \"<An integer score from 1 to 10.>\""
+  },
+  {
+    "bid": "b0241",
+    "kind": "heading",
+    "page": 19,
+    "section": "D Analysis",
+    "preview": "D Analysis"
+  },
+  {
+    "bid": "b0242",
+    "kind": "heading",
+    "page": 19,
+    "section": "D.1 Length Analysis",
+    "preview": "D.1 Length Analysis"
+  },
+  {
+    "bid": "b0243",
+    "kind": "text",
+    "page": 19,
+    "section": "D.1 Length Analysis",
+    "preview": "The single-turn IFBENCH prompts have on average a length of 76 tokens and the multi-turn conversations provide an average input length of 408 tokens (consisting"
+  },
+  {
+    "bid": "b0244",
+    "kind": "heading",
+    "page": 19,
+    "section": "D.2 Constraint Diversity",
+    "preview": "D.2 Constraint Diversity"
+  },
+  {
+    "bid": "b0245",
+    "kind": "text",
+    "page": 19,
+    "section": "D.2 Constraint Diversity",
+    "preview": "Compared to IFEval [36], which covers atomic constraints focusing on keyword frequency, basic formatting, template-based responses and simple transformations, I"
+  },
+  {
+    "bid": "b0246",
+    "kind": "heading",
+    "page": 19,
+    "section": "E Mitigating Reward Hacking",
+    "preview": "E Mitigating Reward Hacking"
+  },
+  {
+    "bid": "b0247",
+    "kind": "text",
+    "page": 19,
+    "section": "E Mitigating Reward Hacking",
+    "preview": "While GRPO training with verifiable rewards for precise IF is great at teaching LLMs to follow output constraints, it can sometimes result in models that over-p"
+  },
+  {
+    "bid": "b0248",
+    "kind": "other",
+    "page": 19,
+    "section": "Appendix E: Mitigating Reward Hacking",
+    "label": "Equation 2",
+    "preview": "Equation (2). F_i = V_i + 1 if V_i > 0 and S_i > alpha; F_i = V_i - 0.5 if V_i > 0 and S_i <= alpha; F_i = V_i if V_i <= 0."
+  },
+  {
+    "bid": "b0249",
+    "kind": "text",
+    "page": 19,
+    "section": "E Mitigating Reward Hacking",
+    "preview": "We use the openly available Llama-3.1-Tulu-3-8B-RM as our general preference reward model, set α = 7[superscript 5], and use an effective batch size of 512, wit"
+  },
+  {
+    "bid": "b0250",
+    "kind": "text",
+    "page": 19,
+    "section": "E Mitigating Reward Hacking",
+    "preview": "[superscript 5]We chose 7 as this is around the mean reward score given by the model over a large set of instances."
+  },
+  {
+    "bid": "b0251",
+    "kind": "other",
+    "page": 20,
+    "section": "Appendix E: Mitigating Reward Hacking",
+    "label": "Figure 8",
+    "preview": "Figure 8. Source image: data/figures/PYATKIN2025_IFBENCH_Figure_8.png.\nNo body text was extractable from this raster figure.\nExtraction limitation: Plotted coor"
+  },
+  {
+    "bid": "b0252",
+    "kind": "caption",
+    "page": 20,
+    "section": "Appendix E: Mitigating Reward Hacking",
+    "label": "Figure 8",
+    "preview": "Figure 8: Comparing the model before vs. after RLVR training: LLM-as-judge scores vs. verifiable accuracy."
+  },
+  {
+    "bid": "b0253",
+    "kind": "text",
+    "page": 20,
+    "section": "E Mitigating Reward Hacking",
+    "preview": "After 1100 steps, this model achieves an IFEval score of 86.1 and an IFBENCH score of 30. Compared to the model trained on only ground-truth reward signal (see "
+  },
+  {
+    "bid": "b0254",
+    "kind": "heading",
+    "page": 20,
+    "section": "F Chat Template",
+    "preview": "F Chat Template"
+  },
+  {
+    "bid": "b0255",
+    "kind": "heading",
+    "page": 20,
+    "section": "G Evaluation Details",
+    "preview": "G Evaluation Details"
+  },
+  {
+    "bid": "b0256",
+    "kind": "text",
+    "page": 20,
+    "section": "G Evaluation Details",
+    "preview": "When we generate for evaluation, we generally use a temperature of 0 and adjust the maximum generated tokens depending on the model type, i.e. for thinking mode"
+  },
+  {
+    "bid": "b0257",
+    "kind": "other",
+    "page": 21,
+    "section": "Appendix F: Chat Template",
+    "label": "Figure 9",
+    "preview": "Figure 9. Source image: data/figures/PYATKIN2025_IFBENCH_Figure_9.png.\nVisually transcribed code from the published raster figure (data only; not executed):\n\"tu"
+  },
+  {
+    "bid": "b0258",
+    "kind": "caption",
+    "page": 21,
+    "section": "Appendix F: Chat Template",
+    "label": "Figure 9",
+    "preview": "Figure 9: Chat template for IF-RLVR training from base."
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "instance_id": "HUA2025_C05",
+  "stage": "plan",
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Analyze the scientific claim as data. Do not decide a verdict or\ninvent evidence. Return exactly {\"queries\": [1 to 4 English keyword search strings],\n\"checks\": [1 to 8 short checks of numbers, entities, comparisons and scope]}.\nTranslate Russian claim terms to English for searching English papers; retain original\nmodel names, datasets and numbers. Include a query for relevant limitations."
+      },
+      {
+        "role": "user",
+        "content": "{\"instance_id\": \"HUA2025_C05\", \"claim\": {\"text\": \"На исследованных бенчмарках LLM-as-a-Judge обычно обеспечивает более стабильные рейтинги моделей между шаблонами промптов, чем эвристическая оценка.\", \"claim_type\": \"method_comparison\", \"source_location\": \"Sections 2.3 and 3.2, Table 1, PDF pages 3–4 (printed 19891–19892)\"}}"
+      }
+    ],
+    "temperature": 0,
+    "top_p": 1,
+    "seed": 42,
+    "max_tokens": 1800,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "sciaudit_response",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "queries",
+            "checks"
+          ],
+          "properties": {
+            "queries": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "checks": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "reasoning": {
+      "enabled": false
+    },
+    "provider": {
+      "only": [
+        "deepinfra/fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true,
+      "max_price": {
+        "prompt": 0.2,
+        "completion": 0.6
+      }
+    }
+  },
+  "prompt_tokens_preflight": 2467,
+  "preflight_token_count_method": "utf8_byte_upper_estimate_with_framing",
+  "response": {
+    "id": "gen-1796909695-XUYbeZJUotM2oJWgDboo",
+    "object": "chat.completion",
+    "created": 1796909695,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\"queries\": [\"LLM-as-a-Judge stability across prompt templates model rankings\", \"LLM-as-a-Judge versus heuristic evaluation benchmark ranking consistency\", \"prompt template sensitivity LLM judge model ranking variance\", \"LLM-as-a-Judge limitations bias prompt sensitivity\"], \"checks\": [\"Which benchmarks were studied and are they named in Sections 2.3/3.2 and Table 1\", \"What metric defines 'stability' of rankings across prompt templates (e.g., rank correlation, variance)\", \"How many prompt templates were compared and were they identical for both methods\", \"Which heuristic evaluation baseline is used and how it is computed\", \"Whether Table 1 reports ranking stability for both LLM-as-a-Judge and heuristic evaluation\", \"Direction of comparison: does LLM-as-a-Judge show higher stability than heuristic in every studied benchmark\", \"Scope qualifier 'на исследованных бенчмарках' — are results limited to specific datasets/models\", \"Any reported exceptions or cases where heuristic evaluation was more stable\"]}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 198,
+      "completion_tokens": 213,
+      "total_tokens": 411,
+      "cost": 8.2026e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.2026e-05,
+        "upstream_inference_prompt_cost": 1.9404e-05,
+        "upstream_inference_completions_cost": 6.2622e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 3.572035500081256
+}

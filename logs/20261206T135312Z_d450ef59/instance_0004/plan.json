@@ -1,0 +1,18 @@
+{
+  "queries": [
+    "constraint combinations training in-domain out-of-domain benchmark performance",
+    "compositional constraints training generalization out-of-domain evaluation",
+    "multi-constraint training improves out-of-domain performance",
+    "limitations constraint combination training generalization benchmark"
+  ],
+  "checks": [
+    "Identify the exact benchmark datasets and whether 'in-domain' and 'out-of-domain' are defined in the paper",
+    "Verify which constraint combinations were tested and whether all combinations improved both domains",
+    "Check reported numbers for in-domain vs out-of-domain performance and whether gains are consistent",
+    "Confirm the claim scope: does it apply to all tasks/models or only specific settings",
+    "Check whether improvements are statistically significant or within noise",
+    "Verify the source location (Section 4.1, PDF page 5) matches the claim",
+    "Check for any stated limitations or negative results for constraint combinations",
+    "Confirm whether 'combinations of constraints' means simultaneous multi-constraint training vs sequential"
+  ]
+}

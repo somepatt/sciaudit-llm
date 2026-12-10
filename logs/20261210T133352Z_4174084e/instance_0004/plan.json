@@ -1,0 +1,18 @@
+{
+  "queries": [
+    "prompt sensitivity does not imply model instability",
+    "prompt sensitivity vs model behavior stability LLM",
+    "high prompt sensitivity evaluation reliability language models",
+    "prompt sensitivity limitations benchmark variance"
+  ],
+  "checks": [
+    "Verify the claim's scope: does it concern result sensitivity to prompt wording versus underlying model behavior stability?",
+    "Check whether the source distinguishes prompt-level variance from model-level instability",
+    "Confirm Figure 1 and Section 3.2 actually support the interpretation, not just report sensitivity",
+    "Check for any quantitative threshold or metric used to define 'high sensitivity'",
+    "Verify the Conclusion does not overstate or contradict the Introduction framing",
+    "Check whether the claim is presented as the authors' interpretation or as an established finding",
+    "Confirm no model names, datasets, or numbers are misattributed in the claim",
+    "Check for stated limitations on generalizing from prompt sensitivity to model stability"
+  ]
+}

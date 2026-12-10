@@ -1,0 +1,345 @@
+{
+  "paper_id": "PYATKIN2025_IFBENCH",
+  "version": "arXiv:2507.02833v3 (2025-11-11)",
+  "pdf_sha256": "a998a59fa3697631b508e9555ea5eb7d529f5a52512e65b2ad93882cc591dde9",
+  "json_sha256": "2dd28b8c32b4c55c9a0f58dad507085170b3d38367b050bb68e7b3e5f3b26035",
+  "pages": 21,
+  "blocks": 258,
+  "kinds": {
+    "other": 16,
+    "heading": 28,
+    "text": 109,
+    "caption": 11,
+    "table": 94
+  },
+  "page_coverage": [
+    {
+      "page": 1,
+      "native_lines": 48,
+      "assigned_nonblank_lines": 47,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 12
+    },
+    {
+      "page": 2,
+      "native_lines": 54,
+      "assigned_nonblank_lines": 53,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 10
+    },
+    {
+      "page": 3,
+      "native_lines": 85,
+      "assigned_nonblank_lines": 84,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 6
+    },
+    {
+      "page": 4,
+      "native_lines": 56,
+      "assigned_nonblank_lines": 55,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 12
+    },
+    {
+      "page": 5,
+      "native_lines": 72,
+      "assigned_nonblank_lines": 71,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 14
+    },
+    {
+      "page": 6,
+      "native_lines": 44,
+      "assigned_nonblank_lines": 43,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 9
+    },
+    {
+      "page": 7,
+      "native_lines": 128,
+      "assigned_nonblank_lines": 127,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 9
+    },
+    {
+      "page": 8,
+      "native_lines": 107,
+      "assigned_nonblank_lines": 106,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 8
+    },
+    {
+      "page": 9,
+      "native_lines": 96,
+      "assigned_nonblank_lines": 95,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 10
+    },
+    {
+      "page": 10,
+      "native_lines": 54,
+      "assigned_nonblank_lines": 53,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 8
+    },
+    {
+      "page": 11,
+      "native_lines": 47,
+      "assigned_nonblank_lines": 46,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 17
+    },
+    {
+      "page": 12,
+      "native_lines": 48,
+      "assigned_nonblank_lines": 47,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 16
+    },
+    {
+      "page": 13,
+      "native_lines": 73,
+      "assigned_nonblank_lines": 72,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 21
+    },
+    {
+      "page": 14,
+      "native_lines": 92,
+      "assigned_nonblank_lines": 91,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 22
+    },
+    {
+      "page": 15,
+      "native_lines": 79,
+      "assigned_nonblank_lines": 78,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 16
+    },
+    {
+      "page": 16,
+      "native_lines": 78,
+      "assigned_nonblank_lines": 77,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 19
+    },
+    {
+      "page": 17,
+      "native_lines": 86,
+      "assigned_nonblank_lines": 85,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 20
+    },
+    {
+      "page": 18,
+      "native_lines": 24,
+      "assigned_nonblank_lines": 23,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 6
+    },
+    {
+      "page": 19,
+      "native_lines": 59,
+      "assigned_nonblank_lines": 58,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 15
+    },
+    {
+      "page": 20,
+      "native_lines": 18,
+      "assigned_nonblank_lines": 17,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 6
+    },
+    {
+      "page": 21,
+      "native_lines": 2,
+      "assigned_nonblank_lines": 1,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 2
+    }
+  ],
+  "excluded_furniture": [
+    {
+      "page": 1,
+      "native_block": 12,
+      "line": 0,
+      "text": "arXiv:2507.02833v3  [cs.CL]  11 Nov 2025",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 2,
+      "native_block": 10,
+      "line": 0,
+      "text": "2",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 3,
+      "native_block": 46,
+      "line": 0,
+      "text": "3",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 4,
+      "native_block": 14,
+      "line": 0,
+      "text": "4",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 5,
+      "native_block": 14,
+      "line": 0,
+      "text": "5",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 6,
+      "native_block": 7,
+      "line": 0,
+      "text": "6",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 7,
+      "native_block": 14,
+      "line": 0,
+      "text": "7",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 8,
+      "native_block": 16,
+      "line": 0,
+      "text": "8",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 9,
+      "native_block": 19,
+      "line": 0,
+      "text": "9",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 10,
+      "native_block": 8,
+      "line": 0,
+      "text": "10",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 11,
+      "native_block": 17,
+      "line": 0,
+      "text": "11",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 12,
+      "native_block": 16,
+      "line": 0,
+      "text": "12",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 13,
+      "native_block": 21,
+      "line": 0,
+      "text": "13",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 14,
+      "native_block": 22,
+      "line": 0,
+      "text": "14",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 15,
+      "native_block": 16,
+      "line": 0,
+      "text": "15",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 16,
+      "native_block": 18,
+      "line": 0,
+      "text": "16",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 17,
+      "native_block": 20,
+      "line": 0,
+      "text": "17",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 18,
+      "native_block": 5,
+      "line": 0,
+      "text": "18",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 19,
+      "native_block": 18,
+      "line": 0,
+      "text": "19",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 20,
+      "native_block": 5,
+      "line": 0,
+      "text": "20",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 21,
+      "native_block": 1,
+      "line": 0,
+      "text": "21",
+      "reason": "page numeral or arXiv margin stamp"
+    }
+  ],
+  "numbered_tables": [
+    "Table 1",
+    "Table 2",
+    "Table 3",
+    "Table 4",
+    "Table 5",
+    "Table 6",
+    "Table 7",
+    "Table 8",
+    "Table 9"
+  ],
+  "figures": [
+    "Figure 1",
+    "Figure 2",
+    "Figure 3",
+    "Figure 4",
+    "Figure 5",
+    "Figure 6",
+    "Figure 7",
+    "Figure 8",
+    "Figure 9"
+  ],
+  "limitations": [
+    "Raster plot points and error bars have not been digitized. Figure crops and exact captions are retained.",
+    "Author inconsistencies between prose, tables and figures are preserved, not reconciled.",
+    "Paragraphs crossing PDF pages remain separate blocks with the correct page number.",
+    "Printed mathematical expressions were normalized explicitly in the reviewed layout specification."
+  ],
+  "preparation": "Deterministic PDF extraction plus Codex-assisted table/formula transcription and visual review; not claim annotation.",
+  "source_license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "changes_from_source": "Text normalization, explicit superscript markers, table serialization, formula transcription, figure-image exports and selected visual transcriptions; source inconsistencies preserved."
+}

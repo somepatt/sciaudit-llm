@@ -1,0 +1,5 @@
+{"instance_id": "smoke_warranted", "paper_id": "SYNTH_P01", "article_path": "data/examples/SYNTH_P01.json", "claim": {"text": "Method Z achieves 82.0% accuracy on Dataset A."}}
+{"instance_id": "smoke_overclaimed", "paper_id": "SYNTH_P01", "article_path": "data/examples/SYNTH_P01.json", "claim": {"text": "Method Z achieves at least 82.0% accuracy on every dataset."}}
+{"instance_id": "smoke_contradicted", "paper_id": "SYNTH_P01", "article_path": "data/examples/SYNTH_P01.json", "claim": {"text": "Method Z achieves exactly 70.0% accuracy on Dataset A."}}
+{"instance_id": "smoke_insufficient", "paper_id": "SYNTH_P01", "article_path": "data/examples/SYNTH_P01.json", "claim": {"text": "Method Z runs inference twice as fast as Baseline R."}}
+{"instance_id": "smoke_russian", "paper_id": "SYNTH_P01", "article_path": "data/examples/SYNTH_P01.json", "claim": {"text": "Метод Z достигает accuracy 82.0% на Dataset A."}}

@@ -1,0 +1,57 @@
+{
+  "created_utc": "2026-12-10T14:05:11.053866+00:00",
+  "prepared_by": "Codex, AI-assisted source review",
+  "status": "24 proposals only; zero human confirmations",
+  "scope": "Same twelve unchanged claims; separate proposals for LLM and agent",
+  "not_human_annotations": true,
+  "human_minutes_fabricated": false,
+  "raw_outputs_modified": false,
+  "submission_files_modified": false,
+  "external_model_calls": 0,
+  "gold_accuracy_computed": false,
+  "verification": "Local full-paper block review and direct PDF visual checks. Tables/figures on PYATKIN PDF pp.5,7,8 and HUA pp.3,5,11 visually inspected. Other cited source text read from the complete article corpus. This is a shared-context assistant proposal, not an independent human review.",
+  "protected_file_sha256": {
+    "data/submission/inputs.jsonl": "aed41585951304e683673e35d845b1cc11ec9a62640d599a04c3e9864255a8f2",
+    "data/submission/manual.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/submission/llm_raw.jsonl": "cc53f9e962a91837865c5c36ec6a56cea1e05b3d2638cb921779a2b4f745ed52",
+    "data/submission/agent_raw.jsonl": "3c5e8afd26bc8dbdd7436fcc8172ec8593920d1b71bd39917c13492f2367bf17",
+    "data/submission/llm_corrected.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/submission/agent_corrected.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/submission/reviews.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/submission/final_annotations.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "paper_sha256": {
+    "data/papers/PYATKIN2025_IFBENCH.json": "2dd28b8c32b4c55c9a0f58dad507085170b3d38367b050bb68e7b3e5f3b26035",
+    "data/papers/HUA2025_PROMPT_SENSITIVITY.json": "3072d986d234fcbac2c2e7c15b9d21b19dceac00f8ff4184d6f8ea695f7259cc"
+  },
+  "proposal_file_sha256": {
+    "llm_corrected_proposed.jsonl": "7cf511a126340fc7c8f9dc3f30ec131d4bfa318963a7d2145410c5ad87d63234",
+    "agent_corrected_proposed.jsonl": "f85e22e0b98f2aac3173f38befe4eef5d2edb81e2e3b6b193513282b0949465e"
+  },
+  "summary": {
+    "llm": {
+      "claims": 12,
+      "verdict_change_proposals": [],
+      "no_content_changes": [
+        "PYATKIN2025_C01",
+        "PYATKIN2025_C05",
+        "PYATKIN2025_C06",
+        "HUA2025_C01",
+        "HUA2025_C02"
+      ]
+    },
+    "agent": {
+      "claims": 12,
+      "verdict_change_proposals": [
+        "PYATKIN2025_C03",
+        "HUA2025_C05"
+      ],
+      "no_content_changes": [
+        "PYATKIN2025_C05",
+        "HUA2025_C01",
+        "HUA2025_C02"
+      ]
+    }
+  },
+  "interpretation_policy": "Claims are read with their recorded source context. Alternative narrower/broader readings are left for real human adjudication. Improvement suggestions are not automatically counted as model errors."
+}

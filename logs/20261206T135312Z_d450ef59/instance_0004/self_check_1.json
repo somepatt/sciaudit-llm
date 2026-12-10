@@ -1,0 +1,51 @@
+{
+  "prediction": {
+    "instance_id": "PYATKIN2025_C04",
+    "verdict": "warranted",
+    "confidence": 0.72,
+    "predicted_eids": [
+      "b0050",
+      "b0013",
+      "b0014",
+      "b0053"
+    ],
+    "issue_tags": [
+      "evidence_missing_or_incomplete"
+    ],
+    "rationale_short": "b0050 прямо утверждает, что обучение на комбинации ограничений улучшает и in-domain, и out-of-domain производительность (Figure 2, Table 1/IFBENCH). b0013/b0014/b0053 согласуются: рост числа/разнообразия ограничений улучшает обобщение на старых бенчмарках и IFBENCH. Однако Figure 2 и Table 1 в видимой выборке отсутствуют (22 из 258 блоков), поэтому числовые подтверждения не проверены; уверенность умеренная."
+  },
+  "needs_more_evidence": true,
+  "search_queries": [
+    "Figure 2 training on multiple constraints in-domain out-of-domain performance",
+    "Table 1 IFBENCH results number of constraints per instance",
+    "Section 4.1 training on combination of constraints results IFEval IFBENCH",
+    "number of constraints per instance ablation in-domain out-of-domain"
+  ],
+  "check_notes": "Перепроверил b0050: текст явно утверждает улучшение и in-domain, и out-of-domain при обучении на комбинации ограничений, что совпадает с claim. b0013/b0014/b0053 поддерживают направление (больше/разнообразнее ограничений -> лучше обобщение). Слабое место: Figure 2 и Table 1 не видны, конкретные числа не проверены, поэтому добавляю issue_tag evidence_missing_or_incomplete и запрашиваю дополнительные поиски. Вердикт warranted сохраняю, но с пониженной уверенностью.",
+  "changed": true,
+  "visible_bids": [
+    "b0006",
+    "b0007",
+    "b0008",
+    "b0012",
+    "b0013",
+    "b0014",
+    "b0015",
+    "b0049",
+    "b0050",
+    "b0051",
+    "b0052",
+    "b0053",
+    "b0054",
+    "b0058",
+    "b0059",
+    "b0060",
+    "b0085",
+    "b0086",
+    "b0087",
+    "b0096",
+    "b0097",
+    "b0098"
+  ],
+  "search_budget_exhausted": false
+}

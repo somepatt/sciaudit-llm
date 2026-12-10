@@ -1,0 +1,19 @@
+{
+  "status": "user_confirmed_ai_assisted_corrections; timing_not_measured",
+  "approval_receipt": "data/proposals/confirmations/approval_20261210T141140Z.json",
+  "approval_receipt_sha256": "bde3ab7f4920749ad2bcdccf529ff9409fe7813687322d6125e2d62d60bed41c",
+  "confirmed_files": {
+    "data/submission/llm_corrected.jsonl": {
+      "records": 12,
+      "sha256": "18aa24909e089cd05c3558986b15c4e9cba6ca5a5b8fb4ffcca35d299a22c57e"
+    },
+    "data/submission/agent_corrected.jsonl": {
+      "records": 12,
+      "sha256": "d48687149eb9d2bd830db392beae38493c4adc9a60598741de6106036387d749"
+    }
+  },
+  "validation_report": "data/proposals/confirmations/confirmed_validation.json",
+  "strict_course_schema_passes": false,
+  "remaining_metadata_issue": "human_minutes was not measured; null is recorded explicitly.",
+  "authorship_note": "AI-assisted draft accepted by user_chat. No second-person independent review or pre-model manual annotation inferred."
+}

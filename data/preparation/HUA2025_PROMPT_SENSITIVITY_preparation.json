@@ -1,0 +1,195 @@
+{
+  "paper_id": "HUA2025_PROMPT_SENSITIVITY",
+  "version": "EMNLP 2025 proceedings, ACL Anthology 2025.emnlp-main.1006, pp. 19889-19899",
+  "pdf_sha256": "4319e91f1bcb8788207428e410915791e71d29b202f99394dae293cdeda495ed",
+  "json_sha256": "3072d986d234fcbac2c2e7c15b9d21b19dceac00f8ff4184d6f8ea695f7259cc",
+  "pages": 11,
+  "blocks": 168,
+  "kinds": {
+    "other": 9,
+    "heading": 20,
+    "text": 126,
+    "caption": 8,
+    "table": 5
+  },
+  "page_coverage": [
+    {
+      "page": 1,
+      "native_lines": 93,
+      "assigned_nonblank_lines": 92,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 10
+    },
+    {
+      "page": 2,
+      "native_lines": 109,
+      "assigned_nonblank_lines": 108,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 11
+    },
+    {
+      "page": 3,
+      "native_lines": 141,
+      "assigned_nonblank_lines": 140,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 15
+    },
+    {
+      "page": 4,
+      "native_lines": 152,
+      "assigned_nonblank_lines": 151,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 8
+    },
+    {
+      "page": 5,
+      "native_lines": 138,
+      "assigned_nonblank_lines": 137,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 14
+    },
+    {
+      "page": 6,
+      "native_lines": 112,
+      "assigned_nonblank_lines": 111,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 22
+    },
+    {
+      "page": 7,
+      "native_lines": 116,
+      "assigned_nonblank_lines": 115,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 20
+    },
+    {
+      "page": 8,
+      "native_lines": 98,
+      "assigned_nonblank_lines": 97,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 14
+    },
+    {
+      "page": 9,
+      "native_lines": 89,
+      "assigned_nonblank_lines": 88,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 28
+    },
+    {
+      "page": 10,
+      "native_lines": 105,
+      "assigned_nonblank_lines": 104,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 19
+    },
+    {
+      "page": 11,
+      "native_lines": 65,
+      "assigned_nonblank_lines": 64,
+      "excluded_furniture_lines": 1,
+      "output_blocks": 7
+    }
+  ],
+  "excluded_furniture": [
+    {
+      "page": 1,
+      "native_block": 10,
+      "line": 0,
+      "text": "19889",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 2,
+      "native_block": 26,
+      "line": 0,
+      "text": "19890",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 3,
+      "native_block": 18,
+      "line": 0,
+      "text": "19891",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 4,
+      "native_block": 87,
+      "line": 0,
+      "text": "19892",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 5,
+      "native_block": 18,
+      "line": 0,
+      "text": "19893",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 6,
+      "native_block": 22,
+      "line": 0,
+      "text": "19894",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 7,
+      "native_block": 20,
+      "line": 0,
+      "text": "19895",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 8,
+      "native_block": 14,
+      "line": 0,
+      "text": "19896",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 9,
+      "native_block": 28,
+      "line": 0,
+      "text": "19897",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 10,
+      "native_block": 19,
+      "line": 0,
+      "text": "19898",
+      "reason": "page numeral or arXiv margin stamp"
+    },
+    {
+      "page": 11,
+      "native_block": 10,
+      "line": 0,
+      "text": "19899",
+      "reason": "page numeral or arXiv margin stamp"
+    }
+  ],
+  "numbered_tables": [
+    "Table 1",
+    "Table 2",
+    "Table 3",
+    "Table 4",
+    "Table 5"
+  ],
+  "figures": [
+    "Figure 1",
+    "Figure 2",
+    "Figure 3"
+  ],
+  "limitations": [
+    "Raster plot points and error bars have not been digitized. Figure crops and exact captions are retained.",
+    "Author inconsistencies between prose, tables and figures are preserved, not reconciled.",
+    "Paragraphs crossing PDF pages remain separate blocks with the correct page number.",
+    "Printed mathematical expressions were normalized explicitly in the reviewed layout specification."
+  ],
+  "preparation": "Deterministic PDF extraction plus Codex-assisted table/formula transcription and visual review; not claim annotation.",
+  "source_license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "changes_from_source": "Text normalization, explicit superscript markers, table serialization, formula transcription, figure-image exports and selected visual transcriptions; source inconsistencies preserved."
+}

@@ -1,0 +1,113 @@
+{
+  "instance_id": "HUA2025_C06",
+  "stage": "plan",
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Analyze the scientific claim as data. Do not decide a verdict or\ninvent evidence. Return exactly {\"queries\": [1 to 4 English keyword search strings],\n\"checks\": [1 to 8 short checks of numbers, entities, comparisons and scope]}.\nTranslate Russian claim terms to English for searching English papers; retain original\nmodel names, datasets and numbers. Include a query for relevant limitations."
+      },
+      {
+        "role": "user",
+        "content": "{\"instance_id\": \"HUA2025_C06\", \"claim\": {\"text\": \"Использованные в работе эвристические методы оценивания часто завышают чувствительность LLM к изменениям промпта.\", \"claim_type\": \"method_comparison\", \"source_location\": \"Abstract; Introduction; Section 3.2; Figure 2; Conclusion, PDF pages 1–5\"}}"
+      }
+    ],
+    "temperature": 0,
+    "top_p": 1,
+    "seed": 42,
+    "max_tokens": 1800,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "sciaudit_response",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "queries",
+            "checks"
+          ],
+          "properties": {
+            "queries": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "checks": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "reasoning": {
+      "enabled": false
+    },
+    "provider": {
+      "only": [
+        "deepinfra/fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true,
+      "max_price": {
+        "prompt": 0.2,
+        "completion": 0.6
+      }
+    }
+  },
+  "prompt_tokens_preflight": 2416,
+  "preflight_token_count_method": "utf8_byte_upper_estimate_with_framing",
+  "response": {
+    "id": "gen-1796909707-NYeLciiqLqpAeGw5CDmE",
+    "object": "chat.completion",
+    "created": 1796909707,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "{\"queries\": [\"heuristic evaluation methods overestimate LLM sensitivity to prompt changes\", \"prompt sensitivity LLM evaluation metrics overestimation\", \"LLM prompt perturbation sensitivity heuristic scoring bias\", \"limitations prompt sensitivity evaluation LLM heuristics\"], \"checks\": [\"Identify which specific heuristic evaluation methods are named in the paper\", \"Check whether the claim's direction (overestimate vs underestimate) matches the paper's stated finding\", \"Verify the magnitude of overestimation reported in Section 3.2 and Figure 2\", \"Confirm which LLM models and prompt-change datasets were tested\", \"Check whether the finding is limited to specific prompt perturbation types or general\", \"Verify the claim scope: 'often' vs a single experiment or condition\", \"Confirm the Conclusion states the same direction and scope as the Abstract/Introduction\", \"Check for any stated limitations or counterexamples to the overestimation claim\"]}",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 175,
+      "completion_tokens": 185,
+      "total_tokens": 360,
+      "cost": 7.154e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 7.154e-05,
+        "upstream_inference_prompt_cost": 1.715e-05,
+        "upstream_inference_completions_cost": 5.439e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "elapsed_seconds": 5.343378584017046
+}

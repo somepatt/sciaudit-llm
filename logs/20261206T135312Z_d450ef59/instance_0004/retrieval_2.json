@@ -1,0 +1,1341 @@
+{
+  "queries": [
+    "Training with combinations of constraints improves performance on both in-domain and out-of-domain benchmarks.",
+    "constraint combinations training in-domain out-of-domain benchmark performance",
+    "compositional constraints training generalization out-of-domain evaluation",
+    "multi-constraint training improves out-of-domain performance",
+    "limitations constraint combination training generalization benchmark",
+    "Figure 2 training on multiple constraints in-domain out-of-domain performance",
+    "Table 1 IFBENCH results number of constraints per instance",
+    "Section 4.1 training on combination of constraints results IFEval IFBENCH",
+    "number of constraints per instance ablation in-domain out-of-domain"
+  ],
+  "all_candidates": [
+    {
+      "bid": "b0050",
+      "score": 51.57745466,
+      "index": 49
+    },
+    {
+      "bid": "b0053",
+      "score": 32.45454142,
+      "index": 52
+    },
+    {
+      "bid": "b0049",
+      "score": 31.51337235,
+      "index": 48
+    },
+    {
+      "bid": "b0041",
+      "score": 29.39968509,
+      "index": 40
+    },
+    {
+      "bid": "b0043",
+      "score": 29.23424518,
+      "index": 42
+    },
+    {
+      "bid": "b0024",
+      "score": 27.82414069,
+      "index": 23
+    },
+    {
+      "bid": "b0045",
+      "score": 26.42508968,
+      "index": 44
+    },
+    {
+      "bid": "b0014",
+      "score": 22.92835032,
+      "index": 13
+    },
+    {
+      "bid": "b0013",
+      "score": 21.02665293,
+      "index": 12
+    },
+    {
+      "bid": "b0059",
+      "score": 20.38029658,
+      "index": 58
+    },
+    {
+      "bid": "b0097",
+      "score": 19.82716995,
+      "index": 96
+    },
+    {
+      "bid": "b0042",
+      "score": 19.18579785,
+      "index": 41
+    },
+    {
+      "bid": "b0069",
+      "score": 18.98741501,
+      "index": 68
+    },
+    {
+      "bid": "b0048",
+      "score": 18.75322511,
+      "index": 47
+    },
+    {
+      "bid": "b0052",
+      "score": 18.64083275,
+      "index": 51
+    },
+    {
+      "bid": "b0025",
+      "score": 18.36763598,
+      "index": 24
+    },
+    {
+      "bid": "b0095",
+      "score": 18.18335437,
+      "index": 94
+    },
+    {
+      "bid": "b0056",
+      "score": 17.84954972,
+      "index": 55
+    },
+    {
+      "bid": "b0086",
+      "score": 17.62032192,
+      "index": 85
+    },
+    {
+      "bid": "b0038",
+      "score": 17.60978187,
+      "index": 37
+    },
+    {
+      "bid": "b0076",
+      "score": 17.13947637,
+      "index": 75
+    },
+    {
+      "bid": "b0035",
+      "score": 16.92769344,
+      "index": 34
+    },
+    {
+      "bid": "b0017",
+      "score": 16.83499856,
+      "index": 16
+    },
+    {
+      "bid": "b0044",
+      "score": 16.26787437,
+      "index": 43
+    },
+    {
+      "bid": "b0026",
+      "score": 16.18848493,
+      "index": 25
+    },
+    {
+      "bid": "b0007",
+      "score": 16.08046037,
+      "index": 6
+    },
+    {
+      "bid": "b0018",
+      "score": 15.59928003,
+      "index": 17
+    },
+    {
+      "bid": "b0027",
+      "score": 15.35463384,
+      "index": 26
+    },
+    {
+      "bid": "b0009",
+      "score": 15.2547243,
+      "index": 8
+    },
+    {
+      "bid": "b0084",
+      "score": 15.20420885,
+      "index": 83
+    },
+    {
+      "bid": "b0253",
+      "score": 14.45994753,
+      "index": 252
+    },
+    {
+      "bid": "b0020",
+      "score": 14.14968096,
+      "index": 19
+    },
+    {
+      "bid": "b0021",
+      "score": 14.14479783,
+      "index": 20
+    },
+    {
+      "bid": "b0010",
+      "score": 14.03124475,
+      "index": 9
+    },
+    {
+      "bid": "b0033",
+      "score": 13.63098581,
+      "index": 32
+    },
+    {
+      "bid": "b0016",
+      "score": 13.47657052,
+      "index": 15
+    },
+    {
+      "bid": "b0080",
+      "score": 13.26244104,
+      "index": 79
+    },
+    {
+      "bid": "b0079",
+      "score": 12.83888357,
+      "index": 78
+    },
+    {
+      "bid": "b0032",
+      "score": 12.80887425,
+      "index": 31
+    },
+    {
+      "bid": "b0072",
+      "score": 12.39785489,
+      "index": 71
+    },
+    {
+      "bid": "b0064",
+      "score": 12.18706647,
+      "index": 63
+    },
+    {
+      "bid": "b0091",
+      "score": 12.18118678,
+      "index": 90
+    },
+    {
+      "bid": "b0011",
+      "score": 11.98842377,
+      "index": 10
+    },
+    {
+      "bid": "b0243",
+      "score": 11.44554041,
+      "index": 242
+    },
+    {
+      "bid": "b0082",
+      "score": 11.44361878,
+      "index": 81
+    },
+    {
+      "bid": "b0012",
+      "score": 11.20024602,
+      "index": 11
+    },
+    {
+      "bid": "b0068",
+      "score": 11.10640372,
+      "index": 67
+    },
+    {
+      "bid": "b0081",
+      "score": 10.94605459,
+      "index": 80
+    },
+    {
+      "bid": "b0062",
+      "score": 10.81571805,
+      "index": 61
+    },
+    {
+      "bid": "b0098",
+      "score": 10.73670509,
+      "index": 97
+    },
+    {
+      "bid": "b0019",
+      "score": 10.6978805,
+      "index": 18
+    },
+    {
+      "bid": "b0075",
+      "score": 10.66997369,
+      "index": 74
+    },
+    {
+      "bid": "b0061",
+      "score": 10.64867729,
+      "index": 60
+    },
+    {
+      "bid": "b0074",
+      "score": 10.61970134,
+      "index": 73
+    },
+    {
+      "bid": "b0028",
+      "score": 10.13484116,
+      "index": 27
+    },
+    {
+      "bid": "b0058",
+      "score": 10.04305074,
+      "index": 57
+    },
+    {
+      "bid": "b0245",
+      "score": 9.49860452,
+      "index": 244
+    },
+    {
+      "bid": "b0094",
+      "score": 9.49424808,
+      "index": 93
+    },
+    {
+      "bid": "b0096",
+      "score": 9.46758951,
+      "index": 95
+    },
+    {
+      "bid": "b0023",
+      "score": 9.40081175,
+      "index": 22
+    },
+    {
+      "bid": "b0030",
+      "score": 9.34837147,
+      "index": 29
+    },
+    {
+      "bid": "b0078",
+      "score": 9.32560563,
+      "index": 77
+    },
+    {
+      "bid": "b0163",
+      "score": 9.2687991,
+      "index": 162
+    },
+    {
+      "bid": "b0105",
+      "score": 9.22098528,
+      "index": 104
+    },
+    {
+      "bid": "b0067",
+      "score": 9.20551408,
+      "index": 66
+    },
+    {
+      "bid": "b0065",
+      "score": 9.18284784,
+      "index": 64
+    },
+    {
+      "bid": "b0256",
+      "score": 9.03508266,
+      "index": 255
+    },
+    {
+      "bid": "b0057",
+      "score": 9.02123225,
+      "index": 56
+    },
+    {
+      "bid": "b0029",
+      "score": 8.98902407,
+      "index": 28
+    },
+    {
+      "bid": "b0022",
+      "score": 8.92107922,
+      "index": 21
+    },
+    {
+      "bid": "b0036",
+      "score": 8.25496166,
+      "index": 35
+    },
+    {
+      "bid": "b0040",
+      "score": 8.22659367,
+      "index": 39
+    },
+    {
+      "bid": "b0118",
+      "score": 8.18900372,
+      "index": 117
+    },
+    {
+      "bid": "b0162",
+      "score": 7.97769057,
+      "index": 161
+    },
+    {
+      "bid": "b0047",
+      "score": 7.9755877,
+      "index": 46
+    },
+    {
+      "bid": "b0159",
+      "score": 7.82275753,
+      "index": 158
+    },
+    {
+      "bid": "b0247",
+      "score": 7.72923744,
+      "index": 246
+    },
+    {
+      "bid": "b0125",
+      "score": 7.25420279,
+      "index": 124
+    },
+    {
+      "bid": "b0088",
+      "score": 7.16955711,
+      "index": 87
+    },
+    {
+      "bid": "b0015",
+      "score": 7.01644727,
+      "index": 14
+    },
+    {
+      "bid": "b0083",
+      "score": 7.00366505,
+      "index": 82
+    },
+    {
+      "bid": "b0240",
+      "score": 6.78627027,
+      "index": 239
+    },
+    {
+      "bid": "b0039",
+      "score": 6.76377783,
+      "index": 38
+    },
+    {
+      "bid": "b0034",
+      "score": 6.75296016,
+      "index": 33
+    },
+    {
+      "bid": "b0209",
+      "score": 6.66495611,
+      "index": 208
+    },
+    {
+      "bid": "b0055",
+      "score": 6.60798195,
+      "index": 54
+    },
+    {
+      "bid": "b0255",
+      "score": 6.34547307,
+      "index": 254
+    },
+    {
+      "bid": "b0180",
+      "score": 6.2999385,
+      "index": 179
+    },
+    {
+      "bid": "b0190",
+      "score": 6.2999385,
+      "index": 189
+    },
+    {
+      "bid": "b0258",
+      "score": 6.28693065,
+      "index": 257
+    },
+    {
+      "bid": "b0186",
+      "score": 6.24558894,
+      "index": 185
+    },
+    {
+      "bid": "b0066",
+      "score": 6.10725482,
+      "index": 65
+    },
+    {
+      "bid": "b0237",
+      "score": 6.07770237,
+      "index": 236
+    },
+    {
+      "bid": "b0248",
+      "score": 6.06419888,
+      "index": 247
+    },
+    {
+      "bid": "b0251",
+      "score": 6.02984471,
+      "index": 250
+    },
+    {
+      "bid": "b0257",
+      "score": 5.88557284,
+      "index": 256
+    },
+    {
+      "bid": "b0172",
+      "score": 5.87749876,
+      "index": 171
+    },
+    {
+      "bid": "b0252",
+      "score": 5.84453463,
+      "index": 251
+    },
+    {
+      "bid": "b0192",
+      "score": 5.61472352,
+      "index": 191
+    },
+    {
+      "bid": "b0093",
+      "score": 5.53396527,
+      "index": 92
+    },
+    {
+      "bid": "b0054",
+      "score": 5.52301975,
+      "index": 53
+    },
+    {
+      "bid": "b0071",
+      "score": 5.4201171,
+      "index": 70
+    },
+    {
+      "bid": "b0150",
+      "score": 5.27916336,
+      "index": 149
+    },
+    {
+      "bid": "b0174",
+      "score": 5.1970405,
+      "index": 173
+    },
+    {
+      "bid": "b0217",
+      "score": 5.13074008,
+      "index": 216
+    },
+    {
+      "bid": "b0188",
+      "score": 5.06325721,
+      "index": 187
+    },
+    {
+      "bid": "b0160",
+      "score": 4.87308846,
+      "index": 159
+    },
+    {
+      "bid": "b0089",
+      "score": 4.84268455,
+      "index": 88
+    },
+    {
+      "bid": "b0154",
+      "score": 4.82007294,
+      "index": 153
+    },
+    {
+      "bid": "b0229",
+      "score": 4.76822962,
+      "index": 228
+    },
+    {
+      "bid": "b0137",
+      "score": 4.73306098,
+      "index": 136
+    },
+    {
+      "bid": "b0113",
+      "score": 4.60291025,
+      "index": 112
+    },
+    {
+      "bid": "b0208",
+      "score": 4.54885537,
+      "index": 207
+    },
+    {
+      "bid": "b0168",
+      "score": 4.47970487,
+      "index": 167
+    },
+    {
+      "bid": "b0189",
+      "score": 4.4350596,
+      "index": 188
+    },
+    {
+      "bid": "b0037",
+      "score": 4.4182365,
+      "index": 36
+    },
+    {
+      "bid": "b0201",
+      "score": 4.36277435,
+      "index": 200
+    },
+    {
+      "bid": "b0197",
+      "score": 4.2879817,
+      "index": 196
+    },
+    {
+      "bid": "b0151",
+      "score": 4.28536574,
+      "index": 150
+    },
+    {
+      "bid": "b0227",
+      "score": 4.2796139,
+      "index": 226
+    },
+    {
+      "bid": "b0234",
+      "score": 4.25027096,
+      "index": 233
+    },
+    {
+      "bid": "b0112",
+      "score": 4.17447585,
+      "index": 111
+    },
+    {
+      "bid": "b0115",
+      "score": 4.16021653,
+      "index": 114
+    },
+    {
+      "bid": "b0218",
+      "score": 4.13635941,
+      "index": 217
+    },
+    {
+      "bid": "b0219",
+      "score": 4.09433564,
+      "index": 218
+    },
+    {
+      "bid": "b0244",
+      "score": 4.04881513,
+      "index": 243
+    },
+    {
+      "bid": "b0008",
+      "score": 3.95778708,
+      "index": 7
+    },
+    {
+      "bid": "b0221",
+      "score": 3.94800227,
+      "index": 220
+    },
+    {
+      "bid": "b0178",
+      "score": 3.86017057,
+      "index": 177
+    },
+    {
+      "bid": "b0222",
+      "score": 3.84508359,
+      "index": 221
+    },
+    {
+      "bid": "b0176",
+      "score": 3.7762968,
+      "index": 175
+    },
+    {
+      "bid": "b0121",
+      "score": 3.69110385,
+      "index": 120
+    },
+    {
+      "bid": "b0232",
+      "score": 3.65732566,
+      "index": 231
+    },
+    {
+      "bid": "b0103",
+      "score": 3.64695149,
+      "index": 102
+    },
+    {
+      "bid": "b0155",
+      "score": 3.56217016,
+      "index": 154
+    },
+    {
+      "bid": "b0170",
+      "score": 3.54073412,
+      "index": 169
+    },
+    {
+      "bid": "b0249",
+      "score": 3.44536288,
+      "index": 248
+    },
+    {
+      "bid": "b0215",
+      "score": 3.44117257,
+      "index": 214
+    },
+    {
+      "bid": "b0148",
+      "score": 3.42779078,
+      "index": 147
+    },
+    {
+      "bid": "b0187",
+      "score": 3.39157079,
+      "index": 186
+    },
+    {
+      "bid": "b0195",
+      "score": 3.3775384,
+      "index": 194
+    },
+    {
+      "bid": "b0147",
+      "score": 3.3561357,
+      "index": 146
+    },
+    {
+      "bid": "b0179",
+      "score": 3.3561357,
+      "index": 178
+    },
+    {
+      "bid": "b0211",
+      "score": 3.2542856,
+      "index": 210
+    },
+    {
+      "bid": "b0212",
+      "score": 3.2542856,
+      "index": 211
+    },
+    {
+      "bid": "b0214",
+      "score": 3.2542856,
+      "index": 213
+    },
+    {
+      "bid": "b0161",
+      "score": 3.22174139,
+      "index": 160
+    },
+    {
+      "bid": "b0193",
+      "score": 3.22174139,
+      "index": 192
+    },
+    {
+      "bid": "b0198",
+      "score": 3.22174139,
+      "index": 197
+    },
+    {
+      "bid": "b0164",
+      "score": 3.18986305,
+      "index": 163
+    },
+    {
+      "bid": "b0213",
+      "score": 3.18986305,
+      "index": 212
+    },
+    {
+      "bid": "b0226",
+      "score": 3.15862978,
+      "index": 225
+    },
+    {
+      "bid": "b0146",
+      "score": 3.15097963,
+      "index": 145
+    },
+    {
+      "bid": "b0124",
+      "score": 3.11931698,
+      "index": 123
+    },
+    {
+      "bid": "b0144",
+      "score": 3.11907392,
+      "index": 143
+    },
+    {
+      "bid": "b0119",
+      "score": 3.10099589,
+      "index": 118
+    },
+    {
+      "bid": "b0142",
+      "score": 3.09801956,
+      "index": 141
+    },
+    {
+      "bid": "b0185",
+      "score": 3.05498649,
+      "index": 184
+    },
+    {
+      "bid": "b0157",
+      "score": 2.99786762,
+      "index": 156
+    },
+    {
+      "bid": "b0158",
+      "score": 2.94084122,
+      "index": 157
+    },
+    {
+      "bid": "b0184",
+      "score": 2.92975893,
+      "index": 183
+    },
+    {
+      "bid": "b0107",
+      "score": 2.9154722,
+      "index": 106
+    },
+    {
+      "bid": "b0194",
+      "score": 2.91315951,
+      "index": 193
+    },
+    {
+      "bid": "b0130",
+      "score": 2.806496,
+      "index": 129
+    },
+    {
+      "bid": "b0135",
+      "score": 2.74540592,
+      "index": 134
+    },
+    {
+      "bid": "b0129",
+      "score": 2.70848762,
+      "index": 128
+    },
+    {
+      "bid": "b0182",
+      "score": 2.66323609,
+      "index": 181
+    },
+    {
+      "bid": "b0216",
+      "score": 2.64064387,
+      "index": 215
+    },
+    {
+      "bid": "b0235",
+      "score": 2.56921798,
+      "index": 234
+    },
+    {
+      "bid": "b0111",
+      "score": 2.55583788,
+      "index": 110
+    },
+    {
+      "bid": "b0134",
+      "score": 2.55260061,
+      "index": 133
+    },
+    {
+      "bid": "b0183",
+      "score": 2.51293412,
+      "index": 182
+    },
+    {
+      "bid": "b0225",
+      "score": 2.31084051,
+      "index": 224
+    },
+    {
+      "bid": "b0141",
+      "score": 2.28775268,
+      "index": 140
+    },
+    {
+      "bid": "b0204",
+      "score": 2.28775268,
+      "index": 203
+    },
+    {
+      "bid": "b0143",
+      "score": 2.26514084,
+      "index": 142
+    },
+    {
+      "bid": "b0200",
+      "score": 2.26514084,
+      "index": 199
+    },
+    {
+      "bid": "b0149",
+      "score": 2.24298979,
+      "index": 148
+    },
+    {
+      "bid": "b0140",
+      "score": 2.221285,
+      "index": 139
+    },
+    {
+      "bid": "b0196",
+      "score": 2.221285,
+      "index": 195
+    },
+    {
+      "bid": "b0231",
+      "score": 2.221285,
+      "index": 230
+    },
+    {
+      "bid": "b0145",
+      "score": 2.20001259,
+      "index": 144
+    },
+    {
+      "bid": "b0156",
+      "score": 2.20001259,
+      "index": 155
+    },
+    {
+      "bid": "b0167",
+      "score": 2.20001259,
+      "index": 166
+    },
+    {
+      "bid": "b0171",
+      "score": 2.20001259,
+      "index": 170
+    },
+    {
+      "bid": "b0173",
+      "score": 2.20001259,
+      "index": 172
+    },
+    {
+      "bid": "b0207",
+      "score": 2.20001259,
+      "index": 206
+    },
+    {
+      "bid": "b0102",
+      "score": 2.19734245,
+      "index": 101
+    },
+    {
+      "bid": "b0165",
+      "score": 2.17915925,
+      "index": 164
+    },
+    {
+      "bid": "b0177",
+      "score": 2.17915925,
+      "index": 176
+    },
+    {
+      "bid": "b0205",
+      "score": 2.15871225,
+      "index": 204
+    },
+    {
+      "bid": "b0220",
+      "score": 2.15871225,
+      "index": 219
+    },
+    {
+      "bid": "b0223",
+      "score": 2.15871225,
+      "index": 222
+    },
+    {
+      "bid": "b0136",
+      "score": 2.15257236,
+      "index": 135
+    },
+    {
+      "bid": "b0224",
+      "score": 2.11898887,
+      "index": 223
+    },
+    {
+      "bid": "b0166",
+      "score": 2.09968956,
+      "index": 165
+    },
+    {
+      "bid": "b0206",
+      "score": 2.09968956,
+      "index": 205
+    },
+    {
+      "bid": "b0169",
+      "score": 2.08075065,
+      "index": 168
+    },
+    {
+      "bid": "b0199",
+      "score": 2.08075065,
+      "index": 198
+    },
+    {
+      "bid": "b0228",
+      "score": 2.08075065,
+      "index": 227
+    },
+    {
+      "bid": "b0233",
+      "score": 2.00839775,
+      "index": 232
+    },
+    {
+      "bid": "b0073",
+      "score": 1.99111329,
+      "index": 72
+    },
+    {
+      "bid": "b0152",
+      "score": 1.97413279,
+      "index": 151
+    },
+    {
+      "bid": "b0181",
+      "score": 1.97413279,
+      "index": 180
+    },
+    {
+      "bid": "b0100",
+      "score": 1.91543678,
+      "index": 99
+    },
+    {
+      "bid": "b0131",
+      "score": 1.90206723,
+      "index": 130
+    },
+    {
+      "bid": "b0120",
+      "score": 1.76986875,
+      "index": 119
+    },
+    {
+      "bid": "b0063",
+      "score": 1.74062727,
+      "index": 62
+    },
+    {
+      "bid": "b0005",
+      "score": 1.53354634,
+      "index": 4
+    },
+    {
+      "bid": "b0087",
+      "score": 1.51279838,
+      "index": 86
+    },
+    {
+      "bid": "b0110",
+      "score": 1.31839664,
+      "index": 109
+    },
+    {
+      "bid": "b0090",
+      "score": 1.19442978,
+      "index": 89
+    },
+    {
+      "bid": "b0250",
+      "score": 1.17697645,
+      "index": 249
+    },
+    {
+      "bid": "b0138",
+      "score": 1.07964808,
+      "index": 137
+    },
+    {
+      "bid": "b0202",
+      "score": 1.07964808,
+      "index": 201
+    },
+    {
+      "bid": "b0106",
+      "score": 1.07202486,
+      "index": 105
+    },
+    {
+      "bid": "b0108",
+      "score": 1.07202486,
+      "index": 107
+    },
+    {
+      "bid": "b0117",
+      "score": 1.06987339,
+      "index": 116
+    },
+    {
+      "bid": "b0051",
+      "score": 1.05898675,
+      "index": 50
+    },
+    {
+      "bid": "b0123",
+      "score": 1.01685409,
+      "index": 122
+    },
+    {
+      "bid": "b0122",
+      "score": 1.01543318,
+      "index": 121
+    },
+    {
+      "bid": "b0114",
+      "score": 0.96884158,
+      "index": 113
+    },
+    {
+      "bid": "b0128",
+      "score": 0.90476176,
+      "index": 127
+    },
+    {
+      "bid": "b0139",
+      "score": 0.88234352,
+      "index": 138
+    },
+    {
+      "bid": "b0153",
+      "score": 0.88234352,
+      "index": 152
+    },
+    {
+      "bid": "b0175",
+      "score": 0.88234352,
+      "index": 174
+    },
+    {
+      "bid": "b0191",
+      "score": 0.88234352,
+      "index": 190
+    },
+    {
+      "bid": "b0203",
+      "score": 0.88234352,
+      "index": 202
+    },
+    {
+      "bid": "b0210",
+      "score": 0.88234352,
+      "index": 209
+    },
+    {
+      "bid": "b0230",
+      "score": 0.88234352,
+      "index": 229
+    },
+    {
+      "bid": "b0001",
+      "score": 0.0,
+      "index": 0
+    },
+    {
+      "bid": "b0002",
+      "score": 0.0,
+      "index": 1
+    },
+    {
+      "bid": "b0003",
+      "score": 0.0,
+      "index": 2
+    },
+    {
+      "bid": "b0004",
+      "score": 0.0,
+      "index": 3
+    },
+    {
+      "bid": "b0006",
+      "score": 0.0,
+      "index": 5
+    },
+    {
+      "bid": "b0031",
+      "score": 0.0,
+      "index": 30
+    },
+    {
+      "bid": "b0046",
+      "score": 0.0,
+      "index": 45
+    },
+    {
+      "bid": "b0060",
+      "score": 0.0,
+      "index": 59
+    },
+    {
+      "bid": "b0070",
+      "score": 0.0,
+      "index": 69
+    },
+    {
+      "bid": "b0077",
+      "score": 0.0,
+      "index": 76
+    },
+    {
+      "bid": "b0085",
+      "score": 0.0,
+      "index": 84
+    },
+    {
+      "bid": "b0092",
+      "score": 0.0,
+      "index": 91
+    },
+    {
+      "bid": "b0099",
+      "score": 0.0,
+      "index": 98
+    },
+    {
+      "bid": "b0101",
+      "score": 0.0,
+      "index": 100
+    },
+    {
+      "bid": "b0104",
+      "score": 0.0,
+      "index": 103
+    },
+    {
+      "bid": "b0109",
+      "score": 0.0,
+      "index": 108
+    },
+    {
+      "bid": "b0116",
+      "score": 0.0,
+      "index": 115
+    },
+    {
+      "bid": "b0126",
+      "score": 0.0,
+      "index": 125
+    },
+    {
+      "bid": "b0127",
+      "score": 0.0,
+      "index": 126
+    },
+    {
+      "bid": "b0132",
+      "score": 0.0,
+      "index": 131
+    },
+    {
+      "bid": "b0133",
+      "score": 0.0,
+      "index": 132
+    },
+    {
+      "bid": "b0236",
+      "score": 0.0,
+      "index": 235
+    },
+    {
+      "bid": "b0238",
+      "score": 0.0,
+      "index": 237
+    },
+    {
+      "bid": "b0239",
+      "score": 0.0,
+      "index": 238
+    },
+    {
+      "bid": "b0241",
+      "score": 0.0,
+      "index": 240
+    },
+    {
+      "bid": "b0242",
+      "score": 0.0,
+      "index": 241
+    },
+    {
+      "bid": "b0246",
+      "score": 0.0,
+      "index": 245
+    },
+    {
+      "bid": "b0254",
+      "score": 0.0,
+      "index": 253
+    }
+  ],
+  "visible_bids": [
+    "b0012",
+    "b0013",
+    "b0014",
+    "b0015",
+    "b0023",
+    "b0024",
+    "b0025",
+    "b0026",
+    "b0040",
+    "b0041",
+    "b0042",
+    "b0043",
+    "b0044",
+    "b0045",
+    "b0046",
+    "b0047",
+    "b0048",
+    "b0049",
+    "b0050",
+    "b0051",
+    "b0052",
+    "b0053",
+    "b0054",
+    "b0058",
+    "b0059",
+    "b0060",
+    "b0068",
+    "b0069",
+    "b0070",
+    "b0096",
+    "b0097",
+    "b0098"
+  ],
+  "total_blocks": 258,
+  "prompt_tokens": 20568
+}

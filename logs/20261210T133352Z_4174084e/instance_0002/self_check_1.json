@@ -1,0 +1,48 @@
+{
+  "prediction": {
+    "instance_id": "HUA2025_C02",
+    "verdict": "warranted",
+    "confidence": 0.8,
+    "predicted_eids": [
+      "b0060",
+      "b0097",
+      "b0044",
+      "b0045"
+    ],
+    "issue_tags": [
+      "evidence_missing_or_incomplete"
+    ],
+    "rationale_short": "b0060 прямо утверждает: на ARC-Challenge метрики согласованности рейтингов и вариативности при 12 промптах близки к результатам при >100 промптах, и авторы называют анализ репрезентативным — это точно соответствует claim. b0097 подтверждает 12 промптов для ARC-Challenge. Однако числовое сравнение 12 vs >100 в видимых блоках не приведено (b0044/b0045 касаются судей, не числа промптов), поэтому доказательная база неполна, но формулировка claim (авторская оценка) подтверждена."
+  },
+  "needs_more_evidence": true,
+  "search_queries": [
+    "ARC-Challenge 12 prompts versus over 100 prompts ranking consistency variance comparison",
+    "prompt sensitivity representative analysis number of prompt templates appendix",
+    "ARC-Challenge rank correlation variance 100 prompts results table"
+  ],
+  "check_notes": "Перепроверил b0060: текст дословно поддерживает claim (12 промптов близки к >100, 'representative'). b0097 подтверждает 12 шаблонов для ARC-Challenge. Числовых данных сравнения 12 vs >100 в видимых 20 блоках нет; b0044/b0045 — про судей, не про число промптов, поэтому их цитирование как поддержки числа промптов слабое, но они не противоречат. Вердикт warranted с оговоркой о неполной доказательной базе (issue evidence_missing_or_incomplete) остаётся корректным, т.к. claim атрибутирует оценку авторам и она явно присутствует. Запросил доп. поиск для числового подтверждения.",
+  "changed": true,
+  "visible_bids": [
+    "b0023",
+    "b0024",
+    "b0025",
+    "b0026",
+    "b0027",
+    "b0040",
+    "b0041",
+    "b0042",
+    "b0043",
+    "b0044",
+    "b0045",
+    "b0046",
+    "b0047",
+    "b0048",
+    "b0059",
+    "b0060",
+    "b0061",
+    "b0096",
+    "b0097",
+    "b0098"
+  ],
+  "search_budget_exhausted": false
+}

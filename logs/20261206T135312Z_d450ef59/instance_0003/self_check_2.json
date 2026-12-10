@@ -1,0 +1,72 @@
+{
+  "prediction": {
+    "instance_id": "PYATKIN2025_C03",
+    "verdict": "overclaimed",
+    "confidence": 0.8,
+    "predicted_eids": [
+      "b0007",
+      "b0018",
+      "b0080",
+      "b0091",
+      "b0098"
+    ],
+    "issue_tags": [
+      "unsupported_generalization",
+      "mismatched_experimental_conditions"
+    ],
+    "rationale_short": "Абстракт (b0007) и числа (b0018, b0080) подтверждают рост на проверяемых ограничениях (IFEval/IFBENCH). Но RLVR-модели хуже следуют общей инструкции: LLM-as-judge 6.4 vs 7.0 (b0091), а работа ограничена только верифицируемыми ограничениями (b0098). Широкая формулировка «improves instruction following» не подтверждена — только precise/verifiable IF."
+  },
+  "needs_more_evidence": false,
+  "search_queries": [
+    "RLVR instruction following general instruction LLM-as-judge score",
+    "IF-RLVR downstream instruction following degradation",
+    "verifiable constraints generalization results table"
+  ],
+  "check_notes": "Перепроверил: b0007 прямо утверждает 'RLVR significantly improves instruction following', но это про precise/verifiable IF. b0018/b0080 дают конкретные числа роста IFEval/IFBENCH. b0091 показывает, что базовая политика лучше по общей инструкции (7 vs 6.4), т.е. направление для общей IF противоположно. b0098 ограничивает область верифицируемыми ограничениями. Вердикт overclaimed обоснован; цитаты валидны.",
+  "changed": true,
+  "visible_bids": [
+    "b0006",
+    "b0007",
+    "b0008",
+    "b0013",
+    "b0014",
+    "b0015",
+    "b0017",
+    "b0018",
+    "b0019",
+    "b0024",
+    "b0025",
+    "b0026",
+    "b0031",
+    "b0032",
+    "b0033",
+    "b0034",
+    "b0035",
+    "b0037",
+    "b0038",
+    "b0039",
+    "b0067",
+    "b0068",
+    "b0069",
+    "b0073",
+    "b0074",
+    "b0075",
+    "b0076",
+    "b0077",
+    "b0078",
+    "b0079",
+    "b0080",
+    "b0081",
+    "b0090",
+    "b0091",
+    "b0092",
+    "b0096",
+    "b0097",
+    "b0098",
+    "b0251",
+    "b0252",
+    "b0253",
+    "b0254"
+  ],
+  "search_budget_exhausted": true
+}

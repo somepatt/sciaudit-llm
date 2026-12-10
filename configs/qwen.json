@@ -1,0 +1,16 @@
+{
+  "base_url": "http://10.100.11.213:8082/v1",
+  "model": "Qwen/Qwen4-35B-A3B-FP8",
+  "context_window": 16384,
+  "max_tokens": 1800,
+  "context_margin": 128,
+  "temperature": 0,
+  "top_p": 1,
+  "seed": 42,
+  "enable_thinking": false,
+  "timeout_seconds": 180,
+  "top_k": 8,
+  "neighbors": 1,
+  "max_search_rounds": 2,
+  "baseline_context": "auto"
+}

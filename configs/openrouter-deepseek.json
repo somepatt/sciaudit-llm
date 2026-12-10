@@ -1,0 +1,26 @@
+{
+  "provider": "openrouter",
+  "base_url": "https://openrouter.ai/api/v1",
+  "api_key_file": "~/.config/sciaudit-llm/openrouter.key",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "expected_provider": "DeepInfra",
+  "context_window": 262144,
+  "max_tokens": 1800,
+  "context_margin": 2048,
+  "temperature": 0,
+  "top_p": 1,
+  "seed": 42,
+  "enable_thinking": false,
+  "timeout_seconds": 180,
+  "top_k": 8,
+  "neighbors": 1,
+  "max_search_rounds": 2,
+  "baseline_context": "auto",
+  "max_run_cost_usd": 0.25,
+  "provider_preferences": {
+    "only": ["deepinfra/fp8"],
+    "allow_fallbacks": false,
+    "require_parameters": true,
+    "max_price": {"prompt": 0.20, "completion": 0.60}
+  }
+}

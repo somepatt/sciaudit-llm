@@ -1,0 +1,18 @@
+{
+  "queries": [
+    "heuristic evaluation methods overestimate LLM sensitivity to prompt changes",
+    "prompt sensitivity LLM evaluation metrics overestimation",
+    "LLM prompt perturbation sensitivity heuristic scoring bias",
+    "limitations prompt sensitivity evaluation LLM heuristics"
+  ],
+  "checks": [
+    "Identify which specific heuristic evaluation methods are named in the paper",
+    "Check whether the claim's direction (overestimate vs underestimate) matches the paper's stated finding",
+    "Verify the magnitude of overestimation reported in Section 3.2 and Figure 2",
+    "Confirm which LLM models and prompt-change datasets were tested",
+    "Check whether the finding is limited to specific prompt perturbation types or general",
+    "Verify the claim scope: 'often' vs a single experiment or condition",
+    "Confirm the Conclusion states the same direction and scope as the Abstract/Introduction",
+    "Check for any stated limitations or counterexamples to the overestimation claim"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "note": "Tokenizer only, not a generation; no scientific claim was evaluated. Final claim length may change prompt size.",
+  "papers": [
+    {
+      "paper_id": "HUA2025_PROMPT_SENSITIVITY",
+      "full_prompt_tokens_for_neutral_probe": 18912,
+      "context_window": 16384,
+      "reserved_answer_tokens": 1800,
+      "margin": 128,
+      "fits_full_paper_with_current_config": false
+    },
+    {
+      "paper_id": "PYATKIN2025_IFBENCH",
+      "full_prompt_tokens_for_neutral_probe": 29161,
+      "context_window": 16384,
+      "reserved_answer_tokens": 1800,
+      "margin": 128,
+      "fits_full_paper_with_current_config": false
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "status": "content_and_evidence_valid; strict_course_annotation_schema_incomplete",
+  "records": 24,
+  "unexpected_errors": [],
+  "expected_schema_errors": [
+    {
+      "file": "data/submission/llm_corrected.jsonl",
+      "instance_id": "PYATKIN2025_C01",
+      "field": "human_minutes",
+      "value": null,
+      "reason": "Time not measured; user explicitly reported this. Course schema requires a number; no value invented."
+    },
+    {
+      "file": "data/submission/llm_corrected.jsonl",
+      "instance_id": "PYATKIN2025_C02",
+      "field": "human_minutes",
+      "value": null,
+      "reason": "Time not measured; user explicitly reported this. Course schema requires a number; no value invented."
+    },
+    {
+      "file": "data/submission/llm_corrected.jsonl",
+      "instance_id": "PYATKIN2025_C03",
+      "field": "human_minutes",
+      "value": null,
+      "reason": "Time not measured; user explicitly reported this. Course schema requires a number; no value invented."
+    },
+    {
+      "file": "data/submission/llm_corrected.jsonl",
+      "instance_id": "PYATKIN2025_C04",
+      "field": "human_minutes",
+      "value": null,
+      "reason": "Time not measured; user explicitly reported this. Course schema requires a number; no value invented."
+    },
+    {
+      "file": "data/submission/llm_corrected.jsonl",
+      "instance_id": "PYATKIN2025_C05",
+      "field": "human_minutes",
+      "value": null,
+      "reason": "Time not measured; user explicitly reported this. Course schema requires a number; no value invented."
+    },
+    {
+      "file": "data/submission/llm_corrected.jsonl",
+      "instance_id": "PYATKIN2025_C06",
+      "field": "human_minutes",
+      "value": null,
+      "reason": "Time not measured; user explicitly reported this. Course schema requires a number; no value invented."
+    },
+    {
+      "file": "data/submission/llm_corrected.jsonl",
+      "instance_id": "HUA2025_C01",
+      "field": "human_minutes",
+      "value": null,
+      "reason": "Time not measured; user explicitly reported this. Course schema requires a number; no value invented."
+    },
+    {
+      "file": "data/submission/llm_corrected.jsonl",
+      "instance_id": "HUA2025_C02",
+      "field": "human_minutes",
+      "value": null,
+      "reason": "Time not measured; user explicitly reported this. Course schema requires a number; no value invented."
+    },
+    {
+      "file": "data/submission/llm_corrected.jsonl",
+      "instance_id": "HUA2025_C03",
+      "field": "human_minutes",
+      "value": null,
+      "reason": "Time not measured; user explicitly reported this. Course schema requires a number; no value invented."
+    },
+    {
+      "file": "data/submission/llm_corrected.jsonl",
+      "instance_id": "HUA2025_C04",
+      "field": "human_minutes",
+      "value": null,
+      "reason": "Time not measured; user explicitly reported this. Course schema requires a number; no value invented."
+    },
+    {
+      "file": "data/submission/llm_corrected.jsonl",
+      "instance_id": "HUA2025_C05",
+      "field": "human_minutes",
+      "value": null,
+      "reason": "Time not measured; user explicitly reported this. Course schema requires a number; no value invented."
+    },
+    {
+      "file": "data/submission/llm_corrected.jsonl",
+      "instance_id": "HUA2025_C06",
+      "field": "human_minutes",
+      "value": null,
+      "reason": "Time not measured; user explicitly reported this. Course schema requires a number; no value invented."
+    },
+    {
+      "file": "data/submission/agent_corrected.jsonl",
+      "instance_id": "PYATKIN2025_C01",
+      "field": "human_minutes",
+      "value": null,
+      "reason": "Time not measured; user explicitly reported this. Course schema requires a number; no value invented."
+    },
+    {
+      "file": "data/submission/agent_corrected.jsonl",
+      "instance_id": "PYATKIN2025_C02",
+      "field": "human_minutes",
+      "value": null,
+      "reason": "Time not measured; user explicitly reported this. Course schema requires a number; no value invented."
+    },
+    {
+      "file": "data/submission/agent_corrected.jsonl",
+      "instance_id": "PYATKIN2025_C03",
+      "field": "human_minutes",
+      "value": null,
+      "reason": "Time not measured; user explicitly reported this. Course schema requires a number; no value invented."
+    },
+    {
+      "file": "data/submission/agent_corrected.jsonl",
+      "instance_id": "PYATKIN2025_C04",
+      "field": "human_minutes",
+      "value": null,
+      "reason": "Time not measured; user explicitly reported this. Course schema requires a number; no value invented."
+    },
+    {
+      "file": "data/submission/agent_corrected.jsonl",
+      "instance_id": "PYATKIN2025_C05",
+      "field": "human_minutes",
+      "value": null,
+      "reason": "Time not measured; user explicitly reported this. Course schema requires a number; no value invented."
+    },
+    {
+      "file": "data/submission/agent_corrected.jsonl",
+      "instance_id": "PYATKIN2025_C06",
+      "field": "human_minutes",
+      "value": null,
+      "reason": "Time not measured; user explicitly reported this. Course schema requires a number; no value invented."
+    },
+    {
+      "file": "data/submission/agent_corrected.jsonl",
+      "instance_id": "HUA2025_C01",
+      "field": "human_minutes",
+      "value": null,
+      "reason": "Time not measured; user explicitly reported this. Course schema requires a number; no value invented."
+    },
+    {
+      "file": "data/submission/agent_corrected.jsonl",
+      "instance_id": "HUA2025_C02",
+      "field": "human_minutes",
+      "value": null,
+      "reason": "Time not measured; user explicitly reported this. Course schema requires a number; no value invented."
+    },
+    {
+      "file": "data/submission/agent_corrected.jsonl",
+      "instance_id": "HUA2025_C03",
+      "field": "human_minutes",
+      "value": null,
+      "reason": "Time not measured; user explicitly reported this. Course schema requires a number; no value invented."
+    },
+    {
+      "file": "data/submission/agent_corrected.jsonl",
+      "instance_id": "HUA2025_C04",
+      "field": "human_minutes",
+      "value": null,
+      "reason": "Time not measured; user explicitly reported this. Course schema requires a number; no value invented."
+    },
+    {
+      "file": "data/submission/agent_corrected.jsonl",
+      "instance_id": "HUA2025_C05",
+      "field": "human_minutes",
+      "value": null,
+      "reason": "Time not measured; user explicitly reported this. Course schema requires a number; no value invented."
+    },
+    {
+      "file": "data/submission/agent_corrected.jsonl",
+      "instance_id": "HUA2025_C06",
+      "field": "human_minutes",
+      "value": null,
+      "reason": "Time not measured; user explicitly reported this. Course schema requires a number; no value invented."
+    }
+  ],
+  "course_schema_modified": false,
+  "explanation": "human_minutes=null honestly records unmeasured duration. It is not schema-valid under the course numeric-only field. This limitation is disclosed rather than assigning zero or estimated minutes."
+}

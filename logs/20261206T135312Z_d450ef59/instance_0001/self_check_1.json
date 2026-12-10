@@ -1,0 +1,48 @@
+{
+  "prediction": {
+    "instance_id": "PYATKIN2025_C01",
+    "verdict": "warranted",
+    "confidence": 0.78,
+    "predicted_eids": [
+      "b0007",
+      "b0010",
+      "b0097"
+    ],
+    "issue_tags": [],
+    "rationale_short": "b0007 прямо утверждает, что даже сильнейшие модели плохо справляются с output-ограничениями; b0010 конкретизирует: GPT-4.1 и Claude 3.7 Sonnet набирают ниже 50% на IFBENCH; b0097 подтверждает, что бенчмарк остаётся сложным. Обобщение «strongest models» подкреплено конкретными ведущими моделями и числами, хотя видимая выборка блоков неполная (23 из 258)."
+  },
+  "needs_more_evidence": false,
+  "search_queries": [
+    "IFBENCH GPT-4.1 Claude 3.7 Sonnet accuracy below 50%",
+    "precise instruction following strongest models struggle constraints results table",
+    "IFBENCH model performance results section"
+  ],
+  "check_notes": "Перепроверил: b0007 содержит прямое утверждение из абстракта; b0010 даёт конкретные числа (<50% для GPT-4.1 и Claude 3.7 Sonnet) и направление сравнения; b0097 подтверждает сложность. Утверждение обобщающее, но опирается на конкретные ведущие модели и метрику, поэтому warranted. Ограничение: видимая выборка блоков неполная, но ключевые подтверждения присутствуют. Оставляю предыдущий вердикт, слегка снизив уверенность из-за неполного покрытия.",
+  "changed": true,
+  "visible_bids": [
+    "b0006",
+    "b0007",
+    "b0008",
+    "b0009",
+    "b0010",
+    "b0020",
+    "b0021",
+    "b0022",
+    "b0092",
+    "b0093",
+    "b0094",
+    "b0096",
+    "b0097",
+    "b0098",
+    "b0112",
+    "b0113",
+    "b0114",
+    "b0117",
+    "b0118",
+    "b0119",
+    "b0123",
+    "b0124",
+    "b0125"
+  ],
+  "search_budget_exhausted": false
+}

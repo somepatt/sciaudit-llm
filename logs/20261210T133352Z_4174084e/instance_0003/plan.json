@@ -1,0 +1,18 @@
+{
+  "queries": [
+    "Fleiss kappa 0.8132 human evaluation agreement",
+    "Fleiss' kappa inter-annotator agreement human evaluation LLM",
+    "Fleiss kappa combined human verification agreement",
+    "Fleiss kappa limitations interpretation agreement coefficient"
+  ],
+  "checks": [
+    "Verify the reported Fleiss' kappa value is exactly 0.8132",
+    "Confirm the agreement is described as combined/overall human verification (not a single annotator group)",
+    "Check which table/section reports this value (Table 3, Section 4)",
+    "Confirm the number of raters and items underlying the kappa",
+    "Check whether 0.8132 is Fleiss' kappa and not another statistic (e.g., Cohen's kappa, Krippendorff's alpha)",
+    "Verify scope: which task/dataset the human verification covers",
+    "Check for rounding or typographical variants (0.813 vs 0.8132)",
+    "Note any stated limitations of interpreting this kappa value"
+  ]
+}

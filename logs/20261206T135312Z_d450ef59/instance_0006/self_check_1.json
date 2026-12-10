@@ -1,0 +1,45 @@
+{
+  "prediction": {
+    "instance_id": "PYATKIN2025_C06",
+    "verdict": "warranted",
+    "confidence": 0.9,
+    "predicted_eids": [
+      "b0015",
+      "b0091",
+      "b0247",
+      "b0088"
+    ],
+    "issue_tags": [],
+    "rationale_short": "b0015 прямо: IF-RLVR модели склонны приоритизировать ограничение над задачей; b0247: over-prioritize the constraint over the full instruction. Эмпирика b0091: LLM-as-judge ниже у RLVR-модели (6.4 vs 7), т.е. качество по задаче падает при росте verifiable accuracy. Формулировка «can cause» — тенденция, что соответствует данным."
+  },
+  "needs_more_evidence": false,
+  "search_queries": [],
+  "check_notes": "Перепроверено: b0015 и b0247 явно утверждают приоритизацию ограничения над задачей RLVR-моделями; b0091 даёт числовое подтверждение (6.4 vs 7 по LLM-as-judge, verifiable accuracy выше). b0088 задаёт контекст конфликта задача/ограничение. Утверждение сформулировано как тенденция ('can cause'), что согласуется с 'tend to prioritize'. Verdict warranted подтверждён.",
+  "changed": true,
+  "visible_bids": [
+    "b0006",
+    "b0007",
+    "b0008",
+    "b0014",
+    "b0015",
+    "b0016",
+    "b0033",
+    "b0034",
+    "b0035",
+    "b0087",
+    "b0088",
+    "b0089",
+    "b0090",
+    "b0091",
+    "b0092",
+    "b0093",
+    "b0094",
+    "b0246",
+    "b0247",
+    "b0248",
+    "b0251",
+    "b0252",
+    "b0253"
+  ],
+  "search_budget_exhausted": false
+}

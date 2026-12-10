@@ -1,0 +1,38 @@
+{
+  "selection_rule": "Four claims per paper, chosen before paper 50 model outputs were inspected. Covers numeric results, design scope, generalization, comparison, and limitations. No selection based on model success/failure.",
+  "paraphrase_author": "Codex-assisted draft; independent human equivalence review pending",
+  "claims": [
+    {
+      "source_instance_id": "PYATKIN2025_C01",
+      "paraphrase": "Even the strongest models available today have difficulty satisfying such constraints."
+    },
+    {
+      "source_instance_id": "PYATKIN2025_C03",
+      "paraphrase": "Reinforcement learning with verifiable rewards (RLVR) leads to a significant improvement in instruction following."
+    },
+    {
+      "source_instance_id": "PYATKIN2025_C05",
+      "paraphrase": "When the training prompts and initial model are held fixed, GRPO using verifiable rewards performs better than DPO on both IFEval and IFBench."
+    },
+    {
+      "source_instance_id": "PYATKIN2025_C06",
+      "paraphrase": "Models trained with RLVR may give priority to output constraints rather than finishing the underlying task."
+    },
+    {
+      "source_instance_id": "HUA2025_C01",
+      "paraphrase": "При человеческом оценивании в 73% примеров объединённого набора оценка правильности ответа была одинаковой для всех 12 вариантов промпта."
+    },
+    {
+      "source_instance_id": "HUA2025_C02",
+      "paraphrase": "Результаты ARC-Challenge по вариативности и согласованности рейтингов для 12 промптов близки к результатам для более чем 100 промптов; по мнению авторов, это говорит в пользу репрезентативности анализа."
+    },
+    {
+      "source_instance_id": "HUA2025_C03",
+      "paraphrase": "Для объединённой человеческой проверки значение коэффициента согласия Fleiss’ κ равно 0,8132."
+    },
+    {
+      "source_instance_id": "HUA2025_C05",
+      "paraphrase": "В рамках исследованных бенчмарков рейтинги моделей между разными шаблонами промптов, как правило, устойчивее при LLM-as-a-Judge, чем при эвристическом оценивании."
+    }
+  ]
+}

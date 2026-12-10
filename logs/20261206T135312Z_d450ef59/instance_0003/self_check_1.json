@@ -1,0 +1,51 @@
+{
+  "prediction": {
+    "instance_id": "PYATKIN2025_C03",
+    "verdict": "overclaimed",
+    "confidence": 0.68,
+    "predicted_eids": [
+      "b0007",
+      "b0014",
+      "b0097",
+      "b0098"
+    ],
+    "issue_tags": [
+      "unsupported_generalization",
+      "evidence_missing_or_incomplete"
+    ],
+    "rationale_short": "b0007 и b0014 прямо утверждают, что RLVR значительно улучшает следование инструкциям, но в видимых блоках нет конкретных чисел/сравнений (таблиц с результатами), подтверждающих величину эффекта. Работа ограничена верифицируемыми ограничениями (b0098), а b0097 отмечает, что бенчмарк остаётся сложным несмотря на тренировку. Обобщённая формулировка шире, чем поддержано видимыми данными."
+  },
+  "needs_more_evidence": true,
+  "search_queries": [
+    "RLVR GRPO IFBENCH results table accuracy improvement",
+    "IF-RLVR training results IFEval IFBENCH numbers",
+    "reinforcement learning verifiable rewards instruction following ablation results",
+    "IFBENCH baseline vs RLVR trained model scores"
+  ],
+  "check_notes": "Перепроверил: b0007 и b0014 содержат авторские утверждения о значительном улучшении, но без числовых данных в видимых блоках. b0097/b0098 ограничивают обобщение (только верифицируемые ограничения, бенчмарк остаётся сложным). Видимое покрытие 21/258 блоков — раздел с результатами (таблицы) не виден, поэтому эффект нельзя подтвердить числами. Вердикт overclaimed сохраняю: полное утверждение о 'значительном улучшении' шире, чем видимая доказательная база; нужны блоки с результатами.",
+  "changed": true,
+  "visible_bids": [
+    "b0006",
+    "b0007",
+    "b0008",
+    "b0009",
+    "b0010",
+    "b0013",
+    "b0014",
+    "b0015",
+    "b0016",
+    "b0017",
+    "b0031",
+    "b0032",
+    "b0033",
+    "b0034",
+    "b0035",
+    "b0092",
+    "b0093",
+    "b0094",
+    "b0096",
+    "b0097",
+    "b0098"
+  ],
+  "search_budget_exhausted": false
+}

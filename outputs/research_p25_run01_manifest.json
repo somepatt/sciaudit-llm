@@ -1,0 +1,52 @@
+{
+  "scope": "Six user-selected claims, paper 25 only",
+  "frozen_utc": "2026-12-06T13:53:03.981456+00:00",
+  "manual_snapshot": "data/manual_snapshots/p25_before_models_20261206T135303Z.jsonl",
+  "manual_snapshot_sha256": "bbd8429cfed26c5f25d62e32c4d45554f3b562e9b8528f5434bcccb5dd9c80d6",
+  "manual_status": "User verdicts and evidence locations captured; rationales and human_minutes remain unfilled. This is not complete manual.jsonl.",
+  "input_sha256": "6523031bea58d89961c5416d45bcf01c8129070bd904c83cf85ac4bbf012fc4c",
+  "human_annotations_sent_to_model": false,
+  "gold_metrics_planned": false,
+  "config": "configs/openrouter-deepseek.json",
+  "max_cost_per_run_usd": 0.25,
+  "expected_runs": [
+    "baseline",
+    "agent"
+  ],
+  "outputs": [
+    "outputs/p25_deepseek_baseline_run01.jsonl",
+    "outputs/p25_deepseek_agent_run01.jsonl"
+  ],
+  "status": "complete",
+  "completed_utc": "2026-12-06T13:55:57.379276+00:00",
+  "runs": [
+    {
+      "method": "agent",
+      "run_id": "20261206T135312Z_d450ef59",
+      "run_log": "logs/20261206T135312Z_d450ef59/run.json",
+      "output": "data/submission/agent_raw.jsonl",
+      "sha256": "ca602d8cfaf83b72b01d3db676ad1d7c1925ecca47c6a933be8433b94c17cc80",
+      "instances": 6,
+      "generation_calls": 22,
+      "total_prompt_tokens": 63959,
+      "total_completion_tokens": 5828,
+      "cost_usd": 0.007373030000000001,
+      "elapsed_seconds": 74.37861762498505
+    },
+    {
+      "method": "baseline",
+      "run_id": "20261206T135312Z_e7915425",
+      "run_log": "logs/20261206T135312Z_e7915425/run.json",
+      "output": "data/submission/llm_raw.jsonl",
+      "sha256": "6dbea334cf14d1ef5a2bc8fa660c5cf82adcab46dba1c978ac5351839836520b",
+      "instances": 6,
+      "generation_calls": 6,
+      "total_prompt_tokens": 166393,
+      "total_completion_tokens": 1439,
+      "cost_usd": 0.016583567840000004,
+      "elapsed_seconds": 24.772637874935754
+    }
+  ],
+  "total_cost_usd": 0.023956597840000003,
+  "validation": "Both methods: complete ID coverage, schema-valid predictions, references to existing paper blocks; no gold accuracy computed."
+}

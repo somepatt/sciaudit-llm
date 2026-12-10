@@ -1,0 +1,18 @@
+{
+  "queries": [
+    "reinforcement learning with verifiable rewards RLVR instruction following",
+    "RLVR verifiable rewards instruction following improvement",
+    "reinforcement learning verifiable rewards limitations instruction following",
+    "RLVR instruction following benchmark evaluation"
+  ],
+  "checks": [
+    "Confirm the claim's scope: does the source report instruction following specifically, or only reasoning/math/code tasks?",
+    "Check whether 'significantly' is supported by reported effect sizes or statistical tests",
+    "Identify the baseline compared against (e.g., SFT, base model) and whether gains are relative to it",
+    "Verify which benchmarks/datasets were used to measure instruction following",
+    "Check for reported limitations or negative results on instruction following",
+    "Confirm model names and sizes evaluated in the source",
+    "Check whether gains hold across model scales or only a single model",
+    "Verify whether the abstract states this as a finding or as a hypothesis/motivation"
+  ]
+}

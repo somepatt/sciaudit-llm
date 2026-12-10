@@ -1,0 +1,41 @@
+{
+  "purpose": "Portable lookup of immutable original run metadata, input bytes and raw outputs. Historical logs retain original machine paths.",
+  "runs": [
+    {
+      "method": "baseline",
+      "log_path": "data/experiments/provenance/20261206T135312Z_e7915425.json",
+      "log_sha256": "9fdbf34f0151136055bad85c4ef6a0e586d6a7cd2e633007635724290b816871",
+      "input_path": "data/experiments/p25_inputs_run01.jsonl",
+      "input_sha256": "6523031bea58d89961c5416d45bcf01c8129070bd904c83cf85ac4bbf012fc4c",
+      "output_path": "outputs/p25_deepseek_baseline_run01.jsonl",
+      "output_sha256": "6dbea334cf14d1ef5a2bc8fa660c5cf82adcab46dba1c978ac5351839836520b"
+    },
+    {
+      "method": "agent",
+      "log_path": "data/experiments/provenance/20261206T135312Z_d450ef59.json",
+      "log_sha256": "c2ce559b692c6df3e1fcd10eb5bf1e6948c2ad363d24fa5962732777b7805957",
+      "input_path": "data/experiments/p25_inputs_run01.jsonl",
+      "input_sha256": "6523031bea58d89961c5416d45bcf01c8129070bd904c83cf85ac4bbf012fc4c",
+      "output_path": "outputs/p25_deepseek_agent_run01.jsonl",
+      "output_sha256": "ca602d8cfaf83b72b01d3db676ad1d7c1925ecca47c6a933be8433b94c17cc80"
+    },
+    {
+      "method": "baseline",
+      "log_path": "data/experiments/provenance/20261210T133352Z_570a124c.json",
+      "log_sha256": "52f94054784887d8c854173d799b832ced12c3b418385f6258725fec307311b7",
+      "input_path": "data/experiments/p50_inputs_run01.jsonl",
+      "input_sha256": "18c6a6456dd14d77498115cfdd1c3c460aeb8e128aaceff91e24837f457bbce3",
+      "output_path": "outputs/p50_deepseek_baseline_run01.jsonl",
+      "output_sha256": "e43404b04bf95809a6c161b1fca21141becd6ffc02077e7a28ddbdbcc0bb1dbf"
+    },
+    {
+      "method": "agent",
+      "log_path": "data/experiments/provenance/20261210T133352Z_4174084e.json",
+      "log_sha256": "6d3c8b3deb5778159209ae196f70ead2ea3f4651d785a94c4b46b4f3ec53ced2",
+      "input_path": "data/experiments/p50_inputs_run01.jsonl",
+      "input_sha256": "18c6a6456dd14d77498115cfdd1c3c460aeb8e128aaceff91e24837f457bbce3",
+      "output_path": "outputs/p50_deepseek_agent_run01.jsonl",
+      "output_sha256": "494937215dd5c463c1726058489048f786056fe81d3c1f9dc66b560d8487b339"
+    }
+  ]
+}

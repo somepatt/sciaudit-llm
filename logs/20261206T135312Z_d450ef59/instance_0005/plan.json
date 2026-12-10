@@ -1,0 +1,18 @@
+{
+  "queries": [
+    "GRPO verifiable rewards DPO IFEval IFBench comparison",
+    "GRPO vs DPO instruction following IFEval IFBench",
+    "verifiable rewards reinforcement learning DPO instruction following benchmark",
+    "GRPO DPO limitations instruction following evaluation"
+  ],
+  "checks": [
+    "Confirm both methods use the same starting model and identical training prompts",
+    "Check reported IFEval scores for GRPO and DPO and direction of difference",
+    "Check reported IFBench scores for GRPO and DPO and direction of difference",
+    "Verify whether verifiable rewards are used only for GRPO and not DPO",
+    "Check whether comparisons are on matched model sizes and training budgets",
+    "Confirm benchmark versions and evaluation settings are identical across methods",
+    "Check whether differences are statistically significant or within noise",
+    "Verify scope: claim limited to IFEval and IFBench, not general superiority"
+  ]
+}

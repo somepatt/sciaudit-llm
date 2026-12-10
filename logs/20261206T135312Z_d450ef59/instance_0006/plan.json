@@ -1,0 +1,18 @@
+{
+  "queries": [
+    "reinforcement learning verifiable rewards output constraints task completion",
+    "RLVR reward hacking format constraints over task",
+    "reinforcement learning from verifiable rewards limitations",
+    "RLVR model prioritizes constraints over task completion"
+  ],
+  "checks": [
+    "Confirm the claim is presented as a limitation in the Introduction on PDF page 2",
+    "Verify the claim's scope: which models, tasks, or RLVR setups are discussed",
+    "Check whether the paper reports empirical evidence or cites prior work for constraint-over-task prioritization",
+    "Confirm the exact wording distinguishes output constraints from underlying task completion",
+    "Check for any stated conditions under which this prioritization occurs",
+    "Verify no numbers or quantitative results are attached to this claim",
+    "Check whether the claim is about RLVR specifically versus RLHF or other training methods",
+    "Confirm the claim is framed as a possibility ('can cause') rather than a universal outcome"
+  ]
+}

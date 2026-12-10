@@ -1,0 +1,16 @@
+{
+  "prediction": {
+    "instance_id": "PYATKIN2025_C06",
+    "verdict": "warranted",
+    "confidence": 0.9,
+    "predicted_eids": [
+      "b0015",
+      "b0091",
+      "b0247",
+      "b0088"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Блоки прямо утверждают, что RLVR-модели склонны приоритизировать ограничение над задачей (b0015: «IF-RLVR trained models tend to prioritize the constraint»; b0247: «over-prioritize the constraint over the full instruction»). Подкреплено эмпирически: LLM-as-judge ниже у RLVR-модели (6.4 vs 7), т.е. качество ответа по задаче падает при росте verifiable accuracy (b0091). Утверждение о тенденции, а не универсальное, что соответствует формулировке «can cause»."
+  },
+  "validation_error": null
+}

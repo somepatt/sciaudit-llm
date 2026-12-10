@@ -1,0 +1,15 @@
+{
+  "prediction": {
+    "instance_id": "HUA2025_C01",
+    "verdict": "warranted",
+    "confidence": 0.9,
+    "predicted_eids": [
+      "b0053",
+      "b0054",
+      "b0051"
+    ],
+    "issue_tags": [],
+    "rationale_short": "Table 3 (b0053) показывает для Combined Perfect Agreement = 73%, а b0054 определяет Perfect Agreement как долю вопросов, где все 12 промптов дают одинаковую оценку правильности. Это прямо соответствует утверждению; b0051 подтверждает определение."
+  },
+  "validation_error": null
+}

@@ -1,0 +1,16 @@
+{
+  "verified_utc": "2026-12-06T13:49:42.776601+00:00",
+  "source_files_verified": 391,
+  "credentials_verified_equal": true,
+  "secret_scan_clean": true,
+  "unit_tests_passed": 31,
+  "paper_schemas_valid": true,
+  "macos_preparation_matches_server_json": true,
+  "synthetic_only": true,
+  "server_cleanup_pending": false,
+  "local_project": "/Users/iliaprokofiev/Documents/ChatGPT/Study/sciaudit-llm",
+  "server_project_removed": true,
+  "server_credential_directory_removed": true,
+  "existing_qwen_directory_preserved": true,
+  "cleanup_verified_utc": "2026-12-06T13:51:07.668013+00:00"
+}
