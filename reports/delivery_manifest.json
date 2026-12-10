@@ -1,0 +1,192 @@
+{
+  "created_utc": "2026-12-10T17:16:31.874783+00:00",
+  "completed_requests": [
+    "Analytical report with exact results, 3 error cases, robustness and limitations",
+    "Data completeness audit without backdating or fabricated timings",
+    "7-slide saved editable presentation, speaker notes and 300-second outline",
+    "12 submitted manual rationales recorded; C04 partner review confirmed",
+    "Measured 5–7 minute range encoded as 6-minute midpoint with transparent stage totals",
+    "Joint algorithm selection and code validation added to contributions"
+  ],
+  "report_pdf_pages": 10,
+  "presentation_page_id": "page_60d3a94b44fc819182d4606c2a98088b",
+  "presentation_artifact_ref": "artifact_external_c94f55e3-81e2-413a-bfde-39287f986c5a",
+  "visual_review": "Pink 10-page report preserved. Only pages 7 and 8 changed; both visually inspected. Other 8 page renders match the prior version byte-for-byte.",
+  "data_checks": "Strict submission format/coverage/source-ID validation passes. Main and robustness quality metrics unchanged. Frozen experiment checksums unchanged. No executable code changed; earlier 44-test and Ruff results remain applicable.",
+  "strict_submission_complete": true,
+  "remaining_requirements": [
+    "Manual contains 12 accepted AI-assisted rationales after model outputs; complete unaided pre-model baseline not established.",
+    "Publish latest materials, export presentation, submit in Moodle; team registration and attendance remain administrative checks."
+  ],
+  "published_to_github_this_step": false,
+  "files": {
+    "reports/report.md": {
+      "bytes": 40722,
+      "sha256": "fca071e270cc6431e8e637cddea618bfa740d6b983521727bf7212a03e8b6ee4"
+    },
+    "output/pdf/sciaudit_report.pdf": {
+      "bytes": 139009,
+      "sha256": "375bc23c91c75ae5852c78b35ac96a5bb2363cd2e7f647de20bcb3929eff6186"
+    },
+    "reports/submission_audit.md": {
+      "bytes": 3012,
+      "sha256": "535b7161894558da5def2237aa8d015a7ad454f8d272b9c2b6a6e13124fe1d64"
+    },
+    "reports/submission_audit.json": {
+      "bytes": 3781,
+      "sha256": "d75878e28ba83cacd5a63aa2d35083345b2ae6852c092c7429d17df5df14cbbd"
+    },
+    "reports/presentation.json": {
+      "bytes": 21045,
+      "sha256": "d57545fbec5567cfe351578622188e5514e9dfe4082b7229b87719bd7c44f009"
+    },
+    "reports/presentation_outline.md": {
+      "bytes": 13924,
+      "sha256": "2414f4b413a8ed35bc27bb9584cfad4b1f6e721eed9c7cfa7843614fec5a8f64"
+    },
+    "data/submission/final_annotations.jsonl": {
+      "bytes": 10629,
+      "sha256": "b98513461b55479c98d4567cb8cb531b0a26b564365f6055754b29b1d9445eb8"
+    },
+    "data/submission/reviews.jsonl": {
+      "bytes": 5545,
+      "sha256": "2408f5a54c003687f3ace013a9eb98fe30ba114b95dfbed2bd86e3af530b78be"
+    },
+    "reports/results_current.json": {
+      "bytes": 14699,
+      "sha256": "1f55c7135c88d3954225e6ccec3c9803953fdcc9019325f20f34af0b26117df6"
+    },
+    "reports/results_current.txt": {
+      "bytes": 2827,
+      "sha256": "d023fb0754b955ae8723636da45f638fdd4459c9933be0a5eec1e40483633061"
+    },
+    "reports/user_evidence_reference.md": {
+      "bytes": 3863,
+      "sha256": "071740e03b14bf16f4bfcd48225b359bef87df5e68797cb5f66098e077875016"
+    },
+    "reports/robustness_user_evidence_results.json": {
+      "bytes": 48739,
+      "sha256": "72c76ff1d09a66bca6017f3256e8ee4f8fc770778985dd8cd031c09f65a3fc2b"
+    },
+    "reports/robustness_user_evidence_results.txt": {
+      "bytes": 2724,
+      "sha256": "2fe2278fafa4ea061e9c471a9a1f85d3b72dd5ea935b6ef7dfb118f09aa64a89"
+    },
+    "scripts/robustness.py": {
+      "bytes": 23636,
+      "sha256": "131c2c144ea6b1c850eabd90a66b9b5b833877dfa4d968aa1244b338fc34f5db"
+    },
+    "tests/test_cli.py": {
+      "bytes": 7413,
+      "sha256": "abfc53829837f11334ccc9f3d2a6609c1eba141fb0a413af758da9c2cb1c19c4"
+    },
+    "data/drafts/manual_rationales_assisted_20261210/manual_draft.jsonl": {
+      "bytes": 7967,
+      "sha256": "68be7fc7f38faa5b2d3d59477fb2ab06837962e902699eda4456d2be6d21bcfb"
+    },
+    "data/drafts/manual_rationales_assisted_20261210/provenance.json": {
+      "bytes": 1148,
+      "sha256": "e1643e2eba3930da246e6bb8734daa74564c5a1e0d62e0e50c6ee7d581328ca6"
+    },
+    "reports/manual_rationales_draft.md": {
+      "bytes": 7678,
+      "sha256": "390af4d3bb21de68c2c575bd5718b9213599a7a40b7b28846bd0ef2efc6dd05c"
+    },
+    "data/sources/NOTICE.txt": {
+      "bytes": 1238,
+      "sha256": "fbbccd41d2f758b838e6ab8dd13956efd234baf37e7487d308e8ba12200609ca"
+    },
+    "data/submission/llm_corrected.jsonl": {
+      "bytes": 14360,
+      "sha256": "bff022f5ad6fba35f4f9e48c17ce1d004e117ad3eb23ac95d1335468f7c1e318"
+    },
+    "README.md": {
+      "bytes": 25243,
+      "sha256": "e39210a29b75e01e849df3f4c8a7fb8103c28ee925c5b8f30dbc33c0089d2f78"
+    },
+    "data/submission/agent_corrected.jsonl": {
+      "bytes": 14656,
+      "sha256": "b0350b1908117f574dd155bc98c009b340347e1dbbfb6e155bbc317fc31b82f5"
+    },
+    "reports/requirements_check.json": {
+      "bytes": 11658,
+      "sha256": "402f9ab73e6ba66ce0a8c4ee221de798d4bd7e6aca50caad084719e11594a69d"
+    },
+    "data/robustness/README.md": {
+      "bytes": 13386,
+      "sha256": "9d79d513b77f693913e0597b82e6b2421f05b0ac907b4c99eda8e3027b636332"
+    },
+    "reports/contributions.md": {
+      "bytes": 3528,
+      "sha256": "9ee8da3f2176382848d30a2d621bad5d454a8094856e82126c1a2e577e452625"
+    },
+    "reports/requirements_check.md": {
+      "bytes": 11438,
+      "sha256": "65316b348353cb657d407bec137834acbca14e8b564f318533308654cdeb8ada"
+    },
+    "data/submission/annotation_provenance.json": {
+      "bytes": 836,
+      "sha256": "98ba5b332245a2c5dff76330df197da0d799157ac540d06025b9596f8a98d312"
+    },
+    "data/submission/manual.jsonl": {
+      "bytes": 7997,
+      "sha256": "b73c90eea29a5b9ad2bd242e8ab52a31e723f82ecef8f546757e443d9ec048f2"
+    },
+    "data/experiments/human_timing_20261210/timing.json": {
+      "bytes": 17290,
+      "sha256": "204647109aaf50958616bf6ceffd243635caf5a52c1f3c44edc0b6ff15f387bf"
+    },
+    "data/experiments/contributions_20261210/confirmation.json": {
+      "bytes": 745,
+      "sha256": "465a048812815d6255830038d400cd6888b99ca6f7c0ae13a464b88f97f73db5"
+    },
+    "output/presentation/sciaudit_presentation.pptx": {
+      "bytes": 46662,
+      "sha256": "346a8ead49f24eb89fded0e4800e8d721831683e760281b4297180ce8122ccae"
+    }
+  },
+  "presentation_revised_utc": "2026-12-10T20:13:54.074826+00:00",
+  "presentation_revision": "Slide 3: native editable bullet lists in both columns, uniform text size and paragraph spacing. Content, rose palette and SF Pro preserved; other slides unchanged.",
+  "updated_utc": "2026-12-10T20:29:17.029940+00:00",
+  "dataset_version": "p25_p50v2_c04_table1_20261210",
+  "evidence_reference": "reports/user_evidence_reference.md",
+  "evidence_revision": "C04 paper 25: Table 1 replaces Figure 2 after source verification. One reference replaced, 24 total. Main evidence metrics recomputed, no new generation; robustness numbers unchanged.",
+  "pending_partner_review": [],
+  "editorial_revision": "Replaced brand mentions and direct conversation attribution with neutral method descriptions in current deliverables. Generic AI-assistance disclosure retained. Labels, evidence IDs, roles, metrics and raw experimental records unchanged.",
+  "all_course_requirements_complete": false,
+  "human_timing_source": "data/experiments/human_timing_20261210/timing.json",
+  "manual_provenance": "data/submission/annotation_provenance.json",
+  "report_revision": "Removed course-description reference and repeated top-left header from all pages; renumbered references and applied rose palette.",
+  "report_palette": {
+    "accent": "#A62760",
+    "body": "#3B2230",
+    "muted": "#86536C",
+    "table_tint": "#FFF0F6",
+    "rule": "#EDC4D7"
+  },
+  "presentation_palette": {
+    "accent": "#A62760",
+    "background": "#FFFFFF",
+    "body": "#3B2230",
+    "muted": "#86536C",
+    "rule": "#EDC4D7",
+    "tint": "#FFF0F6"
+  },
+  "presentation_visual_review": "Revised slide 3 rendered and checked: 3 baseline items, 5 agent items, readable markers, consistent spacing and no clipping.",
+  "presentation_font_family": "SF Pro",
+  "contribution_revision": "Joint authorship recorded for PDF block preparation and BM25 chunk retrieval, plus algorithm selection and code validation. No individual commit authorship invented; each participant explains the components at defense.",
+  "contribution_confirmation": "data/experiments/contributions_20261210/confirmation.json",
+  "presentation_download": {
+    "path": "/Users/iliaprokofiev/Downloads/sciaudit_presentation.pptx",
+    "bytes": 46662,
+    "sha256": "346a8ead49f24eb89fded0e4800e8d721831683e760281b4297180ce8122ccae",
+    "source_state_version": 118,
+    "slides": 7,
+    "format": "pptx",
+    "package_validation_passed": true,
+    "first_party_reimport_passed": true,
+    "visual_review": "All 7 current slides inspected; latest participant edits preserved."
+  },
+  "publication_prepared_utc": "2026-12-10T20:39:36.784192+00:00",
+  "publication_scope": "Current source, canonical annotations and results, frozen experiment records, report and latest presentation. Private conversation receipts, screenshots, local logs and working backups are excluded."
+}

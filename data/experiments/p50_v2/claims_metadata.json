@@ -1,0 +1,56 @@
+[
+  {
+    "instance_id": "HUA2025_V2_C01",
+    "display_number": 1,
+    "title_ru": "Эвристическая оценка завышает чувствительность",
+    "claim_en": "The heuristic scoring procedures examined in the paper tend to make LLM responses appear more sensitive to prompt variation than they are.",
+    "claim_ru": "Рассмотренные в статье эвристические методы оценивания склонны создавать впечатление, что ответы LLM сильнее зависят от формулировки промпта, чем это происходит в действительности.",
+    "short_source_quote_from_user": "often exaggerate the prompt sensitivity",
+    "source_location": "Introduction, PDF page 2 (printed 19890); Section 3.2"
+  },
+  {
+    "instance_id": "HUA2025_V2_C02",
+    "display_number": 2,
+    "title_ru": "LLM-as-a-Judge даёт более стабильные результаты",
+    "claim_en": "When answers are judged semantically by an LLM, performance and relative model rankings vary less across prompt templates.",
+    "claim_ru": "Когда ответы оцениваются LLM-судьёй по смыслу, качество и относительный рейтинг моделей меньше изменяются между шаблонами промптов.",
+    "short_source_quote_from_user": "stable rankings across prompts",
+    "source_location": "End of Introduction, PDF page 2 (printed 19890)"
+  },
+  {
+    "instance_id": "HUA2025_V2_C03",
+    "display_number": 3,
+    "title_ru": "Специализированные эвристики также могут быть стабильными",
+    "claim_en": "A carefully engineered domain-specific rule-based evaluator can be about as stable as an LLM judge.",
+    "claim_ru": "Тщательно разработанная предметно-ориентированная эвристическая система оценивания может быть примерно такой же стабильной, как LLM-судья.",
+    "short_source_quote_from_user": "heuristic methods can provide stable evaluations",
+    "source_location": "Section 3.2, paragraph on MATH, PDF page 4 (printed 19892)"
+  },
+  {
+    "instance_id": "HUA2025_V2_C04",
+    "display_number": 4,
+    "title_ru": "SimpleQA устойчив к изменениям промпта",
+    "claim_en": "For SimpleQA, the tested models' performance changes little when the prompt template is varied.",
+    "claim_ru": "На SimpleQA качество протестированных моделей мало изменяется при смене шаблона промпта.",
+    "short_source_quote_from_user": "stable across different prompt variations",
+    "source_location": "Section 3.2, Newly proposed benchmarks exhibit low prompt sensitivity, PDF page 4 (printed 19892)"
+  },
+  {
+    "instance_id": "HUA2025_V2_C05",
+    "display_number": 5,
+    "title_ru": "Результаты согласованы между GPT- и Gemini-судьями",
+    "claim_en": "On ARC-Challenge, using GPT or Gemini as the judge produces broadly consistent evaluation scores and model rankings.",
+    "claim_ru": "На ARC-Challenge использование GPT или Gemini в качестве судьи даёт в целом согласованные оценки и рейтинги моделей.",
+    "short_source_quote_from_user": "high consistency",
+    "source_location": "Section 3.3, Consistency of LLM-as-a-Judge Evaluation Across LLM Judges, PDF pages 4–5 (printed 19892–19893)"
+  },
+  {
+    "instance_id": "HUA2025_V2_C06",
+    "display_number": 6,
+    "title_ru": "Шаблон промпта мало влияет на правильность по оценке людей",
+    "claim_en": "Human judgments suggest that changing the prompt template rarely changes whether an answer is considered correct.",
+    "claim_ru": "Человеческие оценки показывают, что смена шаблона промпта редко меняет то, считается ли ответ правильным.",
+    "short_source_quote_from_user": "minimal impact",
+    "source_location": "Section 4, Observations 1 and 2, PDF page 5 (printed 19893)"
+  }
+]

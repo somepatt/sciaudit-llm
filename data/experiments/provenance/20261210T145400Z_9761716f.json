@@ -1,0 +1,440 @@
+{
+  "run_id": "20261210T145400Z_9761716f",
+  "method": "baseline",
+  "self_check": false,
+  "config": {
+    "provider": "openrouter",
+    "base_url": "https://openrouter.ai/api/v1",
+    "api_key_file": "~/.config/sciaudit-llm/openrouter.key",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "expected_provider": "DeepInfra",
+    "context_window": 262144,
+    "max_tokens": 1800,
+    "context_margin": 2048,
+    "temperature": 0,
+    "top_p": 1,
+    "seed": 42,
+    "enable_thinking": false,
+    "timeout_seconds": 180,
+    "top_k": 8,
+    "neighbors": 1,
+    "max_search_rounds": 2,
+    "baseline_context": "auto",
+    "max_run_cost_usd": 0.25,
+    "provider_preferences": {
+      "only": [
+        "deepinfra/fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true,
+      "max_price": {
+        "prompt": 0.2,
+        "completion": 0.6
+      }
+    }
+  },
+  "effective_base_url": "https://openrouter.ai/api/v1",
+  "prompt_version": "sciaudit-v2-structured",
+  "input": "/private/var/folders/df/93dq97gj2f7cyzjd_s3jcjs00000gn/T/sciaudit-p50-v2-ty5u5u81/data/experiments/p50_v2/inputs.jsonl",
+  "output": "/Users/iliaprokofiev/Documents/ChatGPT/Study/sciaudit-llm/data/experiments/p50_v2/llm_raw.jsonl",
+  "input_sha256": "d1b88613b1be6b954d4655190e4ffd6c6bbb8830445f8bd7b139785b2429166e",
+  "paper_sha256": {
+    "data/papers/HUA2025_PROMPT_SENSITIVITY.json": "3072d986d234fcbac2c2e7c15b9d21b19dceac00f8ff4184d6f8ea695f7259cc"
+  },
+  "code_sha256": {
+    "requirements.txt": "cb9e5058abe248be8579db704a1c9e30e655b30cb7d5dd093bebf97f44766591",
+    "run.py": "9d52e7b55f5469b361d9da2a49ba7e414668cb9147529076f453a0800d4267bf",
+    "schemas/claim_input.schema.json": "244255988e9b4d30bd6b5324d482292a8a2c08b3cfb6e9f34844f3f44b2f527f",
+    "schemas/paper.schema.json": "e656c76659e996e6f505f39b687610354a8c2f61a25322c55deaa318d84a96a1",
+    "schemas/prediction.schema.json": "9eee36003502beea2e587dff93c69f92828e406a44630a295f22d853cc2660c6",
+    "schemas/review.schema.json": "fcd1196c8f0a93cc703ba4ec332f28bad572d729f35fabeaa1c844a1ab4b2b1e",
+    "schemas/student_annotation.schema.json": "abd4518e489f838992489a7525dd0a845346b4af1413fab6c5dbd2fa7cb18d28",
+    "src/__init__.py": "4a16358e0df30040cf78b824cbc9683f4d320429d05a206a74727de0ac591389",
+    "src/agent.py": "e094d62667d60eccfe0752c1bde95c0b544a22ec03b3abdfeae5baf1662a8a31",
+    "src/baseline.py": "010cb9775600eaec39afdbd0ee1381e8712f6d9ed8048f1cd63d16303cd6b272",
+    "src/llm.py": "16e322c1c075d0fd9954152396a17cb8d6111738a33eefbeb7501168eaabd52a",
+    "src/metrics.py": "2ae9a26786709a3cea27909e1635814c0236530a45625f7a6c827b5d3cc3c163",
+    "src/paper_loader.py": "57f47948cce57ae6754e4caa2aba3ffcbbaa83355d7a97ed96dc1eb5bc17f62f",
+    "src/prompts.py": "5e16adab7277ff0abe16caed6b36264be69d4c6155bc1dc69fdac0d45e06c7aa",
+    "src/retrieval.py": "3c2c4d5a0a16d94ed0283a1459e36c5efd0dfa11ce904463abf909772cb931d8",
+    "src/validation.py": "6aac35c45d52f8cba0e5cfb391e272f9122b4f289df3f4c6c6294c18603dc875"
+  },
+  "python": "3.12.14",
+  "hostname": "Ilias-MacBook-Air-2.local",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "started_utc": "2026-12-10T14:54:00.454045+00:00",
+  "status": "complete",
+  "completed": 6,
+  "preflight_token_count_method": "utf8_byte_upper_estimate_with_framing",
+  "cost_note": "OpenRouter usage.cost: actual reported USD; conservative per-attempt budget reservations.",
+  "server_models": {
+    "data": [
+      {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "is_open_weight": true,
+        "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+        "created": 1792225624,
+        "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
+        "context_length": 1048576,
+        "architecture": {
+          "modality": "text+image->text",
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "DeepSeek",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0.00000002",
+          "completion": "0.0000002",
+          "input_cache_read": "0.000000001"
+        },
+        "top_provider": {
+          "context_length": 1048576,
+          "max_completion_tokens": 384000,
+          "is_moderated": false
+        },
+        "per_request_limits": null,
+        "supported_parameters": [
+          "frequency_penalty",
+          "include_reasoning",
+          "logit_bias",
+          "logprobs",
+          "max_completion_tokens",
+          "max_tokens",
+          "min_p",
+          "parallel_tool_calls",
+          "presence_penalty",
+          "reasoning",
+          "reasoning_effort",
+          "repetition_penalty",
+          "response_format",
+          "seed",
+          "stop",
+          "strict_tool_schemas",
+          "structured_outputs",
+          "temperature",
+          "tool_choice",
+          "tools",
+          "top_k",
+          "top_logprobs",
+          "top_p"
+        ],
+        "default_parameters": {},
+        "supported_voices": null,
+        "knowledge_cutoff": null,
+        "expiration_date": null,
+        "links": {
+          "details": "/api/v1/models/deepseek/deepseek-v4.1-flash-20261017/endpoints"
+        },
+        "endpoints": [
+          "/api/v1/chat/completions",
+          "/api/v1/completions",
+          "/api/v1/messages",
+          "/api/v1/responses"
+        ],
+        "benchmarks": {
+          "design_arena": [
+            {
+              "arena": "agents",
+              "category": "spreadsheet",
+              "elo": 1286,
+              "win_rate": 47.8,
+              "rank": 9
+            },
+            {
+              "arena": "models",
+              "category": "3d",
+              "elo": 1327,
+              "win_rate": 48.4,
+              "rank": 16
+            },
+            {
+              "arena": "models",
+              "category": "asciiart",
+              "elo": 1200,
+              "win_rate": 46.8,
+              "rank": 27
+            },
+            {
+              "arena": "models",
+              "category": "codecategories",
+              "elo": 1342,
+              "win_rate": 48.6,
+              "rank": 23
+            },
+            {
+              "arena": "models",
+              "category": "dataviz",
+              "elo": 1287,
+              "win_rate": 55.1,
+              "rank": 20
+            },
+            {
+              "arena": "models",
+              "category": "gamedev",
+              "elo": 1242,
+              "win_rate": 44.4,
+              "rank": 34
+            },
+            {
+              "arena": "models",
+              "category": "svg",
+              "elo": 1289,
+              "win_rate": 50.1,
+              "rank": 22
+            },
+            {
+              "arena": "models",
+              "category": "uicomponent",
+              "elo": 1267,
+              "win_rate": 48.4,
+              "rank": 33
+            },
+            {
+              "arena": "models",
+              "category": "website",
+              "elo": 1339,
+              "win_rate": 50.8,
+              "rank": 20
+            }
+          ],
+          "artificial_analysis": {
+            "intelligence_index": 32,
+            "coding_index": null,
+            "agentic_index": null,
+            "finance_and_accounting_index": 42,
+            "strategy_and_ops_index": 49,
+            "legal_index": 38,
+            "healthcare_and_medical_index": 41,
+            "engineering_index": 37,
+            "economics_index": 38,
+            "cyber_index": 57,
+            "openness_index": 44,
+            "multilingual_index": null,
+            "decision_index": null
+          }
+        },
+        "reasoning": {
+          "mandatory": false,
+          "default_enabled": true,
+          "supported_efforts": [
+            "max",
+            "high",
+            "low",
+            "none"
+          ],
+          "default_effort": "high"
+        }
+      }
+    ]
+  },
+  "elapsed_seconds": 25.16603970795404,
+  "llm_calls": [
+    {
+      "instance_id": "HUA2025_V2_C01",
+      "stage": "baseline",
+      "elapsed_seconds": 4.143250040942803,
+      "usage": {
+        "prompt_tokens": 17795,
+        "completion_tokens": 303,
+        "total_tokens": 18098,
+        "cost": 0.00180865664,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00180865664,
+          "upstream_inference_prompt_cost": 0.00171957464,
+          "upstream_inference_completions_cost": 8.9082e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00180865664
+    },
+    {
+      "instance_id": "HUA2025_V2_C02",
+      "stage": "baseline",
+      "elapsed_seconds": 3.874881124938838,
+      "usage": {
+        "prompt_tokens": 17787,
+        "completion_tokens": 251,
+        "total_tokens": 18038,
+        "cost": 0.00179258464,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00179258464,
+          "upstream_inference_prompt_cost": 0.00171879064,
+          "upstream_inference_completions_cost": 7.3794e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00179258464
+    },
+    {
+      "instance_id": "HUA2025_V2_C03",
+      "stage": "baseline",
+      "elapsed_seconds": 3.951171458000317,
+      "usage": {
+        "prompt_tokens": 17789,
+        "completion_tokens": 252,
+        "total_tokens": 18041,
+        "cost": 0.00179307464,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00179307464,
+          "upstream_inference_prompt_cost": 0.00171898664,
+          "upstream_inference_completions_cost": 7.4088e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00179307464
+    },
+    {
+      "instance_id": "HUA2025_V2_C04",
+      "stage": "baseline",
+      "elapsed_seconds": 3.6673644579714164,
+      "usage": {
+        "prompt_tokens": 17782,
+        "completion_tokens": 260,
+        "total_tokens": 18042,
+        "cost": 0.00179474064,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00179474064,
+          "upstream_inference_prompt_cost": 0.00171830064,
+          "upstream_inference_completions_cost": 7.644e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00179474064
+    },
+    {
+      "instance_id": "HUA2025_V2_C05",
+      "stage": "baseline",
+      "elapsed_seconds": 3.123748166952282,
+      "usage": {
+        "prompt_tokens": 17798,
+        "completion_tokens": 200,
+        "total_tokens": 17998,
+        "cost": 0.00177866864,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00177866864,
+          "upstream_inference_prompt_cost": 0.00171986864,
+          "upstream_inference_completions_cost": 5.88e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00177866864
+    },
+    {
+      "instance_id": "HUA2025_V2_C06",
+      "stage": "baseline",
+      "elapsed_seconds": 3.5205166660016403,
+      "usage": {
+        "prompt_tokens": 17784,
+        "completion_tokens": 262,
+        "total_tokens": 18046,
+        "cost": 0.00179552464,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00179552464,
+          "upstream_inference_prompt_cost": 0.00171849664,
+          "upstream_inference_completions_cost": 7.7028e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00179552464
+    }
+  ],
+  "generation_calls": 6,
+  "generation_attempts": 6,
+  "tokenization_calls": 0,
+  "total_prompt_tokens": 106735,
+  "total_completion_tokens": 1528,
+  "total_cost_usd": 0.010763249840000001,
+  "reserved_upper_cost_usd": 0.089294
+}

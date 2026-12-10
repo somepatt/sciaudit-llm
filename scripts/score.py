@@ -15,6 +15,11 @@ def main():
     parser.add_argument("--gold", required=True)
     parser.add_argument("--pred", required=True)
     parser.add_argument("--inputs", default="data/submission/inputs.jsonl")
+    parser.add_argument(
+        "--allow-missing-human-time",
+        action="store_true",
+        help="Quality only: allow explicit null timing, without changing course schema",
+    )
     args = parser.parse_args()
     inputs, papers = load_inputs(ROOT / args.inputs, ROOT)
     by_id = {row["instance_id"]: row for row in inputs}
@@ -26,10 +31,15 @@ def main():
             if row["instance_id"] not in by_id:
                 raise ValueError(f"Unknown instance_id: {row['instance_id']}")
             paper = papers[by_id[row["instance_id"]]["article_path"]]
-            validate_record(row, kind, paper)
+            validate_record(
+                row, kind, paper, allow_missing_human_time=args.allow_missing_human_time
+            )
             if kind == "annotation" and row["method"] != "final":
                 raise ValueError("Gold must contain final annotations")
-    print(json.dumps(score(gold, pred), ensure_ascii=False, indent=2))
+    result = score(gold, pred)
+    result["allow_missing_human_time"] = args.allow_missing_human_time
+    result["missing_human_time_records"] = sum(row["human_minutes"] is None for row in gold)
+    print(json.dumps(result, ensure_ascii=False, indent=2))
 
 
 if __name__ == "__main__":

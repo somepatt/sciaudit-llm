@@ -16,4 +16,4 @@ https://doi.org/10.18653/v1/2025.emnlp-main.1006
 License: Creative Commons Attribution 4.0 International.
 ACL licensing policy: https://aclanthology.org/faq/copyright/
 
-Preparation changes: deterministic PDF text extraction, typography normalization, explicit superscript markers, table serialization, formula and selected figure-text transcriptions, figure image crops. Prepared with Codex assistance. Not author-endorsed; no claim verdicts are supplied by preparation. Published discrepancies are preserved. Original source PDFs remain unchanged.
+Preparation changes: deterministic PDF text extraction, typography normalization, explicit superscript markers, table serialization, formula and selected figure-text transcriptions, figure image crops. Prepared with AI assistance. Not author-endorsed; no claim verdicts are supplied by preparation. Published discrepancies are preserved. Original source PDFs remain unchanged.

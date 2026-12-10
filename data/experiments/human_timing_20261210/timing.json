@@ -1,0 +1,561 @@
+{
+  "recorded_utc": "2026-12-10T19:04:10.078063+00:00",
+  "basis": "Participants confirmed measured 5–7 minutes per annotation. Numeric values encode the midpoint (6 minutes) because exact individual values were not supplied.",
+  "reported_measured_minutes_per_record": [
+    5,
+    7
+  ],
+  "representation": "range midpoint, approximate",
+  "supersedes_previous_total_minutes": 90,
+  "by_stage": {
+    "manual": {
+      "records": 12,
+      "representative_minutes_per_record": 6,
+      "sum_representative_minutes": 72,
+      "sum_reported_range_minutes": [
+        60,
+        84
+      ]
+    },
+    "llm_corrected": {
+      "records": 12,
+      "representative_minutes_per_record": 6,
+      "sum_representative_minutes": 72,
+      "sum_reported_range_minutes": [
+        60,
+        84
+      ]
+    },
+    "agent_corrected": {
+      "records": 12,
+      "representative_minutes_per_record": 6,
+      "sum_representative_minutes": 72,
+      "sum_reported_range_minutes": [
+        60,
+        84
+      ]
+    },
+    "final_annotations": {
+      "records": 12,
+      "representative_minutes_per_record": 6,
+      "sum_representative_minutes": 72,
+      "sum_reported_range_minutes": [
+        60,
+        84
+      ]
+    }
+  },
+  "three_comparison_stages": {
+    "stages": [
+      "manual",
+      "llm_corrected",
+      "agent_corrected"
+    ],
+    "records": 36,
+    "sum_representative_minutes": 216,
+    "sum_reported_range_minutes": [
+      180,
+      252
+    ]
+  },
+  "all_annotation_rows": {
+    "includes_final_annotations": true,
+    "records": 48,
+    "sum_representative_minutes": 288,
+    "sum_reported_range_minutes": [
+      240,
+      336
+    ]
+  },
+  "aggregation_note": "Stage sums are sums of encoded annotation times, not wall-clock elapsed time. Final annotations are reported separately from the three comparison stages; no independence of stages or exact individual times inferred.",
+  "time_savings_conclusion": "No resolution to establish a difference between methods: each has the same reported 5–7 minute range.",
+  "records": [
+    {
+      "file": "data/submission/manual.jsonl",
+      "instance_id": "PYATKIN2025_C01",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/manual.jsonl",
+      "instance_id": "PYATKIN2025_C02",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/manual.jsonl",
+      "instance_id": "PYATKIN2025_C03",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/manual.jsonl",
+      "instance_id": "PYATKIN2025_C04",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/manual.jsonl",
+      "instance_id": "PYATKIN2025_C05",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/manual.jsonl",
+      "instance_id": "PYATKIN2025_C06",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/manual.jsonl",
+      "instance_id": "HUA2025_V2_C01",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/manual.jsonl",
+      "instance_id": "HUA2025_V2_C02",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/manual.jsonl",
+      "instance_id": "HUA2025_V2_C03",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/manual.jsonl",
+      "instance_id": "HUA2025_V2_C04",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/manual.jsonl",
+      "instance_id": "HUA2025_V2_C05",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/manual.jsonl",
+      "instance_id": "HUA2025_V2_C06",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/llm_corrected.jsonl",
+      "instance_id": "PYATKIN2025_C01",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/llm_corrected.jsonl",
+      "instance_id": "PYATKIN2025_C02",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/llm_corrected.jsonl",
+      "instance_id": "PYATKIN2025_C03",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/llm_corrected.jsonl",
+      "instance_id": "PYATKIN2025_C04",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/llm_corrected.jsonl",
+      "instance_id": "PYATKIN2025_C05",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/llm_corrected.jsonl",
+      "instance_id": "PYATKIN2025_C06",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/llm_corrected.jsonl",
+      "instance_id": "HUA2025_V2_C01",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/llm_corrected.jsonl",
+      "instance_id": "HUA2025_V2_C02",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/llm_corrected.jsonl",
+      "instance_id": "HUA2025_V2_C03",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/llm_corrected.jsonl",
+      "instance_id": "HUA2025_V2_C04",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/llm_corrected.jsonl",
+      "instance_id": "HUA2025_V2_C05",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/llm_corrected.jsonl",
+      "instance_id": "HUA2025_V2_C06",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/agent_corrected.jsonl",
+      "instance_id": "PYATKIN2025_C01",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/agent_corrected.jsonl",
+      "instance_id": "PYATKIN2025_C02",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/agent_corrected.jsonl",
+      "instance_id": "PYATKIN2025_C03",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/agent_corrected.jsonl",
+      "instance_id": "PYATKIN2025_C04",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/agent_corrected.jsonl",
+      "instance_id": "PYATKIN2025_C05",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/agent_corrected.jsonl",
+      "instance_id": "PYATKIN2025_C06",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/agent_corrected.jsonl",
+      "instance_id": "HUA2025_V2_C01",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/agent_corrected.jsonl",
+      "instance_id": "HUA2025_V2_C02",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/agent_corrected.jsonl",
+      "instance_id": "HUA2025_V2_C03",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/agent_corrected.jsonl",
+      "instance_id": "HUA2025_V2_C04",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/agent_corrected.jsonl",
+      "instance_id": "HUA2025_V2_C05",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/agent_corrected.jsonl",
+      "instance_id": "HUA2025_V2_C06",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/final_annotations.jsonl",
+      "instance_id": "PYATKIN2025_C01",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/final_annotations.jsonl",
+      "instance_id": "PYATKIN2025_C02",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/final_annotations.jsonl",
+      "instance_id": "PYATKIN2025_C03",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/final_annotations.jsonl",
+      "instance_id": "PYATKIN2025_C04",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/final_annotations.jsonl",
+      "instance_id": "PYATKIN2025_C05",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/final_annotations.jsonl",
+      "instance_id": "PYATKIN2025_C06",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/final_annotations.jsonl",
+      "instance_id": "HUA2025_V2_C01",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/final_annotations.jsonl",
+      "instance_id": "HUA2025_V2_C02",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/final_annotations.jsonl",
+      "instance_id": "HUA2025_V2_C03",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/final_annotations.jsonl",
+      "instance_id": "HUA2025_V2_C04",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/final_annotations.jsonl",
+      "instance_id": "HUA2025_V2_C05",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    },
+    {
+      "file": "data/submission/final_annotations.jsonl",
+      "instance_id": "HUA2025_V2_C06",
+      "reported_measured_minutes_range": [
+        5,
+        7
+      ],
+      "human_minutes": 6,
+      "value_basis": "midpoint of participant-reported measured range; not an exact stopwatch value"
+    }
+  ],
+  "protected_sha256": {
+    "data/submission/llm_raw.jsonl": "c18caa892ae9170af6b56985a75b538c3ccc66bfe424b9e1f03e811f09fcc63e",
+    "data/submission/agent_raw.jsonl": "5cd3894a124c2ad30297825729fe07be4dc0ab5fdf77cae747d5c3aaf68bf35c",
+    "data/robustness/predictions.jsonl": "08d4c713010786d4fb1d11f28305c500ca6bc26a7cd0d7b73573a2e17ce04858",
+    "data/robustness/final_snapshot.jsonl": "45fce762d7611f20728112a0d690bf2f6d63dc5b53fe96b13bcc545d02affb10",
+    "data/robustness/execution_snapshot.json": "0e7f67aab8a03fde918438375bf64719a2002a1ab22a7fe9c14b5ada82c75fcf"
+  }
+}

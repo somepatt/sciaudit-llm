@@ -1,0 +1,10 @@
+{
+  "started_utc": "2026-12-10T16:50:25.860068+00:00",
+  "protocol_sha256": "9dc7995a4256f967633a8c35489178709274b6ec76f1937516a53d0e2c081d5c",
+  "reviewed_manifest_sha256": "f9fee8ed40a3acd6896d794bb275ea7008fa1456ec49851f74533ac4e998c3ea",
+  "gold_snapshot_sha256": "45fce762d7611f20728112a0d690bf2f6d63dc5b53fe96b13bcc545d02affb10",
+  "original_predictions_sha256": "25cdff731502fd76adc1f36add003cb42df82575a064f7a24cc093f223feaec4",
+  "gold_sent_to_agent": false,
+  "allow_missing_human_time": true,
+  "output": "outputs/robustness_agent_run01.jsonl"
+}

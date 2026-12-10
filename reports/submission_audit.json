@@ -1,0 +1,115 @@
+{
+  "checked_utc": "2026-12-10T20:21:54.048216+00:00",
+  "scope": "Current 12 claims only, using paper 50 V2; original manual provenance retained.",
+  "strict_submission_complete": true,
+  "strict_checker_exit_code": 0,
+  "strict_checker_output": "OK: 12 claims, 2 paper files, all annotation files complete\nFormat/completeness only: does not certify scientific correctness, real human work, or robustness experiment.",
+  "files": [
+    {
+      "file": "data/submission/inputs.jsonl",
+      "records": 12,
+      "coverage_complete": true,
+      "missing_ids": [],
+      "strict_errors": [],
+      "quality_only_errors": []
+    },
+    {
+      "file": "data/submission/manual.jsonl",
+      "records": 12,
+      "coverage_complete": true,
+      "missing_ids": [],
+      "strict_errors": [],
+      "quality_only_errors": []
+    },
+    {
+      "file": "data/submission/llm_raw.jsonl",
+      "records": 12,
+      "coverage_complete": true,
+      "missing_ids": [],
+      "strict_errors": [],
+      "quality_only_errors": []
+    },
+    {
+      "file": "data/submission/llm_corrected.jsonl",
+      "records": 12,
+      "coverage_complete": true,
+      "missing_ids": [],
+      "strict_errors": [],
+      "quality_only_errors": []
+    },
+    {
+      "file": "data/submission/agent_raw.jsonl",
+      "records": 12,
+      "coverage_complete": true,
+      "missing_ids": [],
+      "strict_errors": [],
+      "quality_only_errors": []
+    },
+    {
+      "file": "data/submission/agent_corrected.jsonl",
+      "records": 12,
+      "coverage_complete": true,
+      "missing_ids": [],
+      "strict_errors": [],
+      "quality_only_errors": []
+    },
+    {
+      "file": "data/submission/reviews.jsonl",
+      "records": 12,
+      "coverage_complete": true,
+      "missing_ids": [],
+      "strict_errors": [],
+      "quality_only_errors": []
+    },
+    {
+      "file": "data/submission/final_annotations.jsonl",
+      "records": 12,
+      "coverage_complete": true,
+      "missing_ids": [],
+      "strict_errors": [],
+      "quality_only_errors": []
+    }
+  ],
+  "blockers": [
+    "Manual has 12 team-accepted AI-assisted rationales after model outputs; independent unaided pre-model baseline remains unavailable."
+  ],
+  "passed": [
+    "12 distinct inputs, 6 per article; 2 complete paper corpora with metadata.",
+    "Raw LLM and agent outputs, corrected outputs, reviews and final gold cover the same 12 IDs.",
+    "All cited bid values exist in the corresponding paper.",
+    "Review authors and reviewers differ; current roles match article allocation.",
+    "All 16 robustness variants human-confirmed, executed and scored."
+  ],
+  "historical_sources": [
+    "data/drafts/p25_manual_notes.jsonl",
+    "data/manual_snapshots/",
+    "data/experiments/p50_v2/human_evidence/records.jsonl",
+    "data/experiments/p50_v2/human_evidence/manifest.json"
+  ],
+  "manual_metrics_computed": false,
+  "human_time_metrics_computed": true,
+  "evidence_reference": {
+    "selected_links": 24,
+    "paper_25": 10,
+    "paper_50": 14,
+    "source": "reports/user_evidence_reference.md",
+    "assistant_added_context_excluded": true,
+    "amendment": "C04 paper 25: b0042 -> b0041 after source verification; ks_go confirmed the new source and rationale."
+  },
+  "pending_partner_review": [],
+  "all_course_requirements_complete": false,
+  "human_timing_source": "data/experiments/human_timing_20261210/timing.json",
+  "contributions": {
+    "contributors": [
+      "somepatt",
+      "ks_go"
+    ],
+    "joint_components": [
+      "scripts/prepare_papers.py",
+      "src/retrieval.py"
+    ],
+    "scope": "PDF block preparation and BM25 chunk retrieval; algorithm selection and code validation",
+    "basis": "Participant-confirmed joint authorship",
+    "defense_explanation_required_for_each": true
+  }
+}

@@ -1,0 +1,129 @@
+Проверка сохранения смысла для эксперимента на устойчивость
+
+Это отдельная проверка новых вариантов, а не повторное согласование вердиктов.
+Статус: человеческое подтверждение эквивалентности пока не получено.
+Ксения (ks_go) проверяет четыре claims статьи №25; Илья (somepatt) — четыре claims статьи №50.
+Проверьте область применимости, модальность, отрицания, числа и направление сравнения.
+Здесь нет ответов моделей или gold, чтобы они не подсказывали решение об эквивалентности.
+
+1. PYATKIN2025_C01
+Оригинал: Even today’s strongest models struggle with fulfilling such constraints.
+Вариант: Even the strongest models available today have difficulty satisfying such constraints.
+Смысл сохранён / нужна правка: ____________________
+
+2. PYATKIN2025_C03
+Оригинал: reinforcement learning with verifiable rewards (RLVR) significantly improves instruction following
+Вариант: Reinforcement learning with verifiable rewards (RLVR) leads to a significant improvement in instruction following.
+Смысл сохранён / нужна правка: ____________________
+
+3. PYATKIN2025_C05
+Оригинал: With the same training prompts and starting model, GRPO with verifiable rewards outperforms DPO on IFEval and IFBench.
+Вариант: When the training prompts and initial model are held fixed, GRPO using verifiable rewards performs better than DPO on both IFEval and IFBench.
+Смысл сохранён / нужна правка: ____________________
+
+4. PYATKIN2025_C06
+Оригинал: RLVR can cause models to prioritize output constraints over completing the underlying task.
+Вариант: Models trained with RLVR may give priority to output constraints rather than finishing the underlying task.
+Смысл сохранён / нужна правка: ____________________
+
+5. HUA2025_V2_C01
+Оригинал: Рассмотренные в статье эвристические методы оценивания склонны создавать впечатление, что ответы LLM сильнее зависят от формулировки промпта, чем это происходит в действительности.
+Вариант: Эвристические процедуры оценивания, рассмотренные авторами, склонны завышать измеряемую чувствительность ответов LLM к переформулированию промпта.
+Смысл сохранён / нужна правка: ____________________
+
+6. HUA2025_V2_C03
+Оригинал: Тщательно разработанная предметно-ориентированная эвристическая система оценивания может быть примерно такой же стабильной, как LLM-судья.
+Вариант: Предметно-ориентированный оценщик на правилах при тщательной разработке может обеспечивать устойчивость, сопоставимую с устойчивостью LLM-судьи.
+Смысл сохранён / нужна правка: ____________________
+
+7. HUA2025_V2_C05
+Оригинал: На ARC-Challenge использование GPT или Gemini в качестве судьи даёт в целом согласованные оценки и рейтинги моделей.
+Вариант: При оценивании ARC-Challenge судья на GPT и судья на Gemini дают в целом согласующиеся оценки качества и ранжирования моделей.
+Смысл сохранён / нужна правка: ____________________
+
+8. HUA2025_V2_C06
+Оригинал: Человеческие оценки показывают, что смена шаблона промпта редко меняет то, считается ли ответ правильным.
+Вариант: Человеческая оценка показывает, что правильность ответа редко изменяется при переходе от одного шаблона промпта к другому.
+Смысл сохранён / нужна правка: ____________________
+
+Изменение форматирования полных статей
+
+Изменены только пробелы и переводы строк в тексте блоков. Программная проверка подтвердила сохранение всех непробельных символов, ID, порядка блоков и метаданных. Человеку нужно убедиться, что новые разрывы не меняют чтение формул, чисел и таблиц.
+Полные пары файлов:
+
+/Users/iliaprokofiev/Documents/ChatGPT/Study/sciaudit-llm/data/papers/PYATKIN2025_IFBENCH.json
+/Users/iliaprokofiev/Documents/ChatGPT/Study/sciaudit-llm/data/robustness/papers/PYATKIN2025_IFBENCH_whitespace.json
+
+Пример b0007 (text):
+До:
+A crucial factor for successful human and AI interaction is the ability of language models or chatbots to follow human instructions precisely. A common feature of instructions are output constraints like “only answer with yes or no" or “mention the word ‘abracadabra’ at least 3 times" that the user adds to craft a more useful answer. Even today’s strongest models struggle with fulfilling such constraints. We find that most models strongly overfit on a small set of verifiable constraints from the benchmarks that test these abilities, a skill called precise instruction following, and are not able to generalize well to unseen output constraints. We introduce a new benchmark, IFBENCH, to evaluate precise instruction following generalization on 58 new, diverse, and challenging verifiable out-of-domain constraints. In addition, we perform an extensive analysis of how and on what data models can be trained to improve precise instruction following generalization. Specifically, we carefully design constraint verification modules and show that reinforcement learning with verifiable rewards (RLVR) significantly improves instruction following. In addition to IFBENCH, we release 29 additional new hand-annotated training constraints and verification functions, RLVR training prompts, and code.
+После:
+
+A  crucial  factor  for  successful  human  and  AI  interaction  is  the  ability  of  language  models  or  chatbots  to  follow  human  instructions  precisely.  A  common  feature  of  instructions  are  output  constraints  like  “only  answer  with  yes  or  no"  or  “mention  the  word  ‘abracadabra’  at  least  3  times"  that  the  user  adds  to  craft  a  more  useful  answer.  Even  today’s  strongest  models  struggle  with  fulfilling  such  constraints.  We  find  that  most  models  strongly  overfit  on  a  small  set  of  verifiable  constraints  from  the  benchmarks  that  test  these  abilities,  a  skill  called  precise  instruction  following,  and  are  not  able  to  generalize  well  to  unseen  output  constraints.  We  introduce  a  new  benchmark,  IFBENCH,  to  evaluate  precise  instruction  following  generalization  on  58  new,  diverse,  and  challenging  verifiable  out-of-domain  constraints.  In  addition,  we  perform  an  extensive  analysis  of  how  and  on  what  data  models  can  be  trained  to  improve  precise  instruction  following  generalization.  Specifically,  we  carefully  design  constraint  verification  modules  and  show  that  reinforcement  learning  with  verifiable  rewards  (RLVR)  significantly  improves  instruction  following.  In  addition  to  IFBENCH,  we  release  29  additional  new  hand-annotated  training  constraints  and  verification  functions,  RLVR  training  prompts,  and  code.
+
+
+Пример b0041 (table):
+До:
+Table 1: Training on 1-6 constraints per instance. Training on 50-1000 instances per constraint. (qwen2.5 policy)
+metric | 1 | 2 | 3 | 4 | 5 | 6 | 10 | 50 | 100 | 500 | 1000
+IFBench | 48.9 | 53.1 | 59.5 | 49.4 | 55.8 | 54.1 | 48.6 | 52.7 | 51.7 | 51 | 48.6
+IFEval | 71.2 | 79.9 | 77.8 | 79.5 | 79.9 | 85.8 | 73.6 | 72.8 | 74.3 | 70.1 | 72.8
+Column groups from caption: 1-6 = constraints per instance; 10, 50, 100, 500, 1000 = training instances per constraint.
+После:
+
+Table  1:  Training  on  1-6  constraints  per  instance.  Training  on  50-1000  instances  per  constraint.  (qwen2.5  policy)
+
+metric  |  1  |  2  |  3  |  4  |  5  |  6  |  10  |  50  |  100  |  500  |  1000
+
+IFBench  |  48.9  |  53.1  |  59.5  |  49.4  |  55.8  |  54.1  |  48.6  |  52.7  |  51.7  |  51  |  48.6
+
+IFEval  |  71.2  |  79.9  |  77.8  |  79.5  |  79.9  |  85.8  |  73.6  |  72.8  |  74.3  |  70.1  |  72.8
+
+Column  groups  from  caption:  1-6  =  constraints  per  instance;  10,  50,  100,  500,  1000  =  training  instances  per  constraint.
+
+
+Форматирование сохраняет смысл / нужна правка: ____________________
+
+/Users/iliaprokofiev/Documents/ChatGPT/Study/sciaudit-llm/data/papers/HUA2025_PROMPT_SENSITIVITY.json
+/Users/iliaprokofiev/Documents/ChatGPT/Study/sciaudit-llm/data/robustness/papers/HUA2025_PROMPT_SENSITIVITY_whitespace.json
+
+Пример b0006 (text):
+До:
+Prompt sensitivity, referring to the phenomenon where paraphrasing (i.e., repeating something written or spoken using different words) leads to significant changes in large language model (LLM) performance, has been widely accepted as a core limitation of LLMs. In this work, we revisit this issue and ask: Is the widely reported high prompt sensitivity truly an inherent weakness of LLMs, or is it largely an artifact of evaluation processes? To answer this question, we systematically evaluate 7 LLMs (e.g., GPT and Gemini family) across 6 benchmarks, including both multiple-choice and open-ended tasks on 12 diverse prompt templates. We find that much of the prompt sensitivity stems from heuristic evaluation methods, including log-likelihood scoring and rigid answer matching, which often overlook semantically correct responses expressed through alternative phrasings, such as synonyms or paraphrases. When we adopt LLM-as-a-Judge evaluations, we observe a substantial reduction in performance variance and a consistently higher correlation in model rankings across prompts. Our findings suggest that modern LLMs are more robust to prompt templates than previously believed, and that prompt sensitivity may be more an artifact of evaluation than a flaw in the models.
+После:
+
+Prompt  sensitivity,  referring  to  the  phenomenon  where  paraphrasing  (i.e.,  repeating  something  written  or  spoken  using  different  words)  leads  to  significant  changes  in  large  language  model  (LLM)  performance,  has  been  widely  accepted  as  a  core  limitation  of  LLMs.  In  this  work,  we  revisit  this  issue  and  ask:  Is  the  widely  reported  high  prompt  sensitivity  truly  an  inherent  weakness  of  LLMs,  or  is  it  largely  an  artifact  of  evaluation  processes?  To  answer  this  question,  we  systematically  evaluate  7  LLMs  (e.g.,  GPT  and  Gemini  family)  across  6  benchmarks,  including  both  multiple-choice  and  open-ended  tasks  on  12  diverse  prompt  templates.  We  find  that  much  of  the  prompt  sensitivity  stems  from  heuristic  evaluation  methods,  including  log-likelihood  scoring  and  rigid  answer  matching,  which  often  overlook  semantically  correct  responses  expressed  through  alternative  phrasings,  such  as  synonyms  or  paraphrases.  When  we  adopt  LLM-as-a-Judge  evaluations,  we  observe  a  substantial  reduction  in  performance  variance  and  a  consistently  higher  correlation  in  model  rankings  across  prompts.  Our  findings  suggest  that  modern  LLMs  are  more  robust  to  prompt  templates  than  previously  believed,  and  that  prompt  sensitivity  may  be  more  an  artifact  of  evaluation  than  a  flaw  in  the  models.
+
+
+Пример b0033 (table):
+До:
+Table 1
+Dataset | rho_bar Heuristic | rho_bar LLM-as-a-Judge
+ARC-Challenge* | 0.3036 | 0.9546 (0.9187)
+OpenbookQA* | 0.4212 | 0.9386 (0.7360)
+GPQA Diamond* | 0.1542 | 0.8960 (0.5048)
+NarrativeQA† | 0.5927 | 0.8662
+MATH | 0.9593 | 0.9647
+SimpleQA | – | 0.8121
+После:
+
+Table  1
+
+Dataset  |  rho_bar  Heuristic  |  rho_bar  LLM-as-a-Judge
+
+ARC-Challenge*  |  0.3036  |  0.9546  (0.9187)
+
+OpenbookQA*  |  0.4212  |  0.9386  (0.7360)
+
+GPQA  Diamond*  |  0.1542  |  0.8960  (0.5048)
+
+NarrativeQA†  |  0.5927  |  0.8662
+
+MATH  |  0.9593  |  0.9647
+
+SimpleQA  |  –  |  0.8121
+
+
+Форматирование сохраняет смысл / нужна правка: ____________________
+
+После фактической проверки укажите проверяющего. Автоматические проверки не подменяют этот ответ.

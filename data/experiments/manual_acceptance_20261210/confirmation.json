@@ -1,0 +1,54 @@
+{
+  "recorded_utc": "2026-12-10T19:00:59.458312+00:00",
+  "event": "Acceptance of 12 submitted rationales and confirmation of C04 source correction",
+  "accepted_instance_ids": [
+    "PYATKIN2025_C01",
+    "PYATKIN2025_C02",
+    "PYATKIN2025_C03",
+    "PYATKIN2025_C04",
+    "PYATKIN2025_C05",
+    "PYATKIN2025_C06",
+    "HUA2025_V2_C01",
+    "HUA2025_V2_C02",
+    "HUA2025_V2_C03",
+    "HUA2025_V2_C04",
+    "HUA2025_V2_C05",
+    "HUA2025_V2_C06"
+  ],
+  "evidence_and_verdicts_unchanged": true,
+  "manual_origin": "AI-assisted explanations accepted by the team after model outputs; not an unaided pre-model baseline. Original draft and earlier records preserved.",
+  "manual_authors": [
+    "somepatt",
+    "ks_go"
+  ],
+  "cross_review_roles": {
+    "paper_25": "ks_go",
+    "paper_50": "somepatt"
+  },
+  "c04_review": {
+    "instance_id": "PYATKIN2025_C04",
+    "reviewer_id": "ks_go",
+    "status": "agreed",
+    "supporting_eids": [
+      "b0041"
+    ],
+    "confirmation_basis": "Participant confirmation"
+  },
+  "human_time": {
+    "reported_total_minutes": 90,
+    "scope": "Aggregate human work reported by participants; no per-claim, per-method or per-person allocation supplied.",
+    "per_record_minutes_available": false,
+    "comparison_of_methods_possible": false
+  },
+  "code_contribution": "Joint algorithm/design choices and code validation; individual implementation of specific Python components not established.",
+  "new_model_calls": 0,
+  "protected_sha256": {
+    "data/submission/llm_raw.jsonl": "c18caa892ae9170af6b56985a75b538c3ccc66bfe424b9e1f03e811f09fcc63e",
+    "data/submission/agent_raw.jsonl": "5cd3894a124c2ad30297825729fe07be4dc0ab5fdf77cae747d5c3aaf68bf35c",
+    "data/submission/llm_corrected.jsonl": "8125d88e4b0c657d152097be4797cf5910417772d03102c977b960641562a216",
+    "data/submission/agent_corrected.jsonl": "cfc515977a540cf8665630f87ed36913510b975745dbaa00b751b1cd1a1ee149",
+    "data/submission/final_annotations.jsonl": "06939fe8f4376c9a0bc7583346e3496f0c9e79446caac1e6d18cb209512e85ad",
+    "data/robustness/predictions.jsonl": "08d4c713010786d4fb1d11f28305c500ca6bc26a7cd0d7b73573a2e17ce04858",
+    "data/robustness/final_snapshot.jsonl": "45fce762d7611f20728112a0d690bf2f6d63dc5b53fe96b13bcc545d02affb10"
+  }
+}

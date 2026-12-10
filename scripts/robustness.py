@@ -265,7 +265,7 @@ def original_predictions():
     return result
 
 
-def final_gold(path):
+def final_gold(path, allow_missing_human_time=False):
     originals, papers = load_inputs(FOLDER / "original_inputs.jsonl", ROOT)
     all_rows = {row["instance_id"]: row for row in read_jsonl(path)}
     selected = []
@@ -274,7 +274,12 @@ def final_gold(path):
         if identifier not in all_rows:
             raise ValueError(f"Missing agreed final annotation: {identifier}")
         row = all_rows[identifier]
-        validate_record(row, "annotation", papers[original["article_path"]])
+        validate_record(
+            row,
+            "annotation",
+            papers[original["article_path"]],
+            allow_missing_human_time=allow_missing_human_time,
+        )
         if row["method"] != "final":
             raise ValueError(
                 "Accuracy/run gate requires final annotations, not draft manual labels"
@@ -330,10 +335,10 @@ def run_frozen_agent(output):
                     shutil.copytree(trace, destination)
 
 
-def run(gold_path, output):
+def run(gold_path, output, allow_missing_human_time=False):
     check(require_reviewed=True)
     originals = original_predictions()
-    gold = final_gold(ROOT / gold_path)
+    gold = final_gold(ROOT / gold_path, allow_missing_human_time)
     output = ROOT / output
     if output.exists() or (FOLDER / "predictions.jsonl").stat().st_size:
         raise ValueError("Choose a new run/output; existing raw results are never overwritten")
@@ -348,6 +353,7 @@ def run(gold_path, output):
             "gold_snapshot_sha256": digest(FOLDER / "final_snapshot.jsonl"),
             "original_predictions_sha256": digest(FOLDER / "original_predictions.jsonl"),
             "gold_sent_to_agent": False,
+            "allow_missing_human_time": allow_missing_human_time,
             "output": str(output.relative_to(ROOT)),
         },
     )
@@ -422,29 +428,44 @@ def main():
     parser.add_argument("--require-reviewed", action="store_true")
     parser.add_argument("--gold", default=None, help="Agreed final annotations; required by run")
     parser.add_argument(
+        "--evaluation-gold",
+        default=None,
+        help="Score stored predictions against revised gold; preserve the original execution snapshot",
+    )
+    parser.add_argument(
+        "--allow-missing-human-time",
+        action="store_true",
+        help="Allow explicit null timing for quality analysis; strict course schema unchanged",
+    )
+    parser.add_argument(
         "--output", default="outputs/robustness_agent_run01.jsonl", help="New raw output for run"
     )
     parser.add_argument(
         "--report", default="outputs/robustness_metrics_run01.json", help="New score report"
     )
     args = parser.parse_args()
+    if args.evaluation_gold and args.action != "score":
+        parser.error("--evaluation-gold is only available for score")
     if args.action == "prepare":
         prepare()
     elif args.action == "check":
         result = check(args.require_reviewed)
         result["original_predictions_with_matching_provenance"] = len(original_predictions())
         if args.gold:
-            result["agreed_final_annotations"] = len(final_gold(ROOT / args.gold))
+            result["agreed_final_annotations"] = len(
+                final_gold(ROOT / args.gold, args.allow_missing_human_time)
+            )
         print(json.dumps(result, ensure_ascii=False, indent=2))
     elif args.action == "run":
         if not args.gold:
             parser.error("run requires --gold data/submission/final_annotations.jsonl")
-        run(args.gold, args.output)
+        run(args.gold, args.output, args.allow_missing_human_time)
     else:
         check(require_reviewed=True)
         predictions = read_jsonl(FOLDER / "predictions.jsonl")
         validate_predictions(predictions)
         execution = parse_json((FOLDER / "execution_snapshot.json").read_text())
+        allow_time = execution.get("allow_missing_human_time", False)
         for key, name in [
             ("reviewed_manifest_sha256", "manifest.jsonl"),
             ("gold_snapshot_sha256", "final_snapshot.jsonl"),
@@ -455,16 +476,29 @@ def main():
                 raise ValueError(f"Execution snapshot changed: {name}")
         if (
             args.gold
-            and serialize(final_gold(ROOT / args.gold))
+            and serialize(final_gold(ROOT / args.gold, allow_time))
             != (FOLDER / "final_snapshot.jsonl").read_text()
         ):
             raise ValueError("Final annotations changed after experiment freeze")
+        evaluation_path = (
+            ROOT / args.evaluation_gold if args.evaluation_gold else FOLDER / "final_snapshot.jsonl"
+        )
         report = compare(
             read_jsonl(FOLDER / "original_predictions.jsonl"),
             predictions,
             read_jsonl(FOLDER / "manifest.jsonl"),
-            final_gold(FOLDER / "final_snapshot.jsonl"),
+            final_gold(
+                evaluation_path,
+                args.allow_missing_human_time if args.evaluation_gold else allow_time,
+            ),
         )
+        report["evaluation_reference"] = {
+            "mode": "revised_posthoc" if args.evaluation_gold else "frozen_at_execution",
+            "path": str(evaluation_path),
+            "sha256": digest(evaluation_path),
+            "execution_gold_sha256": execution["gold_snapshot_sha256"],
+            "new_model_calls": 0,
+        }
         save_new(ROOT / args.report, json.dumps(report, ensure_ascii=False, indent=2) + "\n")
         print(f"Saved {args.report}")
 

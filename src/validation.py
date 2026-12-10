@@ -52,9 +52,23 @@ def read_jsonl(path, allow_empty=False):
     return records
 
 
-def validate_record(record, kind, paper=None, instance_id=None, visible_ids=None):
+def validate_record(
+    record, kind, paper=None, instance_id=None, visible_ids=None, *, allow_missing_human_time=False
+):
     schema = parse_json((ROOT / "schemas" / (SCHEMAS[kind] + ".schema.json")).read_text())
     errors = sorted(Draft202012Validator(schema).iter_errors(record), key=lambda e: str(e.path))
+    if kind == "annotation" and allow_missing_human_time:
+        # Explicit quality-only analysis may retain an honestly unmeasured time.
+        # All other course fields and errors, including a missing field, stay strict.
+        errors = [
+            error
+            for error in errors
+            if not (
+                list(error.path) == ["human_minutes"]
+                and error.validator == "type"
+                and record.get("human_minutes") is None
+            )
+        ]
     if errors:
         raise ValueError("; ".join(f"{list(e.path)}: {e.message}" for e in errors))
     if instance_id is not None and record.get("instance_id") != instance_id:

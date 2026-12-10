@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-12-10T19:00:59.458312+00:00",
+  "manual_file": "data/submission/manual.jsonl",
+  "records": 12,
+  "stage": "post-model team-accepted annotation",
+  "ai_assisted_rationales": true,
+  "independent_pre_model_baseline": false,
+  "participant_review_status": "agreed",
+  "c04_review_status": "agreed",
+  "per_claim_and_method_timing_available": "reported as a measured range, not exact values",
+  "source": "data/experiments/manual_acceptance_20261210/confirmation.json",
+  "updated_utc": "2026-12-10T19:04:10.078063+00:00",
+  "human_timing_source": "data/experiments/human_timing_20261210/timing.json",
+  "timing_numeric_representation": "midpoint 6 minutes of reported measured range 5–7; approximate",
+  "time_totals": {
+    "three_comparison_stages_minutes": 216,
+    "all_annotation_rows_minutes": 288
+  }
+}

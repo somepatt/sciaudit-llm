@@ -1,0 +1,26 @@
+{
+  "completed_utc": "2026-12-10T16:55:38.706386+00:00",
+  "status": "complete",
+  "run_id": "20261210T165025Z_3850e0f5",
+  "source_claims": 8,
+  "variant_predictions": 16,
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "runtime": "experiments/frozen-v1",
+  "gold_sent_to_agent": false,
+  "human_time_available": false,
+  "generation_calls": 54,
+  "model_elapsed_seconds": 240.71895395801403,
+  "cost_usd": 0.019964591360000002,
+  "sha256": {
+    "data/robustness/protocol.json": "9dc7995a4256f967633a8c35489178709274b6ec76f1937516a53d0e2c081d5c",
+    "data/robustness/manifest.jsonl": "f9fee8ed40a3acd6896d794bb275ea7008fa1456ec49851f74533ac4e998c3ea",
+    "data/robustness/inputs.jsonl": "1b17177760bf62f95c9573b291e6fcc37548fb79e5d5cce120e01bdf4125bfd1",
+    "data/robustness/predictions.jsonl": "08d4c713010786d4fb1d11f28305c500ca6bc26a7cd0d7b73573a2e17ce04858",
+    "data/robustness/original_predictions.jsonl": "25cdff731502fd76adc1f36add003cb42df82575a064f7a24cc093f223feaec4",
+    "data/robustness/final_snapshot.jsonl": "45fce762d7611f20728112a0d690bf2f6d63dc5b53fe96b13bcc545d02affb10",
+    "data/robustness/execution_snapshot.json": "0e7f67aab8a03fde918438375bf64719a2002a1ab22a7fe9c14b5ada82c75fcf",
+    "reports/robustness_results.json": "f0e2c6c8783295a9b83ff6b1b0e90c78a325fc99627774187375c2565bb657ce",
+    "reports/robustness_results.txt": "99d5e369891e936f89668e139c1943305f1ef62c380e4f651220570788a6e6f4",
+    "data/robustness/provenance/20261210T165025Z_3850e0f5.json": "0d451dcc5b9ba0d145e3cc3205293be261ae00aa07c23ebd869dada437b99b31"
+  }
+}

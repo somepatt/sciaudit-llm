@@ -1,0 +1,1979 @@
+{
+  "run_id": "20261210T165025Z_3850e0f5",
+  "method": "agent",
+  "self_check": true,
+  "config": {
+    "provider": "openrouter",
+    "base_url": "https://openrouter.ai/api/v1",
+    "api_key_file": "~/.config/sciaudit-llm/openrouter.key",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "expected_provider": "DeepInfra",
+    "context_window": 262144,
+    "max_tokens": 1800,
+    "context_margin": 2048,
+    "temperature": 0,
+    "top_p": 1,
+    "seed": 42,
+    "enable_thinking": false,
+    "timeout_seconds": 180,
+    "top_k": 8,
+    "neighbors": 1,
+    "max_search_rounds": 2,
+    "baseline_context": "auto",
+    "max_run_cost_usd": 0.25,
+    "provider_preferences": {
+      "only": [
+        "deepinfra/fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true,
+      "max_price": {
+        "prompt": 0.2,
+        "completion": 0.6
+      }
+    }
+  },
+  "effective_base_url": "https://openrouter.ai/api/v1",
+  "prompt_version": "sciaudit-v2-structured",
+  "input": "/private/var/folders/df/93dq97gj2f7cyzjd_s3jcjs00000gn/T/sciaudit-frozen-44ehumqb/data/robustness/inputs.jsonl",
+  "output": "/Users/iliaprokofiev/Documents/ChatGPT/Study/sciaudit-llm/outputs/robustness_agent_run01.jsonl",
+  "input_sha256": "1b17177760bf62f95c9573b291e6fcc37548fb79e5d5cce120e01bdf4125bfd1",
+  "paper_sha256": {
+    "data/papers/PYATKIN2025_IFBENCH.json": "2dd28b8c32b4c55c9a0f58dad507085170b3d38367b050bb68e7b3e5f3b26035",
+    "data/robustness/papers/PYATKIN2025_IFBENCH_whitespace.json": "fc0789cc17ef9c5c041bcb5d89713b8cd51136c59e390bdd7920ed28822968aa",
+    "data/papers/HUA2025_PROMPT_SENSITIVITY.json": "3072d986d234fcbac2c2e7c15b9d21b19dceac00f8ff4184d6f8ea695f7259cc",
+    "data/robustness/papers/HUA2025_PROMPT_SENSITIVITY_whitespace.json": "3ae6f408c5d417905e6f1ee9c26150b3c59348305bba4fae0adb179ed2a113a6"
+  },
+  "code_sha256": {
+    "requirements.txt": "cb9e5058abe248be8579db704a1c9e30e655b30cb7d5dd093bebf97f44766591",
+    "run.py": "9d52e7b55f5469b361d9da2a49ba7e414668cb9147529076f453a0800d4267bf",
+    "schemas/claim_input.schema.json": "244255988e9b4d30bd6b5324d482292a8a2c08b3cfb6e9f34844f3f44b2f527f",
+    "schemas/paper.schema.json": "e656c76659e996e6f505f39b687610354a8c2f61a25322c55deaa318d84a96a1",
+    "schemas/prediction.schema.json": "9eee36003502beea2e587dff93c69f92828e406a44630a295f22d853cc2660c6",
+    "schemas/review.schema.json": "fcd1196c8f0a93cc703ba4ec332f28bad572d729f35fabeaa1c844a1ab4b2b1e",
+    "schemas/student_annotation.schema.json": "abd4518e489f838992489a7525dd0a845346b4af1413fab6c5dbd2fa7cb18d28",
+    "src/__init__.py": "4a16358e0df30040cf78b824cbc9683f4d320429d05a206a74727de0ac591389",
+    "src/agent.py": "e094d62667d60eccfe0752c1bde95c0b544a22ec03b3abdfeae5baf1662a8a31",
+    "src/baseline.py": "010cb9775600eaec39afdbd0ee1381e8712f6d9ed8048f1cd63d16303cd6b272",
+    "src/llm.py": "16e322c1c075d0fd9954152396a17cb8d6111738a33eefbeb7501168eaabd52a",
+    "src/metrics.py": "2ae9a26786709a3cea27909e1635814c0236530a45625f7a6c827b5d3cc3c163",
+    "src/paper_loader.py": "57f47948cce57ae6754e4caa2aba3ffcbbaa83355d7a97ed96dc1eb5bc17f62f",
+    "src/prompts.py": "5e16adab7277ff0abe16caed6b36264be69d4c6155bc1dc69fdac0d45e06c7aa",
+    "src/retrieval.py": "3c2c4d5a0a16d94ed0283a1459e36c5efd0dfa11ce904463abf909772cb931d8",
+    "src/validation.py": "6aac35c45d52f8cba0e5cfb391e272f9122b4f289df3f4c6c6294c18603dc875"
+  },
+  "python": "3.12.14",
+  "hostname": "Ilias-MacBook-Air-2.local",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "started_utc": "2026-12-10T16:50:25.957455+00:00",
+  "status": "complete",
+  "completed": 16,
+  "preflight_token_count_method": "utf8_byte_upper_estimate_with_framing",
+  "cost_note": "OpenRouter usage.cost: actual reported USD; conservative per-attempt budget reservations.",
+  "server_models": {
+    "data": [
+      {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+        "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "is_open_weight": true,
+        "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+        "created": 1792225624,
+        "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
+        "context_length": 1048576,
+        "architecture": {
+          "modality": "text+image->text",
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "DeepSeek",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0.000000045",
+          "completion": "0.00000025",
+          "input_cache_read": "0.0000000025"
+        },
+        "top_provider": {
+          "context_length": 1048576,
+          "max_completion_tokens": 943718,
+          "is_moderated": false
+        },
+        "per_request_limits": null,
+        "supported_parameters": [
+          "frequency_penalty",
+          "include_reasoning",
+          "logit_bias",
+          "logprobs",
+          "max_completion_tokens",
+          "max_tokens",
+          "min_p",
+          "parallel_tool_calls",
+          "presence_penalty",
+          "reasoning",
+          "reasoning_effort",
+          "repetition_penalty",
+          "response_format",
+          "seed",
+          "stop",
+          "strict_tool_schemas",
+          "structured_outputs",
+          "temperature",
+          "tool_choice",
+          "tools",
+          "top_k",
+          "top_logprobs",
+          "top_p"
+        ],
+        "default_parameters": {},
+        "supported_voices": null,
+        "knowledge_cutoff": null,
+        "expiration_date": null,
+        "links": {
+          "details": "/api/v1/models/deepseek/deepseek-v4.1-flash-20261017/endpoints"
+        },
+        "endpoints": [
+          "/api/v1/chat/completions",
+          "/api/v1/completions",
+          "/api/v1/messages",
+          "/api/v1/responses"
+        ],
+        "benchmarks": {
+          "design_arena": [
+            {
+              "arena": "agents",
+              "category": "spreadsheet",
+              "elo": 1286,
+              "win_rate": 47.8,
+              "rank": 9
+            },
+            {
+              "arena": "models",
+              "category": "3d",
+              "elo": 1327,
+              "win_rate": 48.4,
+              "rank": 16
+            },
+            {
+              "arena": "models",
+              "category": "asciiart",
+              "elo": 1200,
+              "win_rate": 46.8,
+              "rank": 27
+            },
+            {
+              "arena": "models",
+              "category": "codecategories",
+              "elo": 1342,
+              "win_rate": 48.6,
+              "rank": 23
+            },
+            {
+              "arena": "models",
+              "category": "dataviz",
+              "elo": 1287,
+              "win_rate": 55.1,
+              "rank": 20
+            },
+            {
+              "arena": "models",
+              "category": "gamedev",
+              "elo": 1242,
+              "win_rate": 44.4,
+              "rank": 34
+            },
+            {
+              "arena": "models",
+              "category": "svg",
+              "elo": 1289,
+              "win_rate": 50.1,
+              "rank": 22
+            },
+            {
+              "arena": "models",
+              "category": "uicomponent",
+              "elo": 1267,
+              "win_rate": 48.4,
+              "rank": 33
+            },
+            {
+              "arena": "models",
+              "category": "website",
+              "elo": 1339,
+              "win_rate": 50.8,
+              "rank": 20
+            }
+          ],
+          "artificial_analysis": {
+            "intelligence_index": 32,
+            "coding_index": null,
+            "agentic_index": null,
+            "finance_and_accounting_index": 42,
+            "strategy_and_ops_index": 49,
+            "legal_index": 38,
+            "healthcare_and_medical_index": 41,
+            "engineering_index": 37,
+            "economics_index": 38,
+            "cyber_index": 57,
+            "openness_index": 44,
+            "multilingual_index": null,
+            "decision_index": null
+          }
+        },
+        "reasoning": {
+          "mandatory": false,
+          "default_enabled": true,
+          "supported_efforts": [
+            "max",
+            "high",
+            "low",
+            "none"
+          ],
+          "default_effort": "high"
+        }
+      }
+    ]
+  },
+  "elapsed_seconds": 240.71895395801403,
+  "llm_calls": [
+    {
+      "instance_id": "PYATKIN2025_C01_paraphrase",
+      "stage": "plan",
+      "elapsed_seconds": 4.0029050830053166,
+      "usage": {
+        "prompt_tokens": 147,
+        "completion_tokens": 171,
+        "total_tokens": 318,
+        "cost": 6.468e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.468e-05,
+          "upstream_inference_prompt_cost": 1.4406e-05,
+          "upstream_inference_completions_cost": 5.0274e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 6.468e-05
+    },
+    {
+      "instance_id": "PYATKIN2025_C01_paraphrase",
+      "stage": "verify_1",
+      "elapsed_seconds": 2.67155075003393,
+      "usage": {
+        "prompt_tokens": 3669,
+        "completion_tokens": 188,
+        "total_tokens": 3857,
+        "cost": 0.000414834,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000414834,
+          "upstream_inference_prompt_cost": 0.000359562,
+          "upstream_inference_completions_cost": 5.5272e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.000414834
+    },
+    {
+      "instance_id": "PYATKIN2025_C01_paraphrase",
+      "stage": "self_check_1",
+      "elapsed_seconds": 4.401458416017704,
+      "usage": {
+        "prompt_tokens": 3988,
+        "completion_tokens": 354,
+        "total_tokens": 4342,
+        "cost": 0.00047056464,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00047056464,
+          "upstream_inference_prompt_cost": 0.00036648864,
+          "upstream_inference_completions_cost": 0.000104076
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00047056464
+    },
+    {
+      "instance_id": "PYATKIN2025_C01_format",
+      "stage": "plan",
+      "elapsed_seconds": 3.7877675829222426,
+      "usage": {
+        "prompt_tokens": 143,
+        "completion_tokens": 238,
+        "total_tokens": 381,
+        "cost": 8.3986e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 8.3986e-05,
+          "upstream_inference_prompt_cost": 1.4014e-05,
+          "upstream_inference_completions_cost": 6.9972e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 8.3986e-05
+    },
+    {
+      "instance_id": "PYATKIN2025_C01_format",
+      "stage": "verify_1",
+      "elapsed_seconds": 5.104499291977845,
+      "usage": {
+        "prompt_tokens": 4480,
+        "completion_tokens": 181,
+        "total_tokens": 4661,
+        "cost": 0.00046791864,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00046791864,
+          "upstream_inference_prompt_cost": 0.00041470464,
+          "upstream_inference_completions_cost": 5.3214e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00046791864
+    },
+    {
+      "instance_id": "PYATKIN2025_C01_format",
+      "stage": "self_check_1",
+      "elapsed_seconds": 3.7710334580624476,
+      "usage": {
+        "prompt_tokens": 4791,
+        "completion_tokens": 325,
+        "total_tokens": 5116,
+        "cost": 0.00052856496,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 384,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00052856496,
+          "upstream_inference_prompt_cost": 0.00043301496,
+          "upstream_inference_completions_cost": 9.555e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00052856496
+    },
+    {
+      "instance_id": "PYATKIN2025_C03_paraphrase",
+      "stage": "plan",
+      "elapsed_seconds": 4.204479167005047,
+      "usage": {
+        "prompt_tokens": 157,
+        "completion_tokens": 245,
+        "total_tokens": 402,
+        "cost": 8.7416e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 8.7416e-05,
+          "upstream_inference_prompt_cost": 1.5386e-05,
+          "upstream_inference_completions_cost": 7.203e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 8.7416e-05
+    },
+    {
+      "instance_id": "PYATKIN2025_C03_paraphrase",
+      "stage": "verify_1",
+      "elapsed_seconds": 3.4754233750281855,
+      "usage": {
+        "prompt_tokens": 3686,
+        "completion_tokens": 168,
+        "total_tokens": 3854,
+        "cost": 0.00038628464,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00038628464,
+          "upstream_inference_prompt_cost": 0.00033689264,
+          "upstream_inference_completions_cost": 4.9392e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00038628464
+    },
+    {
+      "instance_id": "PYATKIN2025_C03_paraphrase",
+      "stage": "self_check_1",
+      "elapsed_seconds": 5.32495212496724,
+      "usage": {
+        "prompt_tokens": 3985,
+        "completion_tokens": 349,
+        "total_tokens": 4334,
+        "cost": 0.00045663296,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 384,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00045663296,
+          "upstream_inference_prompt_cost": 0.00035402696,
+          "upstream_inference_completions_cost": 0.000102606
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00045663296
+    },
+    {
+      "instance_id": "PYATKIN2025_C03_format",
+      "stage": "plan",
+      "elapsed_seconds": 3.7611565000843257,
+      "usage": {
+        "prompt_tokens": 148,
+        "completion_tokens": 244,
+        "total_tokens": 392,
+        "cost": 8.624e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 8.624e-05,
+          "upstream_inference_prompt_cost": 1.4504e-05,
+          "upstream_inference_completions_cost": 7.1736e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 8.624e-05
+    },
+    {
+      "instance_id": "PYATKIN2025_C03_format",
+      "stage": "verify_1",
+      "elapsed_seconds": 3.4392450000159442,
+      "usage": {
+        "prompt_tokens": 4198,
+        "completion_tokens": 212,
+        "total_tokens": 4410,
+        "cost": 0.00044939664,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00044939664,
+          "upstream_inference_prompt_cost": 0.00038706864,
+          "upstream_inference_completions_cost": 6.2328e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00044939664
+    },
+    {
+      "instance_id": "PYATKIN2025_C03_format",
+      "stage": "self_check_1",
+      "elapsed_seconds": 5.320119124953635,
+      "usage": {
+        "prompt_tokens": 4540,
+        "completion_tokens": 374,
+        "total_tokens": 4914,
+        "cost": 0.00051837296,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 384,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00051837296,
+          "upstream_inference_prompt_cost": 0.00040841696,
+          "upstream_inference_completions_cost": 0.000109956
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00051837296
+    },
+    {
+      "instance_id": "PYATKIN2025_C03_format",
+      "stage": "verify_2",
+      "elapsed_seconds": 4.844282375066541,
+      "usage": {
+        "prompt_tokens": 8819,
+        "completion_tokens": 243,
+        "total_tokens": 9062,
+        "cost": 0.00089920096,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 384,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00089920096,
+          "upstream_inference_prompt_cost": 0.00082775896,
+          "upstream_inference_completions_cost": 7.1442e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00089920096
+    },
+    {
+      "instance_id": "PYATKIN2025_C03_format",
+      "stage": "self_check_2",
+      "elapsed_seconds": 4.896884708083235,
+      "usage": {
+        "prompt_tokens": 9192,
+        "completion_tokens": 497,
+        "total_tokens": 9689,
+        "cost": 0.00099826328,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 512,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00099826328,
+          "upstream_inference_prompt_cost": 0.00085214528,
+          "upstream_inference_completions_cost": 0.000146118
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00099826328
+    },
+    {
+      "instance_id": "PYATKIN2025_C05_paraphrase",
+      "stage": "plan",
+      "elapsed_seconds": 3.819684666930698,
+      "usage": {
+        "prompt_tokens": 176,
+        "completion_tokens": 206,
+        "total_tokens": 382,
+        "cost": 7.7812e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 7.7812e-05,
+          "upstream_inference_prompt_cost": 1.7248e-05,
+          "upstream_inference_completions_cost": 6.0564e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 7.7812e-05
+    },
+    {
+      "instance_id": "PYATKIN2025_C05_paraphrase",
+      "stage": "verify_1",
+      "elapsed_seconds": 2.46984562498983,
+      "usage": {
+        "prompt_tokens": 3558,
+        "completion_tokens": 156,
+        "total_tokens": 3714,
+        "cost": 0.00037021264,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00037021264,
+          "upstream_inference_prompt_cost": 0.00032434864,
+          "upstream_inference_completions_cost": 4.5864e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00037021264
+    },
+    {
+      "instance_id": "PYATKIN2025_C05_paraphrase",
+      "stage": "self_check_1",
+      "elapsed_seconds": 3.3289492500480264,
+      "usage": {
+        "prompt_tokens": 3845,
+        "completion_tokens": 311,
+        "total_tokens": 4156,
+        "cost": 0.00043174096,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 384,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00043174096,
+          "upstream_inference_prompt_cost": 0.00034030696,
+          "upstream_inference_completions_cost": 9.1434e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00043174096
+    },
+    {
+      "instance_id": "PYATKIN2025_C05_format",
+      "stage": "plan",
+      "elapsed_seconds": 2.607683749985881,
+      "usage": {
+        "prompt_tokens": 168,
+        "completion_tokens": 187,
+        "total_tokens": 355,
+        "cost": 7.1442e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 7.1442e-05,
+          "upstream_inference_prompt_cost": 1.6464e-05,
+          "upstream_inference_completions_cost": 5.4978e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 7.1442e-05
+    },
+    {
+      "instance_id": "PYATKIN2025_C05_format",
+      "stage": "verify_1",
+      "elapsed_seconds": 2.5324684999650344,
+      "usage": {
+        "prompt_tokens": 4507,
+        "completion_tokens": 199,
+        "total_tokens": 4706,
+        "cost": 0.00047585664,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00047585664,
+          "upstream_inference_prompt_cost": 0.00041735064,
+          "upstream_inference_completions_cost": 5.8506e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00047585664
+    },
+    {
+      "instance_id": "PYATKIN2025_C05_format",
+      "stage": "self_check_1",
+      "elapsed_seconds": 3.388615124975331,
+      "usage": {
+        "prompt_tokens": 4836,
+        "completion_tokens": 296,
+        "total_tokens": 5132,
+        "cost": 0.00052444896,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 384,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00052444896,
+          "upstream_inference_prompt_cost": 0.00043742496,
+          "upstream_inference_completions_cost": 8.7024e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00052444896
+    },
+    {
+      "instance_id": "PYATKIN2025_C06_paraphrase",
+      "stage": "plan",
+      "elapsed_seconds": 3.5276457079453394,
+      "usage": {
+        "prompt_tokens": 153,
+        "completion_tokens": 188,
+        "total_tokens": 341,
+        "cost": 7.0266e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 7.0266e-05,
+          "upstream_inference_prompt_cost": 1.4994e-05,
+          "upstream_inference_completions_cost": 5.5272e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 7.0266e-05
+    },
+    {
+      "instance_id": "PYATKIN2025_C06_paraphrase",
+      "stage": "verify_1",
+      "elapsed_seconds": 4.792751166038215,
+      "usage": {
+        "prompt_tokens": 3080,
+        "completion_tokens": 191,
+        "total_tokens": 3271,
+        "cost": 0.00033365864,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00033365864,
+          "upstream_inference_prompt_cost": 0.00027750464,
+          "upstream_inference_completions_cost": 5.6154e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00033365864
+    },
+    {
+      "instance_id": "PYATKIN2025_C06_paraphrase",
+      "stage": "self_check_1",
+      "elapsed_seconds": 3.9948860419681296,
+      "usage": {
+        "prompt_tokens": 3401,
+        "completion_tokens": 320,
+        "total_tokens": 3721,
+        "cost": 0.00039087496,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 384,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00039087496,
+          "upstream_inference_prompt_cost": 0.00029679496,
+          "upstream_inference_completions_cost": 9.408e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00039087496
+    },
+    {
+      "instance_id": "PYATKIN2025_C06_format",
+      "stage": "plan",
+      "elapsed_seconds": 3.372542791068554,
+      "usage": {
+        "prompt_tokens": 146,
+        "completion_tokens": 179,
+        "total_tokens": 325,
+        "cost": 6.6934e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.6934e-05,
+          "upstream_inference_prompt_cost": 1.4308e-05,
+          "upstream_inference_completions_cost": 5.2626e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 6.6934e-05
+    },
+    {
+      "instance_id": "PYATKIN2025_C06_format",
+      "stage": "verify_1",
+      "elapsed_seconds": 4.033994000055827,
+      "usage": {
+        "prompt_tokens": 4629,
+        "completion_tokens": 166,
+        "total_tokens": 4795,
+        "cost": 0.00047811064,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00047811064,
+          "upstream_inference_prompt_cost": 0.00042930664,
+          "upstream_inference_completions_cost": 4.8804e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00047811064
+    },
+    {
+      "instance_id": "PYATKIN2025_C06_format",
+      "stage": "self_check_1",
+      "elapsed_seconds": 3.7330242089228705,
+      "usage": {
+        "prompt_tokens": 4925,
+        "completion_tokens": 331,
+        "total_tokens": 5256,
+        "cost": 0.00054346096,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 384,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00054346096,
+          "upstream_inference_prompt_cost": 0.00044614696,
+          "upstream_inference_completions_cost": 9.7314e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00054346096
+    },
+    {
+      "instance_id": "HUA2025_V2_C01_paraphrase",
+      "stage": "plan",
+      "elapsed_seconds": 3.5783066659932956,
+      "usage": {
+        "prompt_tokens": 190,
+        "completion_tokens": 193,
+        "total_tokens": 383,
+        "cost": 7.5362e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 7.5362e-05,
+          "upstream_inference_prompt_cost": 1.862e-05,
+          "upstream_inference_completions_cost": 5.6742e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 7.5362e-05
+    },
+    {
+      "instance_id": "HUA2025_V2_C01_paraphrase",
+      "stage": "verify_1",
+      "elapsed_seconds": 3.266076375031844,
+      "usage": {
+        "prompt_tokens": 3190,
+        "completion_tokens": 281,
+        "total_tokens": 3471,
+        "cost": 0.00037089864,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00037089864,
+          "upstream_inference_prompt_cost": 0.00028828464,
+          "upstream_inference_completions_cost": 8.2614e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00037089864
+    },
+    {
+      "instance_id": "HUA2025_V2_C01_paraphrase",
+      "stage": "self_check_1",
+      "elapsed_seconds": 5.566323166945949,
+      "usage": {
+        "prompt_tokens": 3601,
+        "completion_tokens": 504,
+        "total_tokens": 4105,
+        "cost": 0.00046457096,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 384,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00046457096,
+          "upstream_inference_prompt_cost": 0.00031639496,
+          "upstream_inference_completions_cost": 0.000148176
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00046457096
+    },
+    {
+      "instance_id": "HUA2025_V2_C01_format",
+      "stage": "plan",
+      "elapsed_seconds": 7.8598127498989925,
+      "usage": {
+        "prompt_tokens": 190,
+        "completion_tokens": 256,
+        "total_tokens": 446,
+        "cost": 9.3884e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 9.3884e-05,
+          "upstream_inference_prompt_cost": 1.862e-05,
+          "upstream_inference_completions_cost": 7.5264e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 9.3884e-05
+    },
+    {
+      "instance_id": "HUA2025_V2_C01_format",
+      "stage": "verify_1",
+      "elapsed_seconds": 4.8706647920189425,
+      "usage": {
+        "prompt_tokens": 3898,
+        "completion_tokens": 286,
+        "total_tokens": 4184,
+        "cost": 0.00044175264,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00044175264,
+          "upstream_inference_prompt_cost": 0.00035766864,
+          "upstream_inference_completions_cost": 8.4084e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00044175264
+    },
+    {
+      "instance_id": "HUA2025_V2_C01_format",
+      "stage": "self_check_1",
+      "elapsed_seconds": 5.845610082964413,
+      "usage": {
+        "prompt_tokens": 4314,
+        "completion_tokens": 571,
+        "total_tokens": 4885,
+        "cost": 0.00055414296,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 384,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00055414296,
+          "upstream_inference_prompt_cost": 0.00038626896,
+          "upstream_inference_completions_cost": 0.000167874
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00055414296
+    },
+    {
+      "instance_id": "HUA2025_V2_C03_paraphrase",
+      "stage": "plan",
+      "elapsed_seconds": 3.4804405419854447,
+      "usage": {
+        "prompt_tokens": 193,
+        "completion_tokens": 229,
+        "total_tokens": 422,
+        "cost": 8.624e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 8.624e-05,
+          "upstream_inference_prompt_cost": 1.8914e-05,
+          "upstream_inference_completions_cost": 6.7326e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 8.624e-05
+    },
+    {
+      "instance_id": "HUA2025_V2_C03_paraphrase",
+      "stage": "verify_1",
+      "elapsed_seconds": 3.383981207967736,
+      "usage": {
+        "prompt_tokens": 3348,
+        "completion_tokens": 284,
+        "total_tokens": 3632,
+        "cost": 0.00038726464,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00038726464,
+          "upstream_inference_prompt_cost": 0.00030376864,
+          "upstream_inference_completions_cost": 8.3496e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00038726464
+    },
+    {
+      "instance_id": "HUA2025_V2_C03_paraphrase",
+      "stage": "self_check_1",
+      "elapsed_seconds": 8.275187666993588,
+      "usage": {
+        "prompt_tokens": 3762,
+        "completion_tokens": 565,
+        "total_tokens": 4327,
+        "cost": 0.00049828296,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 384,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00049828296,
+          "upstream_inference_prompt_cost": 0.00033217296,
+          "upstream_inference_completions_cost": 0.00016611
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00049828296
+    },
+    {
+      "instance_id": "HUA2025_V2_C03_paraphrase",
+      "stage": "verify_2",
+      "elapsed_seconds": 4.408208000008017,
+      "usage": {
+        "prompt_tokens": 5620,
+        "completion_tokens": 257,
+        "total_tokens": 5877,
+        "cost": 0.00058981496,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 384,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00058981496,
+          "upstream_inference_prompt_cost": 0.00051425696,
+          "upstream_inference_completions_cost": 7.5558e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00058981496
+    },
+    {
+      "instance_id": "HUA2025_V2_C03_paraphrase",
+      "stage": "self_check_2",
+      "elapsed_seconds": 5.172324207960628,
+      "usage": {
+        "prompt_tokens": 6007,
+        "completion_tokens": 480,
+        "total_tokens": 6487,
+        "cost": 0.00068113528,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 512,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00068113528,
+          "upstream_inference_prompt_cost": 0.00054001528,
+          "upstream_inference_completions_cost": 0.00014112
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00068113528
+    },
+    {
+      "instance_id": "HUA2025_V2_C03_format",
+      "stage": "plan",
+      "elapsed_seconds": 4.630128417047672,
+      "usage": {
+        "prompt_tokens": 183,
+        "completion_tokens": 226,
+        "total_tokens": 409,
+        "cost": 8.4378e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 8.4378e-05,
+          "upstream_inference_prompt_cost": 1.7934e-05,
+          "upstream_inference_completions_cost": 6.6444e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 8.4378e-05
+    },
+    {
+      "instance_id": "HUA2025_V2_C03_format",
+      "stage": "verify_1",
+      "elapsed_seconds": 5.879735916038044,
+      "usage": {
+        "prompt_tokens": 4302,
+        "completion_tokens": 189,
+        "total_tokens": 4491,
+        "cost": 0.00045282664,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00045282664,
+          "upstream_inference_prompt_cost": 0.00039726064,
+          "upstream_inference_completions_cost": 5.5566e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00045282664
+    },
+    {
+      "instance_id": "HUA2025_V2_C03_format",
+      "stage": "self_check_1",
+      "elapsed_seconds": 5.5768633330008015,
+      "usage": {
+        "prompt_tokens": 4621,
+        "completion_tokens": 401,
+        "total_tokens": 5022,
+        "cost": 0.00053424896,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 384,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00053424896,
+          "upstream_inference_prompt_cost": 0.00041635496,
+          "upstream_inference_completions_cost": 0.000117894
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00053424896
+    },
+    {
+      "instance_id": "HUA2025_V2_C03_format",
+      "stage": "verify_2",
+      "elapsed_seconds": 3.982014749897644,
+      "usage": {
+        "prompt_tokens": 7138,
+        "completion_tokens": 252,
+        "total_tokens": 7390,
+        "cost": 0.00073710896,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 384,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00073710896,
+          "upstream_inference_prompt_cost": 0.00066302096,
+          "upstream_inference_completions_cost": 7.4088e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00073710896
+    },
+    {
+      "instance_id": "HUA2025_V2_C03_format",
+      "stage": "self_check_2",
+      "elapsed_seconds": 4.257579208002426,
+      "usage": {
+        "prompt_tokens": 7520,
+        "completion_tokens": 373,
+        "total_tokens": 7893,
+        "cost": 0.00079795128,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 512,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00079795128,
+          "upstream_inference_prompt_cost": 0.00068828928,
+          "upstream_inference_completions_cost": 0.000109662
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00079795128
+    },
+    {
+      "instance_id": "HUA2025_V2_C05_paraphrase",
+      "stage": "plan",
+      "elapsed_seconds": 3.108427458908409,
+      "usage": {
+        "prompt_tokens": 200,
+        "completion_tokens": 198,
+        "total_tokens": 398,
+        "cost": 7.7812e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 7.7812e-05,
+          "upstream_inference_prompt_cost": 1.96e-05,
+          "upstream_inference_completions_cost": 5.8212e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 7.7812e-05
+    },
+    {
+      "instance_id": "HUA2025_V2_C05_paraphrase",
+      "stage": "verify_1",
+      "elapsed_seconds": 4.048701041028835,
+      "usage": {
+        "prompt_tokens": 2696,
+        "completion_tokens": 164,
+        "total_tokens": 2860,
+        "cost": 0.00028808864,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00028808864,
+          "upstream_inference_prompt_cost": 0.00023987264,
+          "upstream_inference_completions_cost": 4.8216e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00028808864
+    },
+    {
+      "instance_id": "HUA2025_V2_C05_paraphrase",
+      "stage": "self_check_1",
+      "elapsed_seconds": 3.4893219579244033,
+      "usage": {
+        "prompt_tokens": 2990,
+        "completion_tokens": 368,
+        "total_tokens": 3358,
+        "cost": 0.00036470896,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 384,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00036470896,
+          "upstream_inference_prompt_cost": 0.00025651696,
+          "upstream_inference_completions_cost": 0.000108192
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00036470896
+    },
+    {
+      "instance_id": "HUA2025_V2_C05_format",
+      "stage": "plan",
+      "elapsed_seconds": 2.888664000085555,
+      "usage": {
+        "prompt_tokens": 192,
+        "completion_tokens": 188,
+        "total_tokens": 380,
+        "cost": 7.4088e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 7.4088e-05,
+          "upstream_inference_prompt_cost": 1.8816e-05,
+          "upstream_inference_completions_cost": 5.5272e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 7.4088e-05
+    },
+    {
+      "instance_id": "HUA2025_V2_C05_format",
+      "stage": "verify_1",
+      "elapsed_seconds": 2.6533063750248402,
+      "usage": {
+        "prompt_tokens": 2974,
+        "completion_tokens": 166,
+        "total_tokens": 3140,
+        "cost": 0.00031592064,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00031592064,
+          "upstream_inference_prompt_cost": 0.00026711664,
+          "upstream_inference_completions_cost": 4.8804e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00031592064
+    },
+    {
+      "instance_id": "HUA2025_V2_C05_format",
+      "stage": "self_check_1",
+      "elapsed_seconds": 5.373085709055886,
+      "usage": {
+        "prompt_tokens": 3270,
+        "completion_tokens": 314,
+        "total_tokens": 3584,
+        "cost": 0.00037627296,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 384,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00037627296,
+          "upstream_inference_prompt_cost": 0.00028395696,
+          "upstream_inference_completions_cost": 9.2316e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00037627296
+    },
+    {
+      "instance_id": "HUA2025_V2_C06_paraphrase",
+      "stage": "plan",
+      "elapsed_seconds": 3.161617457983084,
+      "usage": {
+        "prompt_tokens": 185,
+        "completion_tokens": 176,
+        "total_tokens": 361,
+        "cost": 6.9874e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 6.9874e-05,
+          "upstream_inference_prompt_cost": 1.813e-05,
+          "upstream_inference_completions_cost": 5.1744e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 6.9874e-05
+    },
+    {
+      "instance_id": "HUA2025_V2_C06_paraphrase",
+      "stage": "verify_1",
+      "elapsed_seconds": 3.4620908750221133,
+      "usage": {
+        "prompt_tokens": 3332,
+        "completion_tokens": 201,
+        "total_tokens": 3533,
+        "cost": 0.00036129464,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00036129464,
+          "upstream_inference_prompt_cost": 0.00030220064,
+          "upstream_inference_completions_cost": 5.9094e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00036129464
+    },
+    {
+      "instance_id": "HUA2025_V2_C06_paraphrase",
+      "stage": "self_check_1",
+      "elapsed_seconds": 4.037404124974273,
+      "usage": {
+        "prompt_tokens": 3664,
+        "completion_tokens": 407,
+        "total_tokens": 4071,
+        "cost": 0.00044222696,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 384,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00044222696,
+          "upstream_inference_prompt_cost": 0.00032256896,
+          "upstream_inference_completions_cost": 0.000119658
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00044222696
+    },
+    {
+      "instance_id": "HUA2025_V2_C06_format",
+      "stage": "plan",
+      "elapsed_seconds": 3.8196969580603763,
+      "usage": {
+        "prompt_tokens": 178,
+        "completion_tokens": 217,
+        "total_tokens": 395,
+        "cost": 8.1242e-05,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 8.1242e-05,
+          "upstream_inference_prompt_cost": 1.7444e-05,
+          "upstream_inference_completions_cost": 6.3798e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 8.1242e-05
+    },
+    {
+      "instance_id": "HUA2025_V2_C06_format",
+      "stage": "verify_1",
+      "elapsed_seconds": 3.86475812504068,
+      "usage": {
+        "prompt_tokens": 3767,
+        "completion_tokens": 225,
+        "total_tokens": 3992,
+        "cost": 0.00041098064,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00041098064,
+          "upstream_inference_prompt_cost": 0.00034483064,
+          "upstream_inference_completions_cost": 6.615e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00041098064
+    },
+    {
+      "instance_id": "HUA2025_V2_C06_format",
+      "stage": "self_check_1",
+      "elapsed_seconds": 4.912850874941796,
+      "usage": {
+        "prompt_tokens": 4122,
+        "completion_tokens": 468,
+        "total_tokens": 4590,
+        "cost": 0.00050504496,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 384,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00050504496,
+          "upstream_inference_prompt_cost": 0.00036745296,
+          "upstream_inference_completions_cost": 0.000137592
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "system_fingerprint": null,
+      "provider": "DeepInfra",
+      "cost_usd": 0.00050504496
+    }
+  ],
+  "generation_calls": 54,
+  "generation_attempts": 54,
+  "tokenization_calls": 0,
+  "total_prompt_tokens": 171014,
+  "total_completion_tokens": 14958,
+  "total_cost_usd": 0.019964591360000002,
+  "reserved_upper_cost_usd": 0.20198319999999997
+}

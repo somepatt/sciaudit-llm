@@ -1,0 +1,42 @@
+{
+  "recorded_utc": "2026-12-10T18:30:23.919715+00:00",
+  "dataset_version": "p25_p50v2_c04_table1_20261210",
+  "instance_id": "PYATKIN2025_C04",
+  "old_eids": [
+    "b0042"
+  ],
+  "new_eids": [
+    "b0041"
+  ],
+  "source": "Table 1, PDF p.5, Generalizing Verifiable Instruction Following",
+  "source_values": {
+    "constraints_1": {
+      "IFEval": 71.2,
+      "IFBench": 48.9
+    },
+    "constraints_2": {
+      "IFEval": 79.9,
+      "IFBench": 53.1
+    }
+  },
+  "rationale": "В Table 1 при переходе от одного к двум ограничениям IFEval растёт с 71,2 до 79,9, а IFBench — с 48,9 до 53,1. Это подтверждает улучшение на обоих бенчмарках; при дальнейшем увеличении числа ограничений рост не является монотонным.",
+  "evidence_selection_origin": "Correction proposed and executed by Codex at explicit user request, after model runs; not backdated as original unaided manual evidence.",
+  "other_evidence_sets_unchanged": true,
+  "verdicts_unchanged": true,
+  "reference_links": 24,
+  "manual_status": "Only existing AI-assisted draft changed; canonical manual unchanged.",
+  "partner_review_status": "Prior cross-review roles retained; no new independent partner review of this substitution claimed.",
+  "protected_sha256": {
+    "data/submission/llm_raw.jsonl": "c18caa892ae9170af6b56985a75b538c3ccc66bfe424b9e1f03e811f09fcc63e",
+    "data/submission/agent_raw.jsonl": "5cd3894a124c2ad30297825729fe07be4dc0ab5fdf77cae747d5c3aaf68bf35c",
+    "data/submission/llm_corrected.jsonl": "8c0e806ddbe76c8f4e37bf215a714476c1a815f0f05dd17262f894ec78835ecd",
+    "data/submission/agent_corrected.jsonl": "9a981650be7a0e7bb35df07af2035aab59aa19a83f534435c60fb51ffdd6902a",
+    "data/submission/manual.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/robustness/predictions.jsonl": "08d4c713010786d4fb1d11f28305c500ca6bc26a7cd0d7b73573a2e17ce04858",
+    "data/robustness/original_predictions.jsonl": "25cdff731502fd76adc1f36add003cb42df82575a064f7a24cc093f223feaec4",
+    "data/robustness/final_snapshot.jsonl": "45fce762d7611f20728112a0d690bf2f6d63dc5b53fe96b13bcc545d02affb10",
+    "data/robustness/execution_snapshot.json": "0e7f67aab8a03fde918438375bf64719a2002a1ab22a7fe9c14b5ada82c75fcf"
+  },
+  "previous_version": "data/experiments/evidence_user_only_20261210/manifest.json",
+  "new_model_calls": 0
+}

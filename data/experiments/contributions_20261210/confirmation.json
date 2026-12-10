@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-12-10T20:21:54.048216+00:00",
+  "contributors": [
+    "somepatt",
+    "ks_go"
+  ],
+  "authorship": "joint",
+  "components": [
+    {
+      "path": "scripts/prepare_papers.py",
+      "scope": "PDF splitting into source-bound text/table/caption blocks with stable IDs"
+    },
+    {
+      "path": "src/retrieval.py",
+      "scope": "BM25 chunk search, ranking and neighboring context selection"
+    }
+  ],
+  "additional_work": [
+    "algorithm selection",
+    "code validation"
+  ],
+  "basis": "Participant confirmation",
+  "individual_module_split": "Not assigned; both components recorded as joint work.",
+  "ai_assistance_retained": true,
+  "historical_commits_reattributed": false,
+  "executable_code_changed": false
+}

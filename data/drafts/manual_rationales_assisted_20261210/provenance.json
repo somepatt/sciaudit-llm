@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-12-10T18:25:58.999793+00:00",
+  "rationale_author": "Codex",
+  "evidence_selection_authors": [
+    "somepatt",
+    "ks_go"
+  ],
+  "provenance": "Explanations drafted now from user-selected evidence, after model outputs were available. This is not an unaided pre-model manual baseline. annotator_id denotes the owner of the claim/evidence selection; it does not assert sole authorship of the draft explanation.",
+  "canonical_manual_changed": false,
+  "human_review_of_new_explanations_recorded": false,
+  "human_minutes_fabricated": false,
+  "verdict_policy": "Previously agreed labels carried forward as draft labels; no relabeling, new gold, or metric changes.",
+  "unresolved_support_limits": {
+    "PYATKIN2025_C02": "Selected b0009 directly states overfitting and saturation but does not separately show unseen-constraint evaluation."
+  },
+  "source_reference": "data/experiments/evidence_c04_table1_20261210/evidence_mapping.jsonl",
+  "source_gold_sha256": "8f830cbca74c1558312611ba688f76ef9a9dc5697361f3fec11068a55aa51a47",
+  "evidence_amendment": "data/experiments/evidence_c04_table1_20261210/confirmation.json"
+}

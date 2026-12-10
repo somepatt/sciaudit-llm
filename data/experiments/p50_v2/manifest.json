@@ -1,0 +1,128 @@
+{
+  "status": "complete",
+  "claim_set_version": "HUA2025_V2",
+  "prepared_utc": "2026-12-10T14:53:51.750442+00:00",
+  "claims": 6,
+  "input_language": "Russian, exactly the user-supplied Russian claims",
+  "claim_languages_saved": [
+    "Russian",
+    "English"
+  ],
+  "short_quotes_sent_to_model": false,
+  "human_evidence_sent_to_model": false,
+  "human_verdicts_sent_to_model": false,
+  "previous_dataset": "Original HUA2025_C01..C06 remain in archived inputs/outputs. Current submission uses V2; previous submission is archived with hashes in the consensus confirmation.",
+  "evaluation_note": "Revised claim set after prior article results were already discussed; not represented as a newly blinded held-out article. No prompts/algorithm tuned for these six new claims.",
+  "runtime": "experiments/frozen-v1",
+  "runtime_reason": "Use exactly the original inference code for both methods, preserving comparability with the first article and earlier runs. Maintenance fixes at repository root are not substituted silently.",
+  "source_runtime_sha256": {
+    "requirements.txt": "cb9e5058abe248be8579db704a1c9e30e655b30cb7d5dd093bebf97f44766591",
+    "run.py": "9d52e7b55f5469b361d9da2a49ba7e414668cb9147529076f453a0800d4267bf",
+    "schemas/claim_input.schema.json": "244255988e9b4d30bd6b5324d482292a8a2c08b3cfb6e9f34844f3f44b2f527f",
+    "schemas/paper.schema.json": "e656c76659e996e6f505f39b687610354a8c2f61a25322c55deaa318d84a96a1",
+    "schemas/prediction.schema.json": "9eee36003502beea2e587dff93c69f92828e406a44630a295f22d853cc2660c6",
+    "schemas/review.schema.json": "fcd1196c8f0a93cc703ba4ec332f28bad572d729f35fabeaa1c844a1ab4b2b1e",
+    "schemas/student_annotation.schema.json": "abd4518e489f838992489a7525dd0a845346b4af1413fab6c5dbd2fa7cb18d28",
+    "src/__init__.py": "4a16358e0df30040cf78b824cbc9683f4d320429d05a206a74727de0ac591389",
+    "src/agent.py": "e094d62667d60eccfe0752c1bde95c0b544a22ec03b3abdfeae5baf1662a8a31",
+    "src/baseline.py": "010cb9775600eaec39afdbd0ee1381e8712f6d9ed8048f1cd63d16303cd6b272",
+    "src/llm.py": "16e322c1c075d0fd9954152396a17cb8d6111738a33eefbeb7501168eaabd52a",
+    "src/metrics.py": "2ae9a26786709a3cea27909e1635814c0236530a45625f7a6c827b5d3cc3c163",
+    "src/paper_loader.py": "57f47948cce57ae6754e4caa2aba3ffcbbaa83355d7a97ed96dc1eb5bc17f62f",
+    "src/prompts.py": "5e16adab7277ff0abe16caed6b36264be69d4c6155bc1dc69fdac0d45e06c7aa",
+    "src/retrieval.py": "3c2c4d5a0a16d94ed0283a1459e36c5efd0dfa11ce904463abf909772cb931d8",
+    "src/validation.py": "6aac35c45d52f8cba0e5cfb391e272f9122b4f289df3f4c6c6294c18603dc875"
+  },
+  "config": "configs/openrouter-deepseek.json",
+  "config_sha256": "0beaedc12ef06b94411517306d71a3472559636321fe2bd499c9e0e9ffac8711",
+  "inputs": "data/experiments/p50_v2/inputs.jsonl",
+  "input_sha256": "d1b88613b1be6b954d4655190e4ffd6c6bbb8830445f8bd7b139785b2429166e",
+  "paper_sha256": "3072d986d234fcbac2c2e7c15b9d21b19dceac00f8ff4184d6f8ea695f7259cc",
+  "outputs": {
+    "baseline": "data/experiments/p50_v2/llm_raw.jsonl",
+    "agent": "data/experiments/p50_v2/agent_raw.jsonl"
+  },
+  "max_cost_per_run_usd": 0.25,
+  "protected_sha256": {
+    "data/submission/inputs.jsonl": "aed41585951304e683673e35d845b1cc11ec9a62640d599a04c3e9864255a8f2",
+    "data/submission/manual.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/submission/llm_raw.jsonl": "cc53f9e962a91837865c5c36ec6a56cea1e05b3d2638cb921779a2b4f745ed52",
+    "data/submission/agent_raw.jsonl": "3c5e8afd26bc8dbdd7436fcc8172ec8593920d1b71bd39917c13492f2367bf17",
+    "data/submission/llm_corrected.jsonl": "18aa24909e089cd05c3558986b15c4e9cba6ca5a5b8fb4ffcca35d299a22c57e",
+    "data/submission/agent_corrected.jsonl": "d48687149eb9d2bd830db392beae38493c4adc9a60598741de6106036387d749",
+    "data/submission/reviews.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/submission/final_annotations.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/robustness/protocol.json": "ead4e1d90e77db25471ec6b4141b43cf609436eada9b5fa07b170d0db798ecc8",
+    "data/robustness/manifest.jsonl": "e73e40f4853a14c0c124f81183a4dbfa5be7c3a2ffee6160d199ef70107e76c7"
+  },
+  "completed_utc": "2026-12-10T14:57:41.412937+00:00",
+  "runs": [
+    {
+      "method": "baseline",
+      "run_id": "20261210T145400Z_9761716f",
+      "run_log": "logs/20261210T145400Z_9761716f/run.json",
+      "run_log_sha256": "c765ccffa4f23d23c0f193e3af3c21bcce9ee32209b986da294d9ddba52fa6cc",
+      "input_sha256": "d1b88613b1be6b954d4655190e4ffd6c6bbb8830445f8bd7b139785b2429166e",
+      "output": "data/experiments/p50_v2/llm_raw.jsonl",
+      "output_sha256": "1ccda8d28f05d4529af6285ab6fb11431ae24252d61b38bf39b66405d344d6a9",
+      "instances": 6,
+      "generation_calls": 6,
+      "prompt_tokens": 106735,
+      "completion_tokens": 1528,
+      "cost_usd": 0.010763249840000001,
+      "elapsed_seconds": 25.16603970795404
+    },
+    {
+      "method": "agent",
+      "run_id": "20261210T145400Z_22dbd03d",
+      "run_log": "logs/20261210T145400Z_22dbd03d/run.json",
+      "run_log_sha256": "19a793b66b0b2ed68d63033efafdba854b1756562a0dd32ed7d0705c4169fa50",
+      "input_sha256": "d1b88613b1be6b954d4655190e4ffd6c6bbb8830445f8bd7b139785b2429166e",
+      "output": "data/experiments/p50_v2/agent_raw.jsonl",
+      "output_sha256": "c44cb844387f758b7fff810246351b5e07004a58400f1f0cef8415e17c9d6382",
+      "instances": 6,
+      "generation_calls": 20,
+      "prompt_tokens": 50757,
+      "completion_tokens": 5806,
+      "cost_usd": 0.006157939760000001,
+      "elapsed_seconds": 86.58037274994422
+    }
+  ],
+  "total_cost_usd": 0.0169211896,
+  "raw_outputs_validated": true,
+  "gold_metrics_computed": true,
+  "human_review_status": "User attested cross-review and agreement; participants somepatt and ks_go. See consensus confirmation. Original evidence receipt records retain their historical pending status.",
+  "review_artifacts": [
+    {
+      "path": "reports/p50_v2_model_review.html",
+      "sha256": "c164febcf938d5112a5531ed0bb4f8f4aa274f58cd0fe83689ab1dab86d00813"
+    },
+    {
+      "path": "reports/p50_v2_model_review.txt",
+      "sha256": "609c92cbef4e70d4e90caa7d04b7128e1d0fda92caf2f6ca4326fdd3c2a34c57"
+    }
+  ],
+  "review_validation": {
+    "payload_matches_full_paper_and_raw_outputs": true,
+    "text_copy_contains_all_12_explanations": true,
+    "human_confirmations_recorded": 0,
+    "browser_preview": "Blocked by local file URL policy; no alternative browser access attempted. Static HTML fallback and plain-text copy supplied.",
+    "javascript_syntax": "checked with node:vm compilation; browser execution not verified"
+  },
+  "user_verdict_approvals": {
+    "path": "data/experiments/p50_v2/user_verdict_approvals.jsonl",
+    "count": 6,
+    "scope": "verdicts and user-supplied evidence, mapped to corpus IDs",
+    "sha256": "cc725647c7f9968fc921ac018253648c0d0eeb2c7f4685409137a238500fa978"
+  },
+  "human_evidence": {
+    "manifest": "data/experiments/p50_v2/human_evidence/manifest.json",
+    "records": "data/experiments/p50_v2/human_evidence/records.jsonl",
+    "count": 6,
+    "rationale_status": "Assistant drafts subsequently accepted in user-attested team consensus"
+  },
+  "manual_status_at_generation": "User will supply evidence later. No manual judgments or timings have been inferred.",
+  "protected_sha256_note": "Historical hashes at V2 generation, not assertions about current active paths. Pre-consensus submission bytes are archived in data/experiments/submission_before_consensus_20261210T160836Z/.",
+  "team_consensus": "data/experiments/p25_p50v2_consensus_20261210/confirmation.json",
+  "current_metrics": "reports/results_current.json"
+}

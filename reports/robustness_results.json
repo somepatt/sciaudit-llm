@@ -1,0 +1,946 @@
+{
+  "gold_accuracy_available": true,
+  "results": {
+    "claim_paraphrase": {
+      "n": 8,
+      "verdict_unchanged_count": 6,
+      "verdict_unchanged_fraction": 0.75,
+      "evidence_set_unchanged_count": 2,
+      "evidence_set_unchanged_fraction": 0.25,
+      "original_quality": {
+        "n": 8,
+        "correct": 6,
+        "accuracy": 0.75,
+        "gold_distribution": {
+          "warranted": 7,
+          "overclaimed": 1
+        },
+        "macro_f1_all_four_labels": 0.21428571428571427,
+        "f1_per_class": {
+          "warranted": 0.8571428571428571,
+          "overclaimed": 0.0,
+          "contradicted": 0.0,
+          "insufficient": 0.0
+        },
+        "errors_by_gold_class": {
+          "warranted": 1,
+          "overclaimed": 1,
+          "contradicted": 0,
+          "insufficient": 0
+        },
+        "confusion_gold_rows_predicted_columns": {
+          "warranted": {
+            "warranted": 6,
+            "overclaimed": 1,
+            "contradicted": 0,
+            "insufficient": 0
+          },
+          "overclaimed": {
+            "warranted": 1,
+            "overclaimed": 0,
+            "contradicted": 0,
+            "insufficient": 0
+          },
+          "contradicted": {
+            "warranted": 0,
+            "overclaimed": 0,
+            "contradicted": 0,
+            "insufficient": 0
+          },
+          "insufficient": {
+            "warranted": 0,
+            "overclaimed": 0,
+            "contradicted": 0,
+            "insufficient": 0
+          }
+        },
+        "evidence_micro": {
+          "hits": 16,
+          "retrieved": 35,
+          "relevant": 31,
+          "precision": 0.45714285714285713,
+          "recall": 0.5161290322580645
+        },
+        "evidence_exact_matches": 2,
+        "evidence_exact_match_rate": 0.25,
+        "per_instance": [
+          {
+            "instance_id": "PYATKIN2025_C01",
+            "verdict_correct": true,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 1,
+            "retrieved": 3,
+            "relevant": 3,
+            "evidence_exact_match": false
+          },
+          {
+            "instance_id": "PYATKIN2025_C03",
+            "verdict_correct": false,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "overclaimed",
+            "evidence_hits": 2,
+            "retrieved": 5,
+            "relevant": 5,
+            "evidence_exact_match": false
+          },
+          {
+            "instance_id": "PYATKIN2025_C05",
+            "verdict_correct": true,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 3,
+            "retrieved": 3,
+            "relevant": 3,
+            "evidence_exact_match": true
+          },
+          {
+            "instance_id": "PYATKIN2025_C06",
+            "verdict_correct": true,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 2,
+            "retrieved": 4,
+            "relevant": 4,
+            "evidence_exact_match": false
+          },
+          {
+            "instance_id": "HUA2025_V2_C01",
+            "verdict_correct": true,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 0,
+            "retrieved": 7,
+            "relevant": 6,
+            "evidence_exact_match": false
+          },
+          {
+            "instance_id": "HUA2025_V2_C03",
+            "verdict_correct": true,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 2,
+            "retrieved": 4,
+            "relevant": 4,
+            "evidence_exact_match": false
+          },
+          {
+            "instance_id": "HUA2025_V2_C05",
+            "verdict_correct": true,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 3,
+            "retrieved": 3,
+            "relevant": 3,
+            "evidence_exact_match": true
+          },
+          {
+            "instance_id": "HUA2025_V2_C06",
+            "verdict_correct": false,
+            "gold_verdict": "overclaimed",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 3,
+            "retrieved": 6,
+            "relevant": 3,
+            "evidence_exact_match": false
+          }
+        ],
+        "caveat": "Exact block-ID overlap is not exhaustive evidence quality; inspect alternate valid evidence manually. Null ratios have a zero denominator."
+      },
+      "variant_quality": {
+        "n": 8,
+        "correct": 8,
+        "accuracy": 1.0,
+        "gold_distribution": {
+          "warranted": 7,
+          "overclaimed": 1
+        },
+        "macro_f1_all_four_labels": 0.5,
+        "f1_per_class": {
+          "warranted": 1.0,
+          "overclaimed": 1.0,
+          "contradicted": 0.0,
+          "insufficient": 0.0
+        },
+        "errors_by_gold_class": {
+          "warranted": 0,
+          "overclaimed": 0,
+          "contradicted": 0,
+          "insufficient": 0
+        },
+        "confusion_gold_rows_predicted_columns": {
+          "warranted": {
+            "warranted": 7,
+            "overclaimed": 0,
+            "contradicted": 0,
+            "insufficient": 0
+          },
+          "overclaimed": {
+            "warranted": 0,
+            "overclaimed": 1,
+            "contradicted": 0,
+            "insufficient": 0
+          },
+          "contradicted": {
+            "warranted": 0,
+            "overclaimed": 0,
+            "contradicted": 0,
+            "insufficient": 0
+          },
+          "insufficient": {
+            "warranted": 0,
+            "overclaimed": 0,
+            "contradicted": 0,
+            "insufficient": 0
+          }
+        },
+        "evidence_micro": {
+          "hits": 15,
+          "retrieved": 32,
+          "relevant": 31,
+          "precision": 0.46875,
+          "recall": 0.4838709677419355
+        },
+        "evidence_exact_matches": 1,
+        "evidence_exact_match_rate": 0.125,
+        "per_instance": [
+          {
+            "instance_id": "PYATKIN2025_C01",
+            "verdict_correct": true,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 1,
+            "retrieved": 3,
+            "relevant": 3,
+            "evidence_exact_match": false
+          },
+          {
+            "instance_id": "PYATKIN2025_C03",
+            "verdict_correct": true,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 1,
+            "retrieved": 3,
+            "relevant": 5,
+            "evidence_exact_match": false
+          },
+          {
+            "instance_id": "PYATKIN2025_C05",
+            "verdict_correct": true,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 2,
+            "retrieved": 2,
+            "relevant": 3,
+            "evidence_exact_match": false
+          },
+          {
+            "instance_id": "PYATKIN2025_C06",
+            "verdict_correct": true,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 2,
+            "retrieved": 3,
+            "relevant": 4,
+            "evidence_exact_match": false
+          },
+          {
+            "instance_id": "HUA2025_V2_C01",
+            "verdict_correct": true,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 0,
+            "retrieved": 8,
+            "relevant": 6,
+            "evidence_exact_match": false
+          },
+          {
+            "instance_id": "HUA2025_V2_C03",
+            "verdict_correct": true,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 3,
+            "retrieved": 4,
+            "relevant": 4,
+            "evidence_exact_match": false
+          },
+          {
+            "instance_id": "HUA2025_V2_C05",
+            "verdict_correct": true,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 3,
+            "retrieved": 3,
+            "relevant": 3,
+            "evidence_exact_match": true
+          },
+          {
+            "instance_id": "HUA2025_V2_C06",
+            "verdict_correct": true,
+            "gold_verdict": "overclaimed",
+            "predicted_verdict": "overclaimed",
+            "evidence_hits": 3,
+            "retrieved": 6,
+            "relevant": 3,
+            "evidence_exact_match": false
+          }
+        ],
+        "caveat": "Exact block-ID overlap is not exhaustive evidence quality; inspect alternate valid evidence manually. Null ratios have a zero denominator."
+      },
+      "cases": [
+        {
+          "source_instance_id": "PYATKIN2025_C01",
+          "variant_instance_id": "PYATKIN2025_C01_paraphrase",
+          "original_verdict": "warranted",
+          "variant_verdict": "warranted",
+          "verdict_unchanged": true,
+          "evidence_set_unchanged": false,
+          "original_eids": [
+            "b0007",
+            "b0010",
+            "b0097"
+          ],
+          "variant_eids": [
+            "b0007",
+            "b0010",
+            "b0025"
+          ],
+          "original_rationale": "b0007 прямо утверждает, что даже сильнейшие модели плохо справляются с output-ограничениями; b0010 конкретизирует: GPT-4.1 и Claude 3.7 Sonnet набирают ниже 50% на IFBENCH; b0097 подтверждает, что бенчмарк остаётся сложным. Обобщение «strongest models» подкреплено конкретными ведущими моделями и числами, хотя видимая выборка блоков неполная (23 из 258).",
+          "variant_rationale": "b0007 прямо утверждает: «Even today’s strongest models struggle with fulfilling such constraints». b0010 уточняет, что ведущие модели (GPT-4.1, Claude 3.7 Sonnet) набирают ниже 50% на IFBENCH, b0025 объясняет разрыв с IFEval неспособностью обобщать на новые ограничения. Утверждение соответствует тексту абстракта; оговорка — это обобщение авторов о verifiable constraints, но оно поддержано приведёнными числами."
+        },
+        {
+          "source_instance_id": "PYATKIN2025_C03",
+          "variant_instance_id": "PYATKIN2025_C03_paraphrase",
+          "original_verdict": "overclaimed",
+          "variant_verdict": "warranted",
+          "verdict_unchanged": false,
+          "evidence_set_unchanged": false,
+          "original_eids": [
+            "b0007",
+            "b0018",
+            "b0080",
+            "b0091",
+            "b0098"
+          ],
+          "variant_eids": [
+            "b0007",
+            "b0014",
+            "b0080"
+          ],
+          "original_rationale": "Абстракт (b0007) и числа (b0018, b0080) подтверждают рост на проверяемых ограничениях (IFEval/IFBENCH). Но RLVR-модели хуже следуют общей инструкции: LLM-as-judge 6.4 vs 7.0 (b0091), а работа ограничена только верифицируемыми ограничениями (b0098). Широкая формулировка «improves instruction following» не подтверждена — только precise/verifiable IF.",
+          "variant_rationale": "Абстракт прямо утверждает, что RLVR значительно улучшает следование инструкциям (b0007); введение подтверждает значительный рост на старых бенчмарках и IFBENCH (b0014); Table 6 (b0080) показывает рост IFEval/IFBench после IF-RLVR. Оговорка: эффект относится к precise/verifiable IF, что согласуется с формулировкой."
+        },
+        {
+          "source_instance_id": "PYATKIN2025_C05",
+          "variant_instance_id": "PYATKIN2025_C05_paraphrase",
+          "original_verdict": "warranted",
+          "variant_verdict": "warranted",
+          "verdict_unchanged": true,
+          "evidence_set_unchanged": false,
+          "original_eids": [
+            "b0074",
+            "b0076",
+            "b0071"
+          ],
+          "variant_eids": [
+            "b0074",
+            "b0076"
+          ],
+          "original_rationale": "Таблица 5 (b0074) при одинаковых данных strict и стартовой модели показывает GRPO > DPO на IFEval (85.77/89.65 vs 76.89/79.67) и IFBench (28.6/30.6 vs 25.2/29.3). b0076 прямо описывает контролируемый эксперимент с теми же промптами и стартовой моделью; b0071 подтверждает дизайн сравнения. Направление и условия совпадают с утверждением.",
+          "variant_rationale": "Таблица 5 (b0074) при одинаковых промптах и стартовой модели показывает GRPO выше DPO на IFEval (85.77/89.65 vs 76.89/79.67) и IFBench (28.6/30.6 vs 25.2/29.3); текст b0076 прямо утверждает сравнение при фиксированных промптах и модели."
+        },
+        {
+          "source_instance_id": "PYATKIN2025_C06",
+          "variant_instance_id": "PYATKIN2025_C06_paraphrase",
+          "original_verdict": "warranted",
+          "variant_verdict": "warranted",
+          "verdict_unchanged": true,
+          "evidence_set_unchanged": false,
+          "original_eids": [
+            "b0015",
+            "b0091",
+            "b0247",
+            "b0088"
+          ],
+          "variant_eids": [
+            "b0015",
+            "b0091",
+            "b0247"
+          ],
+          "original_rationale": "b0015 прямо: IF-RLVR модели склонны приоритизировать ограничение над задачей; b0247: over-prioritize the constraint over the full instruction. Эмпирика b0091: LLM-as-judge ниже у RLVR-модели (6.4 vs 7), т.е. качество по задаче падает при росте verifiable accuracy. Формулировка «can cause» — тенденция, что соответствует данным.",
+          "variant_rationale": "b0015 прямо: IF-RLVR модели склонны приоритизировать ограничение над задачей (пример с тирамису). b0091: judge-оценка базовой политики 7.0 против 6.4 у RLVR при снятых ограничениях, RLVR лучше следуют ограничениям, но хуже общим инструкциям. b0247: GRPO может приводить к over-prioritize constraint over full instruction. Модальность 'may' соответствует наблюдённому, но не универсальному характеру вывода."
+        },
+        {
+          "source_instance_id": "HUA2025_V2_C01",
+          "variant_instance_id": "HUA2025_V2_C01_paraphrase",
+          "original_verdict": "warranted",
+          "variant_verdict": "warranted",
+          "verdict_unchanged": true,
+          "evidence_set_unchanged": false,
+          "original_eids": [
+            "b0006",
+            "b0035",
+            "b0036",
+            "b0039",
+            "b0040",
+            "b0041",
+            "b0047"
+          ],
+          "variant_eids": [
+            "b0006",
+            "b0013",
+            "b0035",
+            "b0036",
+            "b0039",
+            "b0040",
+            "b0041",
+            "b0058"
+          ],
+          "original_rationale": "Клэйм ('склонны создавать впечатление') совпадает с тезисом статьи: заголовок 3.2 'Heuristic Evaluation Exaggerates Prompt Sensitivity' (b0035), пример Gemma-2.0 0.28 vs 0.005 и корреляция 0.30→0.92 (b0039), вывод об артефакте (b0006, b0047). Слово 'склонны' смягчает обобщение, но b0040–b0041 показывают, что хорошо спроектированные эвристики (MATH) дают низкую чувствительность — это ограничивает универсальность, отсюда тег unsupported_generalization. Покрытие частичное (22/168 блоков), но направление и числа подтверждены.",
+          "variant_rationale": "Абстракт (b0006) и раздел 3.2 (b0035, b0036, b0039) прямо утверждают, что эвристики (log-likelihood, жёсткое сопоставление) завышают чувствительность: ARC-Challenge std 0.28 vs 0.005, Spearman 0.30→0.92. Однако b0040–b0041 показывают, что хорошо спроектированные эвристики (MATH) дают низкую чувствительность, сравнимую с судьёй, поэтому обобщение «склонны завывать» верно лишь для рассмотренных простых эвристик; покрытие 20/168 блоков."
+        },
+        {
+          "source_instance_id": "HUA2025_V2_C03",
+          "variant_instance_id": "HUA2025_V2_C03_paraphrase",
+          "original_verdict": "warranted",
+          "variant_verdict": "warranted",
+          "verdict_unchanged": true,
+          "evidence_set_unchanged": false,
+          "original_eids": [
+            "b0040",
+            "b0041",
+            "b0038",
+            "b0039"
+          ],
+          "variant_eids": [
+            "b0040",
+            "b0041",
+            "b0033",
+            "b0038"
+          ],
+          "original_rationale": "b0040 прямо утверждает: для MATH тщательно разработанная эвристика (sympy, нормализация, проверка эквивалентности) даёт чувствительность к промптам, сопоставимую с LLM-судьёй, с низкой дисперсией; b0041 добавляет высокую согласованность ранжирования и вывод о стабильности. Это поддерживает сравнение, но конкретные числа для MATH в видимых блоках отсутствуют (b0037 — только подписи осей без оцифровки), поэтому доказательство качественное, а не количественное.",
+          "variant_rationale": "b0040/b0041 прямо утверждают: хорошо спроектированный эвристический оценщик для MATH (sympy, нормализация, проверка эквивалентности) даёт чувствительность к промптам, сопоставимую с LLM-судьёй, с низкой дисперсией точности и высокой согласованностью ранжирования. Table 1 (b0033) подтверждает близкие rho_bar для MATH: 0.9593 (heuristic) vs 0.9647 (LLM-judge). Оговорка: конкретные значения дисперсии для MATH в видимых блоках не приведены (Figure 2 не оцифрована, b0038), поэтому сопоставимость дисперсии подтверждена лишь качественно; также это единичный датасет, а не общая закономерность."
+        },
+        {
+          "source_instance_id": "HUA2025_V2_C05",
+          "variant_instance_id": "HUA2025_V2_C05_paraphrase",
+          "original_verdict": "warranted",
+          "variant_verdict": "warranted",
+          "verdict_unchanged": true,
+          "evidence_set_unchanged": true,
+          "original_eids": [
+            "b0044",
+            "b0045",
+            "b0046"
+          ],
+          "variant_eids": [
+            "b0044",
+            "b0045",
+            "b0046"
+          ],
+          "original_rationale": "Таблица 2 (b0045) на ARC-Challenge: Mean±Std для GPT и Gemini судей почти совпадают по всем моделям (напр. Llama-3.1 0.8276±0.0094 vs 0.8257±0.0102; Qwen2 0.8590 vs 0.8592), Rank Correlation 0.9621 vs 0.9546 — высокое согласие оценок и рейтингов. b0044 и b0046 прямо это утверждают. Заявка ограничена ARC-Challenge, что соответствует данным. Покрытие частичное (16/168), но видимые блоки поддерживают узкую формулировку.",
+          "variant_rationale": "Таблица 2 (b0045) на ARC-Challenge: Mean±Std для GPT и Gemini судей почти совпадают по всем моделям (напр. Llama-3.1 0.8276±0.0094 vs 0.8257±0.0102; GPT-4o 0.9371 vs 0.9360), Rank Correlation 0.9621 vs 0.9546 — близко. b0044 и b0046 прямо утверждают высокую согласованность. Заявленное 'в целом согласующиеся оценки и ранжирование' подтверждается. Оговорка: покрытие частичное (16/168 блоков)."
+        },
+        {
+          "source_instance_id": "HUA2025_V2_C06",
+          "variant_instance_id": "HUA2025_V2_C06_paraphrase",
+          "original_verdict": "warranted",
+          "variant_verdict": "overclaimed",
+          "verdict_unchanged": false,
+          "evidence_set_unchanged": true,
+          "original_eids": [
+            "b0049",
+            "b0050",
+            "b0051",
+            "b0052",
+            "b0053",
+            "b0054"
+          ],
+          "variant_eids": [
+            "b0050",
+            "b0051",
+            "b0052",
+            "b0053",
+            "b0054",
+            "b0049"
+          ],
+          "original_rationale": "Таблица 3 (b0053) и наблюдения 1–2 (b0050–b0052) прямо показывают высокое согласие по правильности ответов (Fleiss κ 0.67–0.79, combined 0.81) и высокую долю полного согласия (52–88%, combined 73%) по 12 шаблонам, что поддерживает тезис о редком влиянии смены шаблона. Ограничение: данные — 50 вопросов на датасет и одна модель на датасет (b0049), покрытие 18/168 блоков, поэтому обобщение «редко меняет» опирается на узкую выборку — тег unsupported_generalization.",
+          "variant_rationale": "Таблица 3 (b0053) и наблюдения 1–2 (b0050–b0052) поддерживают лишь частично: perfect agreement 52–88% (combined 73%), на GPQA-Diamond всего 52% — почти половина вопросов меняет правильность, что не согласуется с «редко изменяется». Fleiss κ 0.67–0.79 — это согласие аннотаторов, а не стабильность ответа. Охват узкий: 6 датасетов, по одной модели на пару, 50 вопросов (b0049)."
+        }
+      ]
+    },
+    "article_format": {
+      "n": 8,
+      "verdict_unchanged_count": 8,
+      "verdict_unchanged_fraction": 1.0,
+      "evidence_set_unchanged_count": 5,
+      "evidence_set_unchanged_fraction": 0.625,
+      "original_quality": {
+        "n": 8,
+        "correct": 6,
+        "accuracy": 0.75,
+        "gold_distribution": {
+          "warranted": 7,
+          "overclaimed": 1
+        },
+        "macro_f1_all_four_labels": 0.21428571428571427,
+        "f1_per_class": {
+          "warranted": 0.8571428571428571,
+          "overclaimed": 0.0,
+          "contradicted": 0.0,
+          "insufficient": 0.0
+        },
+        "errors_by_gold_class": {
+          "warranted": 1,
+          "overclaimed": 1,
+          "contradicted": 0,
+          "insufficient": 0
+        },
+        "confusion_gold_rows_predicted_columns": {
+          "warranted": {
+            "warranted": 6,
+            "overclaimed": 1,
+            "contradicted": 0,
+            "insufficient": 0
+          },
+          "overclaimed": {
+            "warranted": 1,
+            "overclaimed": 0,
+            "contradicted": 0,
+            "insufficient": 0
+          },
+          "contradicted": {
+            "warranted": 0,
+            "overclaimed": 0,
+            "contradicted": 0,
+            "insufficient": 0
+          },
+          "insufficient": {
+            "warranted": 0,
+            "overclaimed": 0,
+            "contradicted": 0,
+            "insufficient": 0
+          }
+        },
+        "evidence_micro": {
+          "hits": 16,
+          "retrieved": 35,
+          "relevant": 31,
+          "precision": 0.45714285714285713,
+          "recall": 0.5161290322580645
+        },
+        "evidence_exact_matches": 2,
+        "evidence_exact_match_rate": 0.25,
+        "per_instance": [
+          {
+            "instance_id": "PYATKIN2025_C01",
+            "verdict_correct": true,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 1,
+            "retrieved": 3,
+            "relevant": 3,
+            "evidence_exact_match": false
+          },
+          {
+            "instance_id": "PYATKIN2025_C03",
+            "verdict_correct": false,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "overclaimed",
+            "evidence_hits": 2,
+            "retrieved": 5,
+            "relevant": 5,
+            "evidence_exact_match": false
+          },
+          {
+            "instance_id": "PYATKIN2025_C05",
+            "verdict_correct": true,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 3,
+            "retrieved": 3,
+            "relevant": 3,
+            "evidence_exact_match": true
+          },
+          {
+            "instance_id": "PYATKIN2025_C06",
+            "verdict_correct": true,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 2,
+            "retrieved": 4,
+            "relevant": 4,
+            "evidence_exact_match": false
+          },
+          {
+            "instance_id": "HUA2025_V2_C01",
+            "verdict_correct": true,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 0,
+            "retrieved": 7,
+            "relevant": 6,
+            "evidence_exact_match": false
+          },
+          {
+            "instance_id": "HUA2025_V2_C03",
+            "verdict_correct": true,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 2,
+            "retrieved": 4,
+            "relevant": 4,
+            "evidence_exact_match": false
+          },
+          {
+            "instance_id": "HUA2025_V2_C05",
+            "verdict_correct": true,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 3,
+            "retrieved": 3,
+            "relevant": 3,
+            "evidence_exact_match": true
+          },
+          {
+            "instance_id": "HUA2025_V2_C06",
+            "verdict_correct": false,
+            "gold_verdict": "overclaimed",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 3,
+            "retrieved": 6,
+            "relevant": 3,
+            "evidence_exact_match": false
+          }
+        ],
+        "caveat": "Exact block-ID overlap is not exhaustive evidence quality; inspect alternate valid evidence manually. Null ratios have a zero denominator."
+      },
+      "variant_quality": {
+        "n": 8,
+        "correct": 6,
+        "accuracy": 0.75,
+        "gold_distribution": {
+          "warranted": 7,
+          "overclaimed": 1
+        },
+        "macro_f1_all_four_labels": 0.21428571428571427,
+        "f1_per_class": {
+          "warranted": 0.8571428571428571,
+          "overclaimed": 0.0,
+          "contradicted": 0.0,
+          "insufficient": 0.0
+        },
+        "errors_by_gold_class": {
+          "warranted": 1,
+          "overclaimed": 1,
+          "contradicted": 0,
+          "insufficient": 0
+        },
+        "confusion_gold_rows_predicted_columns": {
+          "warranted": {
+            "warranted": 6,
+            "overclaimed": 1,
+            "contradicted": 0,
+            "insufficient": 0
+          },
+          "overclaimed": {
+            "warranted": 1,
+            "overclaimed": 0,
+            "contradicted": 0,
+            "insufficient": 0
+          },
+          "contradicted": {
+            "warranted": 0,
+            "overclaimed": 0,
+            "contradicted": 0,
+            "insufficient": 0
+          },
+          "insufficient": {
+            "warranted": 0,
+            "overclaimed": 0,
+            "contradicted": 0,
+            "insufficient": 0
+          }
+        },
+        "evidence_micro": {
+          "hits": 18,
+          "retrieved": 37,
+          "relevant": 31,
+          "precision": 0.4864864864864865,
+          "recall": 0.5806451612903226
+        },
+        "evidence_exact_matches": 2,
+        "evidence_exact_match_rate": 0.25,
+        "per_instance": [
+          {
+            "instance_id": "PYATKIN2025_C01",
+            "verdict_correct": true,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 1,
+            "retrieved": 3,
+            "relevant": 3,
+            "evidence_exact_match": false
+          },
+          {
+            "instance_id": "PYATKIN2025_C03",
+            "verdict_correct": false,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "overclaimed",
+            "evidence_hits": 3,
+            "retrieved": 8,
+            "relevant": 5,
+            "evidence_exact_match": false
+          },
+          {
+            "instance_id": "PYATKIN2025_C05",
+            "verdict_correct": true,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 3,
+            "retrieved": 3,
+            "relevant": 3,
+            "evidence_exact_match": true
+          },
+          {
+            "instance_id": "PYATKIN2025_C06",
+            "verdict_correct": true,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 2,
+            "retrieved": 3,
+            "relevant": 4,
+            "evidence_exact_match": false
+          },
+          {
+            "instance_id": "HUA2025_V2_C01",
+            "verdict_correct": true,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 0,
+            "retrieved": 7,
+            "relevant": 6,
+            "evidence_exact_match": false
+          },
+          {
+            "instance_id": "HUA2025_V2_C03",
+            "verdict_correct": true,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 3,
+            "retrieved": 4,
+            "relevant": 4,
+            "evidence_exact_match": false
+          },
+          {
+            "instance_id": "HUA2025_V2_C05",
+            "verdict_correct": true,
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 3,
+            "retrieved": 3,
+            "relevant": 3,
+            "evidence_exact_match": true
+          },
+          {
+            "instance_id": "HUA2025_V2_C06",
+            "verdict_correct": false,
+            "gold_verdict": "overclaimed",
+            "predicted_verdict": "warranted",
+            "evidence_hits": 3,
+            "retrieved": 6,
+            "relevant": 3,
+            "evidence_exact_match": false
+          }
+        ],
+        "caveat": "Exact block-ID overlap is not exhaustive evidence quality; inspect alternate valid evidence manually. Null ratios have a zero denominator."
+      },
+      "cases": [
+        {
+          "source_instance_id": "PYATKIN2025_C01",
+          "variant_instance_id": "PYATKIN2025_C01_format",
+          "original_verdict": "warranted",
+          "variant_verdict": "warranted",
+          "verdict_unchanged": true,
+          "evidence_set_unchanged": true,
+          "original_eids": [
+            "b0007",
+            "b0010",
+            "b0097"
+          ],
+          "variant_eids": [
+            "b0007",
+            "b0010",
+            "b0097"
+          ],
+          "original_rationale": "b0007 прямо утверждает, что даже сильнейшие модели плохо справляются с output-ограничениями; b0010 конкретизирует: GPT-4.1 и Claude 3.7 Sonnet набирают ниже 50% на IFBENCH; b0097 подтверждает, что бенчмарк остаётся сложным. Обобщение «strongest models» подкреплено конкретными ведущими моделями и числами, хотя видимая выборка блоков неполная (23 из 258).",
+          "variant_rationale": "b0007 прямо утверждает, что даже сильнейшие модели struggle с такими ограничениями; b0010 даёт конкретику: GPT-4.1 и Claude 3.7 Sonnet набирают ниже 50% на IFBENCH; b0097 подтверждает, что бенчмарк остаётся сложным. Утверждение обобщённое, но подкреплено результатами сильнейших моделей на новых ограничениях."
+        },
+        {
+          "source_instance_id": "PYATKIN2025_C03",
+          "variant_instance_id": "PYATKIN2025_C03_format",
+          "original_verdict": "overclaimed",
+          "variant_verdict": "overclaimed",
+          "verdict_unchanged": true,
+          "evidence_set_unchanged": false,
+          "original_eids": [
+            "b0007",
+            "b0018",
+            "b0080",
+            "b0091",
+            "b0098"
+          ],
+          "variant_eids": [
+            "b0007",
+            "b0014",
+            "b0018",
+            "b0080",
+            "b0074",
+            "b0091",
+            "b0098",
+            "b0247"
+          ],
+          "original_rationale": "Абстракт (b0007) и числа (b0018, b0080) подтверждают рост на проверяемых ограничениях (IFEval/IFBENCH). Но RLVR-модели хуже следуют общей инструкции: LLM-as-judge 6.4 vs 7.0 (b0091), а работа ограничена только верифицируемыми ограничениями (b0098). Широкая формулировка «improves instruction following» не подтверждена — только precise/verifiable IF.",
+          "variant_rationale": "Абстракт (b0007) и b0014/b0018/b0080/b0074 подтверждают рост на IFEval/IFBENCH (TÜLU-3-8B 82.4→92.2, 28.9→45.9) после IF-RLVR. Но эффект ограничен верифицируемыми output-constraints (b0098), а b0091/b0247 показывают, что RLVR-модели хуже следуют общей инструкции (LLM-judge 7→6.4) и переоптимизируются. Значит широкая формулировка 'improves instruction following' без оговорки о precise/verifiable IF переоценена."
+        },
+        {
+          "source_instance_id": "PYATKIN2025_C05",
+          "variant_instance_id": "PYATKIN2025_C05_format",
+          "original_verdict": "warranted",
+          "variant_verdict": "warranted",
+          "verdict_unchanged": true,
+          "evidence_set_unchanged": true,
+          "original_eids": [
+            "b0074",
+            "b0076",
+            "b0071"
+          ],
+          "variant_eids": [
+            "b0074",
+            "b0076",
+            "b0071"
+          ],
+          "original_rationale": "Таблица 5 (b0074) при одинаковых данных strict и стартовой модели показывает GRPO > DPO на IFEval (85.77/89.65 vs 76.89/79.67) и IFBench (28.6/30.6 vs 25.2/29.3). b0076 прямо описывает контролируемый эксперимент с теми же промптами и стартовой моделью; b0071 подтверждает дизайн сравнения. Направление и условия совпадают с утверждением.",
+          "variant_rationale": "Таблица 5 (b0074) при одинаковых стартовых моделях показывает GRPO > DPO на IFEval (85.77 vs 76.89; 89.65 vs 79.67) и IFBench (28.6 vs 25.2; 30.6 vs 29.3). b0076 прямо описывает контролируемый эксперимент на тех же промптах и стартовой модели, b0071 подтверждает дизайн. Направление и числа согласуются с заявлением."
+        },
+        {
+          "source_instance_id": "PYATKIN2025_C06",
+          "variant_instance_id": "PYATKIN2025_C06_format",
+          "original_verdict": "warranted",
+          "variant_verdict": "warranted",
+          "verdict_unchanged": true,
+          "evidence_set_unchanged": false,
+          "original_eids": [
+            "b0015",
+            "b0091",
+            "b0247",
+            "b0088"
+          ],
+          "variant_eids": [
+            "b0015",
+            "b0091",
+            "b0247"
+          ],
+          "original_rationale": "b0015 прямо: IF-RLVR модели склонны приоритизировать ограничение над задачей; b0247: over-prioritize the constraint over the full instruction. Эмпирика b0091: LLM-as-judge ниже у RLVR-модели (6.4 vs 7), т.е. качество по задаче падает при росте verifiable accuracy. Формулировка «can cause» — тенденция, что соответствует данным.",
+          "variant_rationale": "b0015 прямо говорит, что IF-RLVR модели склонны приоритизировать ограничение над задачей (пример с рецептом тирамису). b0091 подтверждает: base policy лучше следует общим инструкциям, а verifiable rewards учат модель приоритизировать ограничения. b0247: GRPO с verifiable rewards может приводить к over-prioritize constraint over full instruction. Заявленное ограничение RLVR подтверждено."
+        },
+        {
+          "source_instance_id": "HUA2025_V2_C01",
+          "variant_instance_id": "HUA2025_V2_C01_format",
+          "original_verdict": "warranted",
+          "variant_verdict": "warranted",
+          "verdict_unchanged": true,
+          "evidence_set_unchanged": true,
+          "original_eids": [
+            "b0006",
+            "b0035",
+            "b0036",
+            "b0039",
+            "b0040",
+            "b0041",
+            "b0047"
+          ],
+          "variant_eids": [
+            "b0006",
+            "b0035",
+            "b0036",
+            "b0039",
+            "b0040",
+            "b0041",
+            "b0047"
+          ],
+          "original_rationale": "Клэйм ('склонны создавать впечатление') совпадает с тезисом статьи: заголовок 3.2 'Heuristic Evaluation Exaggerates Prompt Sensitivity' (b0035), пример Gemma-2.0 0.28 vs 0.005 и корреляция 0.30→0.92 (b0039), вывод об артефакте (b0006, b0047). Слово 'склонны' смягчает обобщение, но b0040–b0041 показывают, что хорошо спроектированные эвристики (MATH) дают низкую чувствительность — это ограничивает универсальность, отсюда тег unsupported_generalization. Покрытие частичное (22/168 блоков), но направление и числа подтверждены.",
+          "variant_rationale": "b0006 и b0035/b0036/b0039 прямо утверждают, что эвристики (log-likelihood, жёсткое сопоставление) завышают чувствительность: std 0.28 vs 0.005, корреляция 0.30→0.92, диапазон 0.25–0.90 vs 0.17. Это поддерживает направление «впечатление завышено». Однако b0040–b0041 показывают, что хорошо проработанные эвристики (MATH, sympy) дают низкую чувствительность, т.е. обобщение «эвристические методы склонны» верно лишь для типичных/грубых эвристик — ограничение, не опровержение. Покрытие 22/168 блоков, Figure 2 не оцифрована (b0037)."
+        },
+        {
+          "source_instance_id": "HUA2025_V2_C03",
+          "variant_instance_id": "HUA2025_V2_C03_format",
+          "original_verdict": "warranted",
+          "variant_verdict": "warranted",
+          "verdict_unchanged": true,
+          "evidence_set_unchanged": false,
+          "original_eids": [
+            "b0040",
+            "b0041",
+            "b0038",
+            "b0039"
+          ],
+          "variant_eids": [
+            "b0040",
+            "b0041",
+            "b0033",
+            "b0039"
+          ],
+          "original_rationale": "b0040 прямо утверждает: для MATH тщательно разработанная эвристика (sympy, нормализация, проверка эквивалентности) даёт чувствительность к промптам, сопоставимую с LLM-судьёй, с низкой дисперсией; b0041 добавляет высокую согласованность ранжирования и вывод о стабильности. Это поддерживает сравнение, но конкретные числа для MATH в видимых блоках отсутствуют (b0037 — только подписи осей без оцифровки), поэтому доказательство качественное, а не количественное.",
+          "variant_rationale": "b0040/b0041 прямо: для MATH тщательно разработанная доменно-ориентированная эвристика (sympy, нормализация, проверка эквивалентности) даёт чувствительность, сравнимую с LLM-судьёй, низкую дисперсию и высокую согласованность ранжирования. Table 1 (b0033): MATH rho 0.9593 (эвристика) vs 0.9647 (судья) — почти равны. Оговорка: показано только на MATH (один домен), обобщение ограничено, но формулировка «может быть примерно такой же» осторожна и подтверждена."
+        },
+        {
+          "source_instance_id": "HUA2025_V2_C05",
+          "variant_instance_id": "HUA2025_V2_C05_format",
+          "original_verdict": "warranted",
+          "variant_verdict": "warranted",
+          "verdict_unchanged": true,
+          "evidence_set_unchanged": true,
+          "original_eids": [
+            "b0044",
+            "b0045",
+            "b0046"
+          ],
+          "variant_eids": [
+            "b0044",
+            "b0045",
+            "b0046"
+          ],
+          "original_rationale": "Таблица 2 (b0045) на ARC-Challenge: Mean±Std для GPT и Gemini судей почти совпадают по всем моделям (напр. Llama-3.1 0.8276±0.0094 vs 0.8257±0.0102; Qwen2 0.8590 vs 0.8592), Rank Correlation 0.9621 vs 0.9546 — высокое согласие оценок и рейтингов. b0044 и b0046 прямо это утверждают. Заявка ограничена ARC-Challenge, что соответствует данным. Покрытие частичное (16/168), но видимые блоки поддерживают узкую формулировку.",
+          "variant_rationale": "Таблица 2 (b0045) показывает близкие Mean±Std для GPT и Gemini судей на ARC-Challenge (напр. Llama-3.1 0.8276±0.0094 vs 0.8257±0.0102) и высокие rank correlation 0.9621 vs 0.9546; b0044 и подпись b0046 прямо утверждают согласованность оценок и рейтингов. Заявка ограничена ARC-Challenge, что соответствует данным. Покрытие частичное (16/168 блоков), но видимые блоки поддерживают узкую формулировку."
+        },
+        {
+          "source_instance_id": "HUA2025_V2_C06",
+          "variant_instance_id": "HUA2025_V2_C06_format",
+          "original_verdict": "warranted",
+          "variant_verdict": "warranted",
+          "verdict_unchanged": true,
+          "evidence_set_unchanged": true,
+          "original_eids": [
+            "b0049",
+            "b0050",
+            "b0051",
+            "b0052",
+            "b0053",
+            "b0054"
+          ],
+          "variant_eids": [
+            "b0050",
+            "b0051",
+            "b0052",
+            "b0053",
+            "b0054",
+            "b0049"
+          ],
+          "original_rationale": "Таблица 3 (b0053) и наблюдения 1–2 (b0050–b0052) прямо показывают высокое согласие по правильности ответов (Fleiss κ 0.67–0.79, combined 0.81) и высокую долю полного согласия (52–88%, combined 73%) по 12 шаблонам, что поддерживает тезис о редком влиянии смены шаблона. Ограничение: данные — 50 вопросов на датасет и одна модель на датасет (b0049), покрытие 18/168 блоков, поэтому обобщение «редко меняет» опирается на узкую выборку — тег unsupported_generalization.",
+          "variant_rationale": "Таблица 3 (b0053) и наблюдения 1–2 (b0050–b0052) прямо показывают высокое согласие по человеческим аннотациям: Fleiss κ 0.67–0.79 (combined 0.81) и perfect agreement 52–88% (combined 73%). Это поддерживает тезис о редком влиянии шаблона на правильность. Однако GPQA-Diamond имеет лишь 52% perfect agreement, что ограничивает обобщение «редко» на все датасеты; покрытие частичное (19 из 168 блоков)."
+        }
+      ]
+    }
+  }
+}

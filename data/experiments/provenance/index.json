@@ -36,6 +36,24 @@
       "input_sha256": "18c6a6456dd14d77498115cfdd1c3c460aeb8e128aaceff91e24837f457bbce3",
       "output_path": "outputs/p50_deepseek_agent_run01.jsonl",
       "output_sha256": "494937215dd5c463c1726058489048f786056fe81d3c1f9dc66b560d8487b339"
+    },
+    {
+      "method": "baseline",
+      "log_path": "data/experiments/provenance/20261210T145400Z_9761716f.json",
+      "log_sha256": "c765ccffa4f23d23c0f193e3af3c21bcce9ee32209b986da294d9ddba52fa6cc",
+      "input_path": "data/experiments/p50_v2/inputs.jsonl",
+      "input_sha256": "d1b88613b1be6b954d4655190e4ffd6c6bbb8830445f8bd7b139785b2429166e",
+      "output_path": "data/experiments/p50_v2/llm_raw.jsonl",
+      "output_sha256": "1ccda8d28f05d4529af6285ab6fb11431ae24252d61b38bf39b66405d344d6a9"
+    },
+    {
+      "method": "agent",
+      "log_path": "data/experiments/provenance/20261210T145400Z_22dbd03d.json",
+      "log_sha256": "19a793b66b0b2ed68d63033efafdba854b1756562a0dd32ed7d0705c4169fa50",
+      "input_path": "data/experiments/p50_v2/inputs.jsonl",
+      "input_sha256": "d1b88613b1be6b954d4655190e4ffd6c6bbb8830445f8bd7b139785b2429166e",
+      "output_path": "data/experiments/p50_v2/agent_raw.jsonl",
+      "output_sha256": "c44cb844387f758b7fff810246351b5e07004a58400f1f0cef8415e17c9d6382"
     }
   ]
 }

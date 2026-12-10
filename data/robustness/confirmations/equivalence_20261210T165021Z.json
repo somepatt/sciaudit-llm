@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-12-10T16:50:21.382323+00:00",
+  "scope": "All 16 updated robustness variants: 8 paraphrases and 8 article-format inputs; semantic equivalence confirmed by the user on behalf of the team.",
+  "reviewers_by_article": {
+    "PYATKIN2025_IFBENCH": "ks_go",
+    "HUA2025_PROMPT_SENSITIVITY": "somepatt"
+  },
+  "reviewer_assignment_basis": "Cross-review roles stated in the review request and collectively confirmed; not independent electronic signatures.",
+  "review_document": "reports/robustness_equivalence_review.txt",
+  "review_document_sha256": "de89ed1a703825867dd04063a4e7cf97d9fc21a813edc1b66bb08adea0862c32",
+  "manifest_before_sha256": "7274fc13f7ff13ef73afa836202cb60a5a9117b4724ce6faf8cad342b490f024",
+  "manifest_after_sha256": "f9fee8ed40a3acd6896d794bb275ea7008fa1456ec49851f74533ac4e998c3ea",
+  "inputs_sha256": "1b17177760bf62f95c9573b291e6fcc37548fb79e5d5cce120e01bdf4125bfd1",
+  "protocol_sha256": "9dc7995a4256f967633a8c35489178709274b6ec76f1937516a53d0e2c081d5c"
+}
